@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <PlasmaFlame.label>плазма</PlasmaFlame.label>
+  <PlasmaFlame.deathMessage>{0} сгорел(а) заживо.</PlasmaFlame.deathMessage>
+
+  <MihoPlasma.label>плазма</MihoPlasma.label>
+  <MihoPlasma.deathMessage>{0} расплавлен(а).</MihoPlasma.deathMessage>
+
+  <MihoGunshot.label>выстрел</MihoGunshot.label>
+  <MihoGunshot.deathMessage>{0} расплавлен(а).</MihoGunshot.deathMessage>
+
+  <MihoGunshotFrag.label>выстрел</MihoGunshotFrag.label>
+  <MihoGunshotFrag.deathMessage>{0} расплавлен(а).</MihoGunshotFrag.deathMessage>
+
+  <MihoMagicFrag.label>арканный осколок</MihoMagicFrag.label>
+  <MihoMagicFrag.deathMessage>{0} расплавлен(а).</MihoMagicFrag.deathMessage>
+
+  <MihoGunshotDemo.label>разрывной выстрел</MihoGunshotDemo.label>
+  <MihoGunshotDemo.deathMessage>{0} расплавлен(а).</MihoGunshotDemo.deathMessage>
+
+
+</LanguageData>

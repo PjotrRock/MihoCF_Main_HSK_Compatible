@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Turret_ShipGun.label>Miho Conventional Gun</Miho_Turret_ShipGun.label>
+	<Miho_Turret_ShipGun.description>Heavy ship-mounted gun for 30x173mm ammo. Gravship only</Miho_Turret_ShipGun.description>
+
+
+	<Miho_BuildingWeapon_ShipGun.label>Miho Conventional Gun</Miho_BuildingWeapon_ShipGun.label>
+	<Miho_BuildingWeapon_ShipGun.description>Heavy ship-mounted gun.</Miho_BuildingWeapon_ShipGun.description>
+
+  <Miho_Apparel_OnSkin_Vacsuit.label>Miho Vacsuit</Miho_Apparel_OnSkin_Vacsuit.label>
+  <Miho_Apparel_OnSkin_Vacsuit.description>A high-leg bodysuit.</Miho_Apparel_OnSkin_Vacsuit.description>
+
+  <Miho_Apparel_Hat_Vacsuit.label>Miho Vacsuit Helmet</Miho_Apparel_Hat_Vacsuit.label>
+  <Miho_Apparel_Hat_Vacsuit.description>The ears are the focal point.</Miho_Apparel_Hat_Vacsuit.description>
+
+</LanguageData>

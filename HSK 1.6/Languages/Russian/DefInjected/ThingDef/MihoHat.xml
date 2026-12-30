@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_Hat_Winter.label>Шапка-бини михо</Miho_Apparel_Hat_Winter.label>
+  <Miho_Apparel_Hat_Winter.description>Толстая и тёплая шапка.</Miho_Apparel_Hat_Winter.description>
+
+  <Miho_Apparel_Mask_Eltex.label>Элтекс-маска михо</Miho_Apparel_Mask_Eltex.label>
+  <Miho_Apparel_Mask_Eltex.description>Маска из чёрного дерева, усиливающая пси-способности.</Miho_Apparel_Mask_Eltex.description>
+
+  <Miho_Apparel_Hat_Sorceress.label>Колдовской колпак михо</Miho_Apparel_Hat_Sorceress.label>
+  <Miho_Apparel_Hat_Sorceress.description>Элитная шляпа, которая активизирует меха-пыль в теле носителя.</Miho_Apparel_Hat_Sorceress.description>
+
+  <Miho_Apparel_Hat_EltexCaptain.label>Элтекс-фуражка офицера михо</Miho_Apparel_Hat_EltexCaptain.label>
+  <Miho_Apparel_Hat_EltexCaptain.description>Офицерская фуражка, которую носят высокопоставленные офицеры империи михо. Позволяет использовать навык "Штурмовая команда". Бывшие в употреблении офицерские мундиры, иногда появляющиеся на рынке, пользуются популярностью из-за фетишистских наклонностей некоторых личностей.</Miho_Apparel_Hat_EltexCaptain.description>
+
+  <Miho_Apparel_Hat_ShooterCap.label>Тактическая кепка михо</Miho_Apparel_Hat_ShooterCap.label>
+  <Miho_Apparel_Hat_ShooterCap.description>Прочная кепка тактического вида. Кто-то вырвал всю начинку из гарнитуры, но, учитывая строение ушей, она всё равно была бы бесполезна.</Miho_Apparel_Hat_ShooterCap.description>
+
+  <Miho_Apparel_Hat_Militia.label>Шлем пехотинца михо</Miho_Apparel_Hat_Militia.label>
+  <Miho_Apparel_Hat_Militia.description>Шлем, выдаваемый солдатам. Основной упор сделан на быстрое прицеливание.</Miho_Apparel_Hat_Militia.description>
+
+  <Miho_Apparel_Hat_MilitiaEar.label>Шлем пехотинца михо (с ушами)</Miho_Apparel_Hat_MilitiaEar.label>
+  <Miho_Apparel_Hat_MilitiaEar.description>Шлем, выдаваемый солдатам. Он может защитить уши, поэтому его защитные свойства лучше.</Miho_Apparel_Hat_MilitiaEar.description>
+
+  <Miho_Apparel_Hat_MilitiaVegi.label>Шлем пехотинца михо (овощной)</Miho_Apparel_Hat_MilitiaVegi.label>
+  <Miho_Apparel_Hat_MilitiaVegi.description>Шлем, выдаваемый солдатам. Он может защитить уши, поэтому его защитные свойства лучше. Похожее на камуфляж покрытие, кажется, используется не для маскировки, а для украшения или в качестве закуски.</Miho_Apparel_Hat_MilitiaVegi.description>
+
+  <Miho_Apparel_Hat_MilitiaMedic.label>Шлем медика михо</Miho_Apparel_Hat_MilitiaMedic.label>
+  <Miho_Apparel_Hat_MilitiaMedic.description>Шлем, выдаваемый военным медикам. Основной упор сделан на выживаемость.</Miho_Apparel_Hat_MilitiaMedic.description>
+
+  <Miho_Apparel_Hat_MilitiaShoot.label>Шлем пехотинца михо</Miho_Apparel_Hat_MilitiaShoot.label>
+  <Miho_Apparel_Hat_MilitiaShoot.description>Шлем, выдаваемый солдатам. Основной упор сделан на быстрое прицеливание. На нём написаны какие-то странные слова.</Miho_Apparel_Hat_MilitiaShoot.description>
+
+  <Miho_Apparel_Hat_Worker.label>Защитная каска михо</Miho_Apparel_Hat_Worker.label>
+  <Miho_Apparel_Hat_Worker.description>Незаменимая защитная каска при работе в опасных условиях. Естественно, она дешевле, чем жизнь михо.</Miho_Apparel_Hat_Worker.description>
+
+  <Miho_Apparel_Hat_PMC.label>Элитный шлем пехотинца михо</Miho_Apparel_Hat_PMC.label>
+  <Miho_Apparel_Hat_PMC.description>Старый шлем, выдаваемый солдатам ЧВК. Несмотря на возраст, он очень надёжен в бою.</Miho_Apparel_Hat_PMC.description>
+
+  <Miho_Apparel_Hat_Pariah.label>Боевой шлем парии михо</Miho_Apparel_Hat_Pariah.label>
+  <Miho_Apparel_Hat_Pariah.description>Анти-псионический шлем, работающий на меха-пыли из тела носителя. Предназначен для повышения эффективности в дальнем бою и обеспечения полной защиты пользователя.</Miho_Apparel_Hat_Pariah.description>
+
+
+</LanguageData>

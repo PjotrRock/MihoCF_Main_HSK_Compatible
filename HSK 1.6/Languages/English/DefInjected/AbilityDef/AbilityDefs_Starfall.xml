@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Ability_Starfall.label>Starfall</Miho_Ability_Starfall.label>
+	<Miho_Ability_Starfall.description>Have you ever been injured by a meteorite falling from the sky? You won't be this time.</Miho_Ability_Starfall.description>
+
+	<Miho_Ability_Polaris.label>Starburst</Miho_Ability_Polaris.label>
+	<Miho_Ability_Polaris.description>Summon a meteroid fragment falling from the sky. It's effective against heavily armored targets.</Miho_Ability_Polaris.description>
+
+<!-- thing defs not added, they are already english.. skip for now -->
+
+</LanguageData>
+

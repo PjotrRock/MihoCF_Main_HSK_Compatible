@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MihoDroneBody.label>Quadruped Drone</MihoDroneBody.label>
+  <MihoDroneBody.corePart.parts.0.customLabel>механитовый насос</MihoDroneBody.corePart.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.1.customLabel>заправочное устройство</MihoDroneBody.corePart.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>механитовый улей</MihoDroneBody.corePart.parts.2.parts.0.parts.0.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.2.parts.0.parts.1.customLabel>визуальный сенсор</MihoDroneBody.corePart.parts.2.parts.0.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.2.parts.0.parts.2.customLabel>левый аудиосенсор</MihoDroneBody.corePart.parts.2.parts.0.parts.2.customLabel>
+  <MihoDroneBody.corePart.parts.2.parts.0.parts.3.customLabel>правый аудиосенсор</MihoDroneBody.corePart.parts.2.parts.0.parts.3.customLabel>
+  <MihoDroneBody.corePart.parts.3.customLabel>каркас левого плеча</MihoDroneBody.corePart.parts.3.customLabel>
+  <MihoDroneBody.corePart.parts.3.parts.0.customLabel>каркас левой ключицы</MihoDroneBody.corePart.parts.3.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.3.parts.1.customLabel>каркас левой руки</MihoDroneBody.corePart.parts.3.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.3.parts.1.parts.0.customLabel>каркас левой плечевой кости</MihoDroneBody.corePart.parts.3.parts.1.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.3.parts.1.parts.1.customLabel>каркас левой лучевой кости</MihoDroneBody.corePart.parts.3.parts.1.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.3.parts.1.parts.2.customLabel>левая кисть</MihoDroneBody.corePart.parts.3.parts.1.parts.2.customLabel>
+  <MihoDroneBody.corePart.parts.4.customLabel>каркас правого плеча</MihoDroneBody.corePart.parts.4.customLabel>
+  <MihoDroneBody.corePart.parts.4.parts.0.customLabel>каркас правой ключицы</MihoDroneBody.corePart.parts.4.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.4.parts.1.customLabel>каркас правой руки</MihoDroneBody.corePart.parts.4.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.4.parts.1.parts.0.customLabel>каркас правой плечевой кости</MihoDroneBody.corePart.parts.4.parts.1.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.4.parts.1.parts.1.customLabel>каркас правой лучевой кости</MihoDroneBody.corePart.parts.4.parts.1.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.4.parts.1.parts.2.customLabel>каркас правой кисти</MihoDroneBody.corePart.parts.4.parts.1.parts.2.customLabel>
+  <MihoDroneBody.corePart.parts.6.customLabel>каркас передней левой ноги</MihoDroneBody.corePart.parts.6.customLabel>
+  <MihoDroneBody.corePart.parts.6.parts.0.customLabel>каркас передней левой бедренной кости</MihoDroneBody.corePart.parts.6.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.6.parts.1.customLabel>каркас передней левой большеберцовой кости</MihoDroneBody.corePart.parts.6.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.6.parts.2.customLabel>каркас передней левой стопы</MihoDroneBody.corePart.parts.6.parts.2.customLabel>
+  <MihoDroneBody.corePart.parts.7.customLabel>каркас передней правой ноги</MihoDroneBody.corePart.parts.7.customLabel>
+  <MihoDroneBody.corePart.parts.7.parts.0.customLabel>каркас передней правой бедренной кости</MihoDroneBody.corePart.parts.7.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.7.parts.1.customLabel>каркас передней правой большеберцовой кости</MihoDroneBody.corePart.parts.7.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.7.parts.2.customLabel>каркас передней правой стопы</MihoDroneBody.corePart.parts.7.parts.2.customLabel>
+  <MihoDroneBody.corePart.parts.8.customLabel>каркас задней левой ноги</MihoDroneBody.corePart.parts.8.customLabel>
+  <MihoDroneBody.corePart.parts.8.parts.0.customLabel>каркас задней левой бедренной кости</MihoDroneBody.corePart.parts.8.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.8.parts.1.customLabel>каркас задней левой большеберцовой кости</MihoDroneBody.corePart.parts.8.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.8.parts.2.customLabel>каркас задней левой стопы</MihoDroneBody.corePart.parts.8.parts.2.customLabel>
+  <MihoDroneBody.corePart.parts.9.customLabel>каркас задней правой ноги</MihoDroneBody.corePart.parts.9.customLabel>
+  <MihoDroneBody.corePart.parts.9.parts.0.customLabel>каркас задней правой бедренной кости</MihoDroneBody.corePart.parts.9.parts.0.customLabel>
+  <MihoDroneBody.corePart.parts.9.parts.1.customLabel>каркас задней правой большеберцовой кости</MihoDroneBody.corePart.parts.9.parts.1.customLabel>
+  <MihoDroneBody.corePart.parts.9.parts.2.customLabel>каркас задней правой стопы</MihoDroneBody.corePart.parts.9.parts.2.customLabel>
+
+
+</LanguageData>

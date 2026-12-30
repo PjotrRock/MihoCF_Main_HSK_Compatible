@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_DesertSphex.jobString>Создаёт механоида.</Miho_Mech_DesertSphex.jobString>
+  <Miho_Mech_DesertSphex.label>Создать орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.label>
+  <Miho_Mech_DesertSphex.description>Создание сельскохозяйственного орнитоптера.</Miho_Mech_DesertSphex.description>
+
+  <Miho_Mech_DesertSphexExplosion.jobString>Создаёт механоида.</Miho_Mech_DesertSphexExplosion.jobString>
+  <Miho_Mech_DesertSphexExplosion.label>Создать орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion.label>
+  <Miho_Mech_DesertSphexExplosion.description>Создание орнитоптера, предназначенного для самоподрыва.</Miho_Mech_DesertSphexExplosion.description>
+
+</LanguageData>

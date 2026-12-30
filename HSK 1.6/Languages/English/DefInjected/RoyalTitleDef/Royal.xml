@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Patron.label>Sponsor</Miho_Patron.label>
+	<Miho_Patron.description>Thank you for your support! Yay!</Miho_Patron.description>
+	
+	<Miho_Patron_T1.label>Premium Sponsor</Miho_Patron_T1.label>
+	<Miho_Patron_T1.description>Thank you so much for your generous support! Yay!</Miho_Patron_T1.description>
+	
+	<Miho_Patron_T2.label>Major Sponsor</Miho_Patron_T2.label>
+	<Miho_Patron_T2.description>Thank you so, so much for your generous support! Yay!</Miho_Patron_T2.description>
+	
+	<Miho_Patron_T3.label>Top Sponsor</Miho_Patron_T3.label>
+	<Miho_Patron_T3.description>Are you seriously in your right mind, donating this much...? Still, someone like you might just deserve a pair of my underwear, (chuckles)... Hmph.</Miho_Patron_T3.description>
+	
+	<Miho_Noble.label>Fox Noble</Miho_Noble.label>
+	<Miho_Noble.description>This is a class composed of those in positions of power. Foxes of such high rank are rarely encountered on the rimworlds.</Miho_Noble.description>
+	
+	<Miho_HighNoble.label>High-Ranking Fox Noble</Miho_HighNoble.label>
+	<Miho_HighNoble.description>A noble race descended from the Celestial Fox.</Miho_HighNoble.description>
+	
+	<Miho_Satrap.label>Fox Governor</Miho_Satrap.label>
+	<Miho_Satrap.description>A rare fox possessing the power of a Stellar Lord.</Miho_Satrap.description>
+
+</LanguageData>

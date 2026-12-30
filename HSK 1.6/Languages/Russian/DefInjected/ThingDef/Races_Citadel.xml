@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_AbomiWeapon_MissileTurret.label>Ракета отродья михо</Miho_AbomiWeapon_MissileTurret.label>
+  <Miho_AbomiWeapon_MissileTurret.description>Очень быстрая ракета для подавления больших площадей.</Miho_AbomiWeapon_MissileTurret.description>
+
+  <Miho_AbomiWeapon_DeathBlink.label>Смертельное подмигивание</Miho_AbomiWeapon_DeathBlink.label>
+  <Miho_AbomiWeapon_DeathBlink.description>Когда такое чудовище подмигивает, словно девочка-волшебница, из его глаза вылетает снаряд в форме звезды, превращающий врага в пепел. Какая порочность.</Miho_AbomiWeapon_DeathBlink.description>
+
+  <Miho_AbomiWeapon_DeathBlink_Proj.label>Подмигивание</Miho_AbomiWeapon_DeathBlink_Proj.label>
+
+
+</LanguageData>

@@ -1,0 +1,111 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\FactionDefs\Faction_Miho.xml -->
+	
+	<!-- Названия идеологий -->
+	<NamerIdeo_Miho.rulePack.rulesStrings>
+		<li>r_ideoName-&gt;Законы михо</li>
+		<li>r_ideoName-&gt;Право михо</li>
+		<li>r_ideoName-&gt;Небесный храмовый кодекс</li>
+		<li>r_ideoName-&gt;Общее право лис</li>
+		<li>r_ideoName-&gt;Лисье право</li>
+		<li>r_ideoName-&gt;Право Вульпес</li>
+		<li>r_ideoName-&gt;Звёздный закон</li>
+		<li>r_ideoAdjective-&gt;михо</li>
+		<li>r_memberName-&gt;лисица</li>
+	</NamerIdeo_Miho.rulePack.rulesStrings>
+	
+	<!-- Названия фракций -->
+	<NamerFaction_Miho.rulePack.rulesStrings>
+		<li>r_name(p=4)-&gt;[ofThing] [empire]</li>
+		<li>r_name(p=3)-&gt;[empire] [ofThing]</li>
+		<li>r_name-&gt;Серебряный [empire]</li>
+		<li>r_name-&gt;[empire] Ильми</li>
+		<li>r_name-&gt;[empire] Урокион</li>
+		<li>r_name-&gt;[empire] Фенек</li>
+		<li>r_name-&gt;[empire] Инари</li>
+		<li>r_name-&gt;Чернохвостый [empire]</li>
+		<li>r_name-&gt;[empire] Кицунэ</li>
+		<li>r_name-&gt;[empire] Ёи</li>
+		<li>r_name-&gt;Красный [empire]</li>
+		<li>r_name-&gt;[empire] Хоппо</li>
+		<li>r_name-&gt;[Color] [empire]</li>
+		<li>empire(p=4)-&gt;Доминион</li>
+		<li>empire-&gt;Губернаторство</li>
+		<li>empire-&gt;Протекторат</li>
+		<li>empire-&gt;Военачальство</li>
+		<li>empire-&gt;Королевство</li>
+		<li>ofThing(p=4)-&gt;Небесный</li>
+		<li>ofThing-&gt;Звёздный</li>
+		<li>ofThing-&gt;Великий</li>
+		<li>ofThing-&gt;Лисий</li>
+		<li>ofThing-&gt;Пушистый</li>
+		<li>ofThing-&gt;Сверкающий</li>
+	</NamerFaction_Miho.rulePack.rulesStrings>
+	
+	<!-- Названия поселений -->
+	<NamerSettlement_Miho.rulePack.rulesStrings>
+		<li>r_name(p=12)-&gt;[townname_wordgen]</li>
+		<li>r_name(p=4)-&gt;[townname_combo]</li>
+		<li>r_name-&gt;[townname_near]</li>
+		<li>topicalnoun-&gt;[Vegetable]</li>
+		<li>topicalnoun-&gt;[Game]</li>
+		<li>topicalnoun-&gt;[Color]</li>
+		<li>topicalnoun-&gt;[BodyPart]</li>
+		<li>townname_combo-&gt;[topicalnoun]-[TerrainFeature]-[Mihotownend]</li>
+		<li>townname_combo-&gt;[topicalnoun]-[Community]-[Mihotownend]</li>
+		<li>townname_combo-&gt;[TerrainFeature] [topicalnoun]а-[Mihotownend]</li>
+		<li>townname_combo-&gt;[Community] [topicalnoun]а-[Mihotownend]</li>
+		<li>townname_combo(p=2)-&gt;[concept_positive]-[TerrainFeature]-[Mihotownend]</li>
+		<li>townname_combo(p=2)-&gt;[concept_positive]-[Community]-[Mihotownend]</li>
+		<li>townname_combo(p=3)-&gt;[Character]-[TerrainFeature]-[Mihotownend]</li>
+		<li>townname_combo(p=3)-&gt;[Character]-[Community]-[Mihotownend]</li>
+		<li>townname_near-&gt;[nearnameinitial] у [TerrainFeature]а</li>
+		<li>townname_near-&gt;[nearnameinitial] за [TerrainFeature]ем</li>
+		<li>townname_near-&gt;[nearnameinitial] на [TerrainFeature]е</li>
+		<li>nearnameinitial-&gt;[Community]</li>
+		<li>townname_wordgen(p=0.5)-&gt;[MihoWeird]-[MihoWeirdtwo]-[Mihotownend]</li>
+		<li>townname_wordgen(p=0.5)-&gt;[MihoWeird][MihoWeirdtwo][MihoWeirdthree]-[Mihotownend]</li>
+		<li>townname_wordgen(p=0.5)-&gt;[MihoWeird]-[Mihotownend]</li>
+		<li>townname_wordgen-&gt;[TerrainFeature]-[Mihotownend]</li>
+		<li>townname_wordgen-&gt;[topicalnoun]-[Mihotownend]</li>
+		<li>MihoWeird-&gt;Хнык</li>
+		<li>MihoWeird-&gt;Тяв</li>
+		<li>MihoWeird-&gt;Кряк</li>
+		<li>MihoWeirdtwo-&gt;Хнык</li>
+		<li>MihoWeirdtwo-&gt;Тяв</li>
+		<li>MihoWeirdtwo-&gt;Кряк</li>
+		<li>MihoWeirdthree-&gt;Хнык</li>
+		<li>MihoWeirdthree-&gt;Тяв</li>
+		<li>MihoWeirdthree-&gt;Кряк</li>
+		<li>Mihotownend-&gt;Лаборатория</li>
+		<li>Mihotownend-&gt;Лисье село</li>
+		<li>Mihotownend-&gt;Лисья нора</li>
+		<li>Mihotownend-&gt;Станция</li>
+		<li>Mihotownend-&gt;Институт</li>
+		<li>Mihotownend-&gt;Плантация</li>
+		<li>Mihotownend-&gt;Шахта</li>
+		<li>Mihotownend-&gt;Промзона</li>
+		<li>Mihotownend-&gt;Фабрика инари</li>
+		<li>Mihotownend-&gt;Логистический узел</li>
+		<li>Mihotownend-&gt;Космодром</li>
+		<li>Mihotownend-&gt;Танковая база</li>
+		<li>Mihotownend-&gt;Форт ополчения</li>
+	</NamerSettlement_Miho.rulePack.rulesStrings>
+	
+	<NamerSettlement_Miho.rulePack.rulesFiles>
+		<li>townname_fixed-&gt;Names/OutlanderTown</li>
+		<li>concept_positive-&gt;Words/Nouns/Concepts_Positive</li>
+	</NamerSettlement_Miho.rulePack.rulesFiles>
+	
+	<!-- Культурные титулы лидеров -->
+	<LeaderTitleMaker_Miho.rulePack.rulesStrings>
+		<li>cultureLeaderTitle-&gt;[cultureLeaderAdjective] [cultureLeaderNoun]</li>
+		<li>cultureLeaderAdjective-&gt;Сияющий</li>
+		<li>cultureLeaderAdjective-&gt;Лучезарный</li>
+		<li>cultureLeaderNoun-&gt;Владыка</li>
+		<li>cultureLeaderNoun-&gt;Ханги</li>
+		<li>cultureLeaderNoun-&gt;Эраха</li>
+		<li>cultureLeaderNoun-&gt;Конгиси</li>
+	</LeaderTitleMaker_Miho.rulePack.rulesStrings>
+</LanguageData>

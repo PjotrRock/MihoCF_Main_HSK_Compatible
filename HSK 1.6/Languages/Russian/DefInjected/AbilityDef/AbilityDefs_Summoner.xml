@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Spawn_Butterfly -->
+
+  <Miho_Ability_Spawn_Butterfly.label>Призыв роя режущих бабочек</Miho_Ability_Spawn_Butterfly.label>
+  <Miho_Ability_Spawn_Butterfly.description>Призывает рой бабочек с невероятно острыми крыльями.</Miho_Ability_Spawn_Butterfly.description>
+
+
+  <!-- Miho_Ability_Hawk -->
+
+  <Miho_Ability_Hawk.label>Выпустить охотничьего ястреба</Miho_Ability_Hawk.label>
+  <Miho_Ability_Hawk.description>Выпускает охотничьего ястреба, который будет упорно преследовать и досаждать врагу.</Miho_Ability_Hawk.description>
+
+
+  <!-- Miho_Ability_Spawn_Fox -->
+
+  <Miho_Ability_Spawn_Fox.label>Призыв лисы-переносчика</Miho_Ability_Spawn_Fox.label>
+  <Miho_Ability_Spawn_Fox.description>Призывает маленького помощника для переноски грузов в поселении.</Miho_Ability_Spawn_Fox.description>
+
+
+  <!-- Miho_Ability_Spawn_Turret -->
+
+  <Miho_Ability_Spawn_Turret.label>Призыв Копья слабости</Miho_Ability_Spawn_Turret.label>
+  <Miho_Ability_Spawn_Turret.description>Призывает автоматическую турель, которая ослабляет врагов.</Miho_Ability_Spawn_Turret.description>
+
+
+  <!-- Miho_Ability_Spawn_Abomi -->
+
+  <Miho_Ability_Spawn_Abomi.label>Призыв механитного чудища</Miho_Ability_Spawn_Abomi.label>
+  <Miho_Ability_Spawn_Abomi.description>Призывает самое ужасное боевое оружие, которое только могут вообразить лисы.</Miho_Ability_Spawn_Abomi.description>
+
+
+</LanguageData>

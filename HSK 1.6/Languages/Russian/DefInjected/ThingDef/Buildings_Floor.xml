@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Tatami.label>Татами михо</Miho_Tatami.label>
+  <Miho_Tatami.description>Это татами.</Miho_Tatami.description>
+  <Miho_Tatami_Blueprint.label>татами михо (проект)</Miho_Tatami_Blueprint.label>
+  <Miho_Tatami_Blueprint_Install.label>татами михо (проект)</Miho_Tatami_Blueprint_Install.label>
+  <Miho_Tatami_Frame.label>татами михо (каркас)</Miho_Tatami_Frame.label>
+  <Miho_Tatami_Frame.description>Это татами.</Miho_Tatami_Frame.description>
+
+  <Miho_TableMachining.label>Универсальный верстак михо</Miho_TableMachining.label>
+  <Miho_TableMachining.description>Универсальный верстак, созданный по образу и подобию человеческих 3D-принтеров.</Miho_TableMachining.description>
+
+  <Miho_CraftingSpot.label>Место для ремесла михо</Miho_CraftingSpot.label>
+  <Miho_CraftingSpot.description>Простое место для ремесла. Позволяет создавать примитивные предметы михо.</Miho_CraftingSpot.description>
+
+  <Miho_WorkAI.label>ИИ-помощник михо</Miho_WorkAI.label>
+  <Miho_WorkAI.description>ИИ-помощник с голографическим проектором и четырьмя встроенными личностями. Может быть подключён к небесной кузне и универсальному верстаку.</Miho_WorkAI.description>
+
+
+</LanguageData>

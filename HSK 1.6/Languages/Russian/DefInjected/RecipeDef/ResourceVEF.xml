@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_FlowertoGas.label>Производство механитового топлива</Miho_FlowertoGas.label>
+  <Miho_FlowertoGas.description>Произвести механитовое топливо.</Miho_FlowertoGas.description>
+  <Miho_FlowertoGas.jobString>Производит механитовое топливо.</Miho_FlowertoGas.jobString>
+
+  <Miho_FlowertoEliteGas.label>Производство улучшенного механитового топлива</Miho_FlowertoEliteGas.label>
+  <Miho_FlowertoEliteGas.description>Произвести улучшенное механитовое топливо.</Miho_FlowertoEliteGas.description>
+  <Miho_FlowertoEliteGas.jobString>Производит улучшенное механитовое топливо.</Miho_FlowertoEliteGas.jobString>
+
+  <Miho_FlowertoHive.label>Производство отражающего механит-роя x4</Miho_FlowertoHive.label>
+  <Miho_FlowertoHive.description>Произвести отражающий механит-рой.</Miho_FlowertoHive.description>
+  <Miho_FlowertoHive.jobString>Производит отражающий механит-рой.</Miho_FlowertoHive.jobString>
+
+  <Miho_FlowertoHiveTwo.label>Производство отражающего механит-роя</Miho_FlowertoHiveTwo.label>
+  <Miho_FlowertoHiveTwo.description>Произвести отражающий механит-рой.</Miho_FlowertoHiveTwo.description>
+  <Miho_FlowertoHiveTwo.jobString>Производит отражающий механит-рой.</Miho_FlowertoHiveTwo.jobString>
+
+  <Miho_DroneLeg.label>Производство ног для дрона</Miho_DroneLeg.label>
+  <Miho_DroneLeg.description>Произвести ноги для дрона.</Miho_DroneLeg.description>
+  <Miho_DroneLeg.jobString>Производит ноги для дрона.</Miho_DroneLeg.jobString>
+
+  <Miho_DroneChassis.label>Производство шасси для дрона</Miho_DroneChassis.label>
+  <Miho_DroneChassis.description>Произвести шасси для дрона.</Miho_DroneChassis.description>
+  <Miho_DroneChassis.jobString>Производит шасси для дрона.</Miho_DroneChassis.jobString>
+
+  <Miho_DroneArmor.label>Производство бронепластин для дрона</Miho_DroneArmor.label>
+  <Miho_DroneArmor.description>Произвести бронепластины для дрона.</Miho_DroneArmor.description>
+  <Miho_DroneArmor.jobString>Производит бронепластины для дрона.</Miho_DroneArmor.jobString>
+
+
+</LanguageData>

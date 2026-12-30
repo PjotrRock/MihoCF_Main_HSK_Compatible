@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MihoHexDroneBody.label>Hexruped Drone</MihoHexDroneBody.label>
+  <MihoHexDroneBody.corePart.parts.0.customLabel>механитовый насос</MihoHexDroneBody.corePart.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.1.customLabel>порт 1</MihoHexDroneBody.corePart.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.2.customLabel>порт 2</MihoHexDroneBody.corePart.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.3.customLabel>порт 3</MihoHexDroneBody.corePart.parts.3.customLabel>
+  <MihoHexDroneBody.corePart.parts.4.customLabel>порт 4</MihoHexDroneBody.corePart.parts.4.customLabel>
+  <MihoHexDroneBody.corePart.parts.5.customLabel>заправочное устройство</MihoHexDroneBody.corePart.parts.5.customLabel>
+  <MihoHexDroneBody.corePart.parts.6.parts.0.parts.0.parts.0.customLabel>механитовый улей</MihoHexDroneBody.corePart.parts.6.parts.0.parts.0.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.6.parts.0.parts.1.customLabel>визуальный сенсор</MihoHexDroneBody.corePart.parts.6.parts.0.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.6.parts.0.parts.2.customLabel>левый аудиосенсор</MihoHexDroneBody.corePart.parts.6.parts.0.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.6.parts.0.parts.3.customLabel>правый аудиосенсор</MihoHexDroneBody.corePart.parts.6.parts.0.parts.3.customLabel>
+  <MihoHexDroneBody.corePart.parts.7.customLabel>каркас левого плеча</MihoHexDroneBody.corePart.parts.7.customLabel>
+  <MihoHexDroneBody.corePart.parts.7.parts.0.customLabel>каркас левой ключицы</MihoHexDroneBody.corePart.parts.7.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.7.parts.1.customLabel>каркас левой руки</MihoHexDroneBody.corePart.parts.7.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.7.parts.1.parts.0.customLabel>каркас левой плечевой кости</MihoHexDroneBody.corePart.parts.7.parts.1.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.7.parts.1.parts.1.customLabel>каркас левой лучевой кости</MihoHexDroneBody.corePart.parts.7.parts.1.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.7.parts.1.parts.2.customLabel>левая кисть</MihoHexDroneBody.corePart.parts.7.parts.1.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.8.customLabel>каркас правого плеча</MihoHexDroneBody.corePart.parts.8.customLabel>
+  <MihoHexDroneBody.corePart.parts.8.parts.0.customLabel>каркас правой ключицы</MihoHexDroneBody.corePart.parts.8.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.8.parts.1.customLabel>каркас правой руки</MihoHexDroneBody.corePart.parts.8.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.8.parts.1.parts.0.customLabel>каркас правой плечевой кости</MihoHexDroneBody.corePart.parts.8.parts.1.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.8.parts.1.parts.1.customLabel>каркас правой лучевой кости</MihoHexDroneBody.corePart.parts.8.parts.1.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.8.parts.1.parts.2.customLabel>каркас правой кисти</MihoHexDroneBody.corePart.parts.8.parts.1.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.10.customLabel>каркас передней левой ноги</MihoHexDroneBody.corePart.parts.10.customLabel>
+  <MihoHexDroneBody.corePart.parts.10.parts.0.customLabel>каркас передней левой бедренной кости</MihoHexDroneBody.corePart.parts.10.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.10.parts.1.customLabel>каркас передней левой большеберцовой кости</MihoHexDroneBody.corePart.parts.10.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.10.parts.2.customLabel>каркас передней левой стопы</MihoHexDroneBody.corePart.parts.10.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.11.customLabel>каркас передней правой ноги</MihoHexDroneBody.corePart.parts.11.customLabel>
+  <MihoHexDroneBody.corePart.parts.11.parts.0.customLabel>каркас передней правой бедренной кости</MihoHexDroneBody.corePart.parts.11.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.11.parts.1.customLabel>каркас передней правой большеберцовой кости</MihoHexDroneBody.corePart.parts.11.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.11.parts.2.customLabel>каркас передней правой стопы</MihoHexDroneBody.corePart.parts.11.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.12.customLabel>каркас средней левой ноги</MihoHexDroneBody.corePart.parts.12.customLabel>
+  <MihoHexDroneBody.corePart.parts.12.parts.0.customLabel>каркас средней левой бедренной кости</MihoHexDroneBody.corePart.parts.12.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.12.parts.1.customLabel>каркас средней левой большеберцовой кости</MihoHexDroneBody.corePart.parts.12.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.12.parts.2.customLabel>каркас средней левой стопы</MihoHexDroneBody.corePart.parts.12.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.13.customLabel>каркас средней правой ноги</MihoHexDroneBody.corePart.parts.13.customLabel>
+  <MihoHexDroneBody.corePart.parts.13.parts.0.customLabel>каркас средней правой бедренной кости</MihoHexDroneBody.corePart.parts.13.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.13.parts.1.customLabel>каркас средней правой большеберцовой кости</MihoHexDroneBody.corePart.parts.13.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.13.parts.2.customLabel>каркас средней правой стопы</MihoHexDroneBody.corePart.parts.13.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.14.customLabel>каркас задней левой ноги</MihoHexDroneBody.corePart.parts.14.customLabel>
+  <MihoHexDroneBody.corePart.parts.14.parts.0.customLabel>каркас задней левой бедренной кости</MihoHexDroneBody.corePart.parts.14.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.14.parts.1.customLabel>каркас задней левой большеберцовой кости</MihoHexDroneBody.corePart.parts.14.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.14.parts.2.customLabel>каркас задней левой стопы</MihoHexDroneBody.corePart.parts.14.parts.2.customLabel>
+  <MihoHexDroneBody.corePart.parts.15.customLabel>каркас задней правой ноги</MihoHexDroneBody.corePart.parts.15.customLabel>
+  <MihoHexDroneBody.corePart.parts.15.parts.0.customLabel>каркас задней правой бедренной кости</MihoHexDroneBody.corePart.parts.15.parts.0.customLabel>
+  <MihoHexDroneBody.corePart.parts.15.parts.1.customLabel>каркас задней правой большеберцовой кости</MihoHexDroneBody.corePart.parts.15.parts.1.customLabel>
+  <MihoHexDroneBody.corePart.parts.15.parts.2.customLabel>каркас задней правой стопы</MihoHexDroneBody.corePart.parts.15.parts.2.customLabel>
+
+
+</LanguageData>

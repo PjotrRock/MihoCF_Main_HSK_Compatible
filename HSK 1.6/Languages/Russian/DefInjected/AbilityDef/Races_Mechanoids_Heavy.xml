@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Ability_Dump.label>Поглотить нейронную нагрузку</Miho_Ability_Dump.label>
+  <Miho_Ability_Dump.description>Переносит нейронную нагрузку на пси-танк для охлаждения.</Miho_Ability_Dump.description>
+
+  <Miho_Ability_MechHackingSlow.label>Нейровзлом (Пожирание сознания)</Miho_Ability_MechHackingSlow.label>
+  <Miho_Ability_MechHackingSlow.description>Разъедает сознание искусственного интеллекта, снижая его общий уровень.</Miho_Ability_MechHackingSlow.description>
+
+  <Miho_Ability_MechHeal.label>Целебное касание</Miho_Ability_MechHeal.label>
+  <Miho_Ability_MechHeal.description>Излучает целебное касание, которое излечивает болезни и заживляет раны.</Miho_Ability_MechHeal.description>
+
+
+</LanguageData>

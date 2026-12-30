@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_CataphractRocket.jobString>Создаёт механоида.</Miho_Mech_CataphractRocket.jobString>
+  <Miho_Mech_CataphractRocket.label>Создать многоногий инженерный танк (ракетная установка)</Miho_Mech_CataphractRocket.label>
+  <Miho_Mech_CataphractRocket.description>Создание многоногого инженерного танка (ракетная установка).</Miho_Mech_CataphractRocket.description>
+
+  <Miho_Mech_CataphractCluRocket.jobString>Создаёт механоида.</Miho_Mech_CataphractCluRocket.jobString>
+  <Miho_Mech_CataphractCluRocket.label>Создать многоногий инженерный танк (кассетная установка)</Miho_Mech_CataphractCluRocket.label>
+  <Miho_Mech_CataphractCluRocket.description>Создание многоногого инженерного танка (кассетная установка).</Miho_Mech_CataphractCluRocket.description>
+
+
+</LanguageData>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PastetoCeramicShaft.label>Создать керамику михо</Miho_PastetoCeramicShaft.label>
+  <Miho_PastetoCeramicShaft.description>Создание керамики.</Miho_PastetoCeramicShaft.description>
+  <Miho_PastetoCeramicShaft.jobString>Создаёт керамику.</Miho_PastetoCeramicShaft.jobString>
+
+  <Miho_PastetoMCeramicShaft.label>Создать военную керамику михо</Miho_PastetoMCeramicShaft.label>
+  <Miho_PastetoMCeramicShaft.description>Создание военной керамики.</Miho_PastetoMCeramicShaft.description>
+  <Miho_PastetoMCeramicShaft.jobString>Создаёт военную керамику.</Miho_PastetoMCeramicShaft.jobString>
+
+
+</LanguageData>

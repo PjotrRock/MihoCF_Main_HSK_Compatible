@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\AbilityDef\AbilityDefs_Projectile.xml -->
+	
+	<!-- EN: {0} in the {1} -->
+	<Miho_HawkInjury_Hediff.labelNounPretty>{0} в {1}</Miho_HawkInjury_Hediff.labelNounPretty>
+	<!-- EN: 매 -->
+	<Miho_HawkInjury_Hediff.label>Рана от ястреба</Miho_HawkInjury_Hediff.label>
+	<!-- EN: 매 -->
+	<Miho_HawkInjury_Hediff.labelNoun>рана от ястреба</Miho_HawkInjury_Hediff.labelNoun>
+	<!-- EN: 매 -->
+	<Miho_HawkInjury_Hediff.description>Рана, нанесенная ястребом-механитом.</Miho_HawkInjury_Hediff.description>
+	<!-- EN: bandaged -->
+	<Miho_HawkInjury_Hediff.comps.1.labelTendedWell>перевязано</Miho_HawkInjury_Hediff.comps.1.labelTendedWell>
+	<!-- EN: tended -->
+	<Miho_HawkInjury_Hediff.comps.1.labelTendedWellInner>обработано</Miho_HawkInjury_Hediff.comps.1.labelTendedWellInner>
+	<!-- EN: tended -->
+	<Miho_HawkInjury_Hediff.comps.1.labelSolidTendedWell>обработано</Miho_HawkInjury_Hediff.comps.1.labelSolidTendedWell>
+	<!-- EN: scar -->
+	<Miho_HawkInjury_Hediff.comps.3.permanentLabel>шрам</Miho_HawkInjury_Hediff.comps.3.permanentLabel>
+	<!-- EN: Destroyed -->
+	<Miho_HawkInjury_Hediff.injuryProps.destroyedLabel>Уничтожено</Miho_HawkInjury_Hediff.injuryProps.destroyedLabel>
+	<!-- EN: Destroyed -->
+	<Miho_HawkInjury_Hediff.injuryProps.destroyedOutLabel>Уничтожено</Miho_HawkInjury_Hediff.injuryProps.destroyedOutLabel>
+	
+	<!-- EN: 감전 -->
+	<Miho_Thunder_Hediff.label>Электрошок</Miho_Thunder_Hediff.label>
+	<!-- EN: 메카나이트들을 이용한 특수 전하로 메카노이드든 사람이든 공평하게 감전시킵니다. -->
+	<Miho_Thunder_Hediff.description>Специальный заряд, использующий механитов, одинаково поражает током как механоидов, так и людей.</Miho_Thunder_Hediff.description>
+	
+	<!-- EN: 피식자의 마음 -->
+	<Miho_Gaze_Hediff.label>Разум жертвы</Miho_Gaze_Hediff.label>
+	<!-- EN: 원초적 공포에 관해서는 몸은 무엇보다도 솔직합니다. -->
+	<Miho_Gaze_Hediff.description>Когда дело доходит до первобытного страха, тело оказывается честнее всего.</Miho_Gaze_Hediff.description>
+	
+	<!-- EN: 나약 -->
+	<Miho_Analysis_Hediff.label>Уязвимость</Miho_Analysis_Hediff.label>
+	<!-- EN: 온 몸이 나약해져 더 아프게 맞습니다. -->
+	<Miho_Analysis_Hediff.description>Всё тело становится уязвимым, из-за чего удары ощущаются гораздо болезненнее.</Miho_Analysis_Hediff.description>
+	
+	<!-- EN: 인스네어 -->
+	<Miho_Hawk_Hediff.label>Силки</Miho_Hawk_Hediff.label>
+	<!-- EN: 메카나이트 그물로 적을 묶어버립니다. -->
+	<Miho_Hawk_Hediff.description>Связывает врага сетью из механитов.</Miho_Hawk_Hediff.description>
+	
+	<!-- EN: 혐오체 -->
+	<Miho_PreAbomi_Hediff.label>Мерзость</Miho_PreAbomi_Hediff.label>
+	<!-- EN: 혐오스러운 메카나이트 군집입니다. -->
+	<Miho_PreAbomi_Hediff.description>Отвратительный рой механитов.</Miho_PreAbomi_Hediff.description>
+	
+	<!-- EN: 혐오체 폭주 -->
+	<Miho_Abomi_Hediff.label>Ярость мерзости</Miho_Abomi_Hediff.label>
+	<!-- EN: 혐오체가 폭주중 입니다! 재생속도가 빨라지고 통제가 불가능 해집니다. -->
+	<Miho_Abomi_Hediff.description>Мерзость впала в ярость! Скорость регенерации увеличивается, и она становится неконтролируемой.</Miho_Abomi_Hediff.description>
+	
+	<!-- EN: "그 것" 목격 -->
+	<Miho_AbomiSeen_Hediff.label>Свидетель «Этого»</Miho_AbomiSeen_Hediff.label>
+	<!-- EN: 지끔까지 겪어보지 못했던 혐오감이 느껴집니다. -->
+	<Miho_AbomiSeen_Hediff.description>Чувство отвращения, которого человек никогда раньше не испытывал.</Miho_AbomiSeen_Hediff.description>
+</LanguageData>

@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Shuttle.label>Miho Military Cruise Ornithopter</Miho_Shuttle.label>
+	<Miho_Shuttle.description>This is a cruise ornithopter equipped with light armor and a rocket pod. Instead of conventional chemical fuel, it uses solar energy collected during the morning to power the mechanite core, which drives artifical metal muscles to flap it's wings. While the mechanite core has the advantage of being environmentally friendly, it tends to overheat easily and is difficult to cool down, resulting in a short cruising range. Additionally, the flight waiting time due to engine overheating is longer than that of a typical shuttle.  
+        
+Note: If the fuel level is 15 or higher, the rocket pod will automatically launch!</Miho_Shuttle.description>
+	
+	<Miho_MechWeapon_LightRocketTurret.label>Miho Ornithopter Rocket Pod</Miho_MechWeapon_LightRocketTurret.label>
+	<Miho_MechWeapon_LightRocketTurret.verbs.Verb_Shoot.label>Miho Ornithopter Rocket Pod</Miho_MechWeapon_LightRocketTurret.verbs.Verb_Shoot.label>
+	<Miho_MechWeapon_LightRocketTurret.description>This pod contains eight 57mm high-explosive rockets.</Miho_MechWeapon_LightRocketTurret.description>
+	
+	<Miho_Shuttle_Civ.label>Miho Cruise Ornithopter</Miho_Shuttle_Civ.label>	<Miho_Shuttle_Civ.description>This is a cruise ornithopter, an alternative to the shuttle. Instead of conventional chemical fuel, it uses solar energy collected during the morning to power the mechanite core, which drives artifical metal muscles to flap it's wings. While the mechanite core has the advantage of being environmentally friendly, it tends to overheat easily and is difficult to cool down, resulting in a short cruising range. Additionally, the flight waiting time due to engine overheating is longer than that of a conventional shuttle. It is also equipped with a small chemical fuel generator for outdoor use.</Miho_Shuttle_Civ.description>
+		
+		
+		
+</LanguageData>

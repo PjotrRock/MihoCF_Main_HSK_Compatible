@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\FactionDefs\Faction_Miho.xml -->
+	<!-- EN: {0} from {1} are attacking your {2}. -->
+	<Miho_Faction_Megacorp.messageDefendersAttacking>{0} из фракции {1} атакуют ваш {2}.</Miho_Faction_Megacorp.messageDefendersAttacking>
+	<!-- EN: 미호 재벌 제후국 -->
+	<Miho_Faction_Megacorp.label>Княжество-мегакорпорация Михо</Miho_Faction_Megacorp.label>
+	<!-- EN: 은하 어딘가에 있는 거대한 여우 기업의 잊혀진 제후국 입니다. 이들이 돈을 모으는 이유는 자신들을 지성체로 만들어준 무언가에게 제물을 바치기 위해서란 말이 있습니다. -->
+	<Miho_Faction_Megacorp.description>Забытое княжество огромной лисьей корпорации, затерянное где-то в галактике. Говорят, они копят богатства, чтобы принести их в жертву тому, кто даровал им разум.</Miho_Faction_Megacorp.description>
+	<!-- EN: 미호 -->
+	<Miho_Faction_Megacorp.pawnSingular>Михо</Miho_Faction_Megacorp.pawnSingular>
+	<!-- EN: 미호들 -->
+	<Miho_Faction_Megacorp.pawnsPlural>Михо</Miho_Faction_Megacorp.pawnsPlural>
+	<!-- EN: 제후 -->
+	<Miho_Faction_Megacorp.leaderTitle>Князь</Miho_Faction_Megacorp.leaderTitle>
+	<!-- EN: RoyalTitleInheritanceWorker -->
+	<Miho_Faction_Megacorp.royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</Miho_Faction_Megacorp.royalTitleInheritanceWorkerClass>
+	<!-- EN: 기여점수 -->
+	<Miho_Faction_Megacorp.royalFavorLabel>Очки лояльности</Miho_Faction_Megacorp.royalFavorLabel>
+</LanguageData>

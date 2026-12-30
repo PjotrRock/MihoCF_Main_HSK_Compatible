@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_OnSkin_OrnatedCaptain.label>Элтекс-мундир офицера михо</Miho_Apparel_OnSkin_OrnatedCaptain.label>
+  <Miho_Apparel_OnSkin_OrnatedCaptain.description>Офицерский мундир, который носят высокопоставленные офицеры империи михо. Позволяет использовать навык "Воодушевление". Бывшие в употреблении офицерские мундиры, иногда появляющиеся на рынке, пользуются популярностью из-за фетишистских наклонностей некоторых личностей.</Miho_Apparel_OnSkin_OrnatedCaptain.description>
+
+  <Miho_Apparel_OnSkin_OrnatedMiho.label>Элтекс-одеяние михо (Поддержка)</Miho_Apparel_OnSkin_OrnatedMiho.label>
+  <Miho_Apparel_OnSkin_OrnatedMiho.description>Элитное традиционное одеяние из огнёшелка, созданное жрицами, поклоняющимися богине труда.</Miho_Apparel_OnSkin_OrnatedMiho.description>
+
+  <Miho_Apparel_OnSkin_OrnatedOne.label>Элтекс-одеяние михо (Хранилище энтропии)</Miho_Apparel_OnSkin_OrnatedOne.label>
+  <Miho_Apparel_OnSkin_OrnatedOne.description>Элитное традиционное одеяние из огнёшелка и дьявол-травы, способное накапливать энтропию.</Miho_Apparel_OnSkin_OrnatedOne.description>
+
+  <Miho_Apparel_OnSkin_OrnatedTwo.label>Элтекс-одеяние михо (Тайный щит)</Miho_Apparel_OnSkin_OrnatedTwo.label>
+  <Miho_Apparel_OnSkin_OrnatedTwo.description>Элитное традиционное одеяние из огнёшелка и золотых нитей, способное бессознательно проецировать псионический щит.</Miho_Apparel_OnSkin_OrnatedTwo.description>
+
+  <Miho_Apparel_OnSkin_OrnatedNomadic.label>Элтекс-одеяние михо (Северное)</Miho_Apparel_OnSkin_OrnatedNomadic.label>
+  <Miho_Apparel_OnSkin_OrnatedNomadic.description>Традиционное одеяние северных михо. Отделано мехом трумбо для высокой защиты и теплоизоляции, а экстремальный боковой разрез улучшает подвижность. И самое главное - это невероятно мило!</Miho_Apparel_OnSkin_OrnatedNomadic.description>
+
+  <Miho_Apparel_OnSkin_Celestial.label>Небесное одеяние михо</Miho_Apparel_OnSkin_Celestial.label>
+  <Miho_Apparel_OnSkin_Celestial.description>Идеальное элтекс-одеяние для лис.</Miho_Apparel_OnSkin_Celestial.description>
+
+  <Miho_Apparel_OnSkin_Militia.label>Защитный костюм михо</Miho_Apparel_OnSkin_Militia.label>
+  <Miho_Apparel_OnSkin_Militia.description>Костюм, выдаваемый солдатам. Не идеален, но обеспечивает достойную защиту.</Miho_Apparel_OnSkin_Militia.description>
+
+  <Miho_Apparel_OnSkin_PMC.label>Костюм пехотинца михо</Miho_Apparel_OnSkin_PMC.label>
+  <Miho_Apparel_OnSkin_PMC.description>Костюм, выдаваемый солдатам ЧВК. Способен в некоторой степени рассеивать удары.</Miho_Apparel_OnSkin_PMC.description>
+
+  <Miho_Apparel_OnSkin_Pariah.label>Боевой костюм парии михо</Miho_Apparel_OnSkin_Pariah.label>
+  <Miho_Apparel_OnSkin_Pariah.description>Анти-псионический силовой костюм, работающий на меха-пыли из тела носителя. Предназначен для повышения эффективности в ближнем бою и обеспечения полной защиты пользователя.</Miho_Apparel_OnSkin_Pariah.description>
+
+  <Miho_Apparel_OnSkin_Simple.label>Повседневная одежда михо</Miho_Apparel_OnSkin_Simple.label>
+  <Miho_Apparel_OnSkin_Simple.description>Традиционная одежда михо. Напоминает женскую одежду одной из стран древней Земли. Может носиться и как детская одежда.</Miho_Apparel_OnSkin_Simple.description>
+
+  <Miho_Apparel_OnSkin_Hoodie.label>Худи михо</Miho_Apparel_OnSkin_Hoodie.label>
+  <Miho_Apparel_OnSkin_Hoodie.description>Тёплое худи. А где штаны? А кто его знает...</Miho_Apparel_OnSkin_Hoodie.description>
+
+  <Miho_Apparel_OnSkin_Shirt.label>Рубашка михо</Miho_Apparel_OnSkin_Shirt.label>
+  <Miho_Apparel_OnSkin_Shirt.description>Прохладная рубашка. А где штаны? А кто его знает...</Miho_Apparel_OnSkin_Shirt.description>
+
+  <Miho_Apparel_OnSkin_Regular.label>Стандартный костюм михо</Miho_Apparel_OnSkin_Regular.label>
+  <Miho_Apparel_OnSkin_Regular.description>Стандартный костюм михо. Его можно с комфортом носить как в неформальной, так и в официальной обстановке.</Miho_Apparel_OnSkin_Regular.description>
+
+  <Miho_Apparel_OnSkin_Maid.label>Французский костюм горничной михо</Miho_Apparel_OnSkin_Maid.label>
+  <Miho_Apparel_OnSkin_Maid.description>Наверное, в галльских землях древней Земли это называли костюмом горничной. Но раз это мило, то простительно.</Miho_Apparel_OnSkin_Maid.description>
+
+
+</LanguageData>

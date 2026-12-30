@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- RimLanguages\Defs\RulePackDefs\RulePacks_Dialects.xml -->
+	<!-- EN: 
+		<li>r_name->미호 표준 크리올</li>
+		<li>r_name->여우-인간 통합어</li>
+		<li>r_name->코이네 천상어</li>
+	 -->
+	<Miho_Standard_Base.rulePack.rulesStrings>
+		<li>r_name-&gt;Стандартный креольский Михо</li>
+		<li>r_name-&gt;Общелисий-человеческий</li>
+		<li>r_name-&gt;Небесное койне</li>
+	</Miho_Standard_Base.rulePack.rulesStrings>
+	<!-- EN: 
+		<li>r_name->신고전 천상어</li>
+		<li>r_name->신전 천상어</li>
+		<li>r_name->아르카익 천상어</li>
+	 -->
+	<Miho_Traditional_Base.rulePack.rulesStrings>
+		<li>r_name-&gt;Неоклассический небесный</li>
+		<li>r_name-&gt;Храмовый небесный</li>
+		<li>r_name-&gt;Архаичный небесный</li>
+	</Miho_Traditional_Base.rulePack.rulesStrings>
+</LanguageData>

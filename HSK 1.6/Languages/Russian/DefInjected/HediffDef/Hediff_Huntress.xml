@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Huntress_Start_Hediff.label>Охотница (акклиматизация)</Miho_Huntress_Start_Hediff.label>
+  <Miho_Huntress_Start_Hediff.description>Охотница</Miho_Huntress_Start_Hediff.description>
+  <Miho_Huntress_Start_Hediff.stages.0.label>a</Miho_Huntress_Start_Hediff.stages.0.label>
+  <Miho_Huntress_Start_Hediff.stages.1.label>c</Miho_Huntress_Start_Hediff.stages.1.label>
+  <Miho_Huntress_Start_Hediff.stages.2.label>d</Miho_Huntress_Start_Hediff.stages.2.label>
+  <Miho_Huntress_Start_Hediff.stages.3.label>e</Miho_Huntress_Start_Hediff.stages.3.label>
+  <Miho_Huntress_Start_Hediff.stages.4.label>f</Miho_Huntress_Start_Hediff.stages.4.label>
+  <Miho_Huntress_Start_Hediff.stages.5.label>g</Miho_Huntress_Start_Hediff.stages.5.label>
+
+  <Miho_Huntress_I_Hediff.label>Охотница (I)</Miho_Huntress_I_Hediff.label>
+  <Miho_Huntress_I_Hediff.description>Охотница</Miho_Huntress_I_Hediff.description>
+  <Miho_Huntress_I_Hediff.stages.0.label>a</Miho_Huntress_I_Hediff.stages.0.label>
+  <Miho_Huntress_I_Hediff.stages.1.label>b</Miho_Huntress_I_Hediff.stages.1.label>
+  <Miho_Huntress_I_Hediff.stages.2.label>c</Miho_Huntress_I_Hediff.stages.2.label>
+  <Miho_Huntress_I_Hediff.stages.3.label>d</Miho_Huntress_I_Hediff.stages.3.label>
+
+  <Miho_Huntress_II_Hediff.label>Охотница (II)</Miho_Huntress_II_Hediff.label>
+  <Miho_Huntress_II_Hediff.description>Охотница</Miho_Huntress_II_Hediff.description>
+  <Miho_Huntress_II_Hediff.stages.0.label>a</Miho_Huntress_II_Hediff.stages.0.label>
+  <Miho_Huntress_II_Hediff.stages.1.label>b</Miho_Huntress_II_Hediff.stages.1.label>
+  <Miho_Huntress_II_Hediff.stages.2.label>c</Miho_Huntress_II_Hediff.stages.2.label>
+  <Miho_Huntress_II_Hediff.stages.3.label>d</Miho_Huntress_II_Hediff.stages.3.label>
+
+  <Miho_Huntress_III_Hediff.label>Охотница (III)</Miho_Huntress_III_Hediff.label>
+  <Miho_Huntress_III_Hediff.description>Охотница</Miho_Huntress_III_Hediff.description>
+  <Miho_Huntress_III_Hediff.stages.0.label>a</Miho_Huntress_III_Hediff.stages.0.label>
+  <Miho_Huntress_III_Hediff.stages.1.label>b</Miho_Huntress_III_Hediff.stages.1.label>
+  <Miho_Huntress_III_Hediff.stages.2.label>c</Miho_Huntress_III_Hediff.stages.2.label>
+  <Miho_Huntress_III_Hediff.stages.3.label>d</Miho_Huntress_III_Hediff.stages.3.label>
+
+  <Miho_Huntress_IV_Hediff.label>Охотница (IV)</Miho_Huntress_IV_Hediff.label>
+  <Miho_Huntress_IV_Hediff.description>Охотница</Miho_Huntress_IV_Hediff.description>
+  <Miho_Huntress_IV_Hediff.stages.0.label>a</Miho_Huntress_IV_Hediff.stages.0.label>
+  <Miho_Huntress_IV_Hediff.stages.1.label>b</Miho_Huntress_IV_Hediff.stages.1.label>
+  <Miho_Huntress_IV_Hediff.stages.2.label>c</Miho_Huntress_IV_Hediff.stages.2.label>
+  <Miho_Huntress_IV_Hediff.stages.3.label>d</Miho_Huntress_IV_Hediff.stages.3.label>
+
+  <Miho_Huntress_V_Hediff.label>Охотница (V)</Miho_Huntress_V_Hediff.label>
+  <Miho_Huntress_V_Hediff.description>Охотница</Miho_Huntress_V_Hediff.description>
+  <Miho_Huntress_V_Hediff.stages.0.label>a</Miho_Huntress_V_Hediff.stages.0.label>
+
+
+</LanguageData>

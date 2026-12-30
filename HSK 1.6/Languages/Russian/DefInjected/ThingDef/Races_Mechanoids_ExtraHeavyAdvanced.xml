@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Balbari.label>Многоногий танк поддержки пехоты</Miho_Mech_Balbari.label>
+  <Miho_Mech_Balbari.description>Многоногий тяжёлый танк класса "Пальпаль-и", используемый в бою.</Miho_Mech_Balbari.description>
+  <Miho_Mech_Balbari.tools.0.label>передняя левая нога</Miho_Mech_Balbari.tools.0.label>
+  <Miho_Mech_Balbari.tools.1.label>передняя правая нога</Miho_Mech_Balbari.tools.1.label>
+
+  
+  <Miho_MechWeapon_HeavyAutoCannon.tools.0.label>ствол</Miho_MechWeapon_HeavyAutoCannon.tools.0.label>
+  <Miho_MechWeapon_HeavyAutoCannon.comps.CompEquippableAbilityReloadable.chargeNoun>заряды ракет</Miho_MechWeapon_HeavyAutoCannon.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Miho_MechWeapon_HeavyAutoCannon.comps.CompEquippableAbilityReloadable.cooldownGerund>на перезарядке</Miho_MechWeapon_HeavyAutoCannon.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Miho_MechWeapon_HeavyAutoCannon.label>Автопушка многоногого танка михо</Miho_MechWeapon_HeavyAutoCannon.label>
+  <Miho_MechWeapon_HeavyAutoCannon.description>Турель, оснащённая автопушкой под патрон Гочкиса 13.7 мм. На верхней части турели также установлена ПТУР среднего радиуса действия.</Miho_MechWeapon_HeavyAutoCannon.description>
+  <Miho_MechWeapon_HeavyAutoCannon.verbs.0.label>ㅤ</Miho_MechWeapon_HeavyAutoCannon.verbs.0.label>
+
+  <Miho_MechWeapon_HeavyAutoCannon_Proj.label>пуля КПВТ</Miho_MechWeapon_HeavyAutoCannon_Proj.label>
+  <Miho_MechATMissile_Proj.label>плазменная ПТУР</Miho_MechATMissile_Proj.label>
+
+
+</LanguageData>

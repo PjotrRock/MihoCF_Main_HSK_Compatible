@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PlayerColonist.label>колонист-михо (заклинатель)</Miho_PlayerColonist.label>
+  <Miho_PlayerColonist.labelPlural>колонисты-михо (заклинатели)</Miho_PlayerColonist.labelPlural>
+  <Miho_PlayerColonist.labelMale>колонист-михо (заклинатель)</Miho_PlayerColonist.labelMale>
+  <Miho_PlayerColonist.labelMalePlural>колонисты-михо (заклинатели)</Miho_PlayerColonist.labelMalePlural>
+  <Miho_PlayerColonist.labelFemale>колонистка-михо (заклинатель)</Miho_PlayerColonist.labelFemale>
+  <Miho_PlayerColonist.labelFemalePlural>колонистки-михо (заклинатели)</Miho_PlayerColonist.labelFemalePlural>
+
+  <Miho_PlayerColonistNonMagic.label>колонист-михо</Miho_PlayerColonistNonMagic.label>
+  <Miho_PlayerColonistNonMagic.labelPlural>колонисты-михо</Miho_PlayerColonistNonMagic.labelPlural>
+  <Miho_PlayerColonistNonMagic.labelMale>колонист-михо</Miho_PlayerColonistNonMagic.labelMale>
+  <Miho_PlayerColonistNonMagic.labelMalePlural>колонисты-михо</Miho_PlayerColonistNonMagic.labelMalePlural>
+  <Miho_PlayerColonistNonMagic.labelFemale>колонистка-михо</Miho_PlayerColonistNonMagic.labelFemale>
+  <Miho_PlayerColonistNonMagic.labelFemalePlural>колонистки-михо</Miho_PlayerColonistNonMagic.labelFemalePlural>
+
+  <Miho_PlayerColonistFeral.label>дикий михо</Miho_PlayerColonistFeral.label>
+  <Miho_PlayerColonistFeral.labelPlural>дикие михо</Miho_PlayerColonistFeral.labelPlural>
+  <Miho_PlayerColonistFeral.labelMale>дикий михо</Miho_PlayerColonistFeral.labelMale>
+  <Miho_PlayerColonistFeral.labelMalePlural>дикие михо</Miho_PlayerColonistFeral.labelMalePlural>
+  <Miho_PlayerColonistFeral.labelFemale>дикая михо</Miho_PlayerColonistFeral.labelFemale>
+  <Miho_PlayerColonistFeral.labelFemalePlural>дикие михо</Miho_PlayerColonistFeral.labelFemalePlural>
+
+  <Miho_PlayerColonistBorn.label>уроженец-михо</Miho_PlayerColonistBorn.label>
+  <Miho_PlayerColonistBorn.labelPlural>уроженцы-михо</Miho_PlayerColonistBorn.labelPlural>
+  <Miho_PlayerColonistBorn.labelMale>уроженец-михо</Miho_PlayerColonistBorn.labelMale>
+  <Miho_PlayerColonistBorn.labelMalePlural>уроженцы-михо</Miho_PlayerColonistBorn.labelMalePlural>
+  <Miho_PlayerColonistBorn.labelFemale>уроженка-михо</Miho_PlayerColonistBorn.labelFemale>
+  <Miho_PlayerColonistBorn.labelFemalePlural>уроженки-михо</Miho_PlayerColonistBorn.labelFemalePlural>
+
+
+</LanguageData>

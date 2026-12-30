@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Summoner_Start_Hediff.label>Призывательница (акклиматизация)</Miho_Summoner_Start_Hediff.label>
+  <Miho_Summoner_Start_Hediff.description>Призывательница</Miho_Summoner_Start_Hediff.description>
+  <Miho_Summoner_Start_Hediff.stages.0.label>a</Miho_Summoner_Start_Hediff.stages.0.label>
+  <Miho_Summoner_Start_Hediff.stages.1.label>c</Miho_Summoner_Start_Hediff.stages.1.label>
+  <Miho_Summoner_Start_Hediff.stages.2.label>d</Miho_Summoner_Start_Hediff.stages.2.label>
+  <Miho_Summoner_Start_Hediff.stages.3.label>e</Miho_Summoner_Start_Hediff.stages.3.label>
+  <Miho_Summoner_Start_Hediff.stages.4.label>f</Miho_Summoner_Start_Hediff.stages.4.label>
+  <Miho_Summoner_Start_Hediff.stages.5.label>g</Miho_Summoner_Start_Hediff.stages.5.label>
+
+  <Miho_Summoner_I_Hediff.label>Призывательница (I)</Miho_Summoner_I_Hediff.label>
+  <Miho_Summoner_I_Hediff.description>Призывательница</Miho_Summoner_I_Hediff.description>
+  <Miho_Summoner_I_Hediff.stages.0.label>a</Miho_Summoner_I_Hediff.stages.0.label>
+  <Miho_Summoner_I_Hediff.stages.1.label>b</Miho_Summoner_I_Hediff.stages.1.label>
+  <Miho_Summoner_I_Hediff.stages.2.label>c</Miho_Summoner_I_Hediff.stages.2.label>
+  <Miho_Summoner_I_Hediff.stages.3.label>d</Miho_Summoner_I_Hediff.stages.3.label>
+
+  <Miho_Summoner_II_Hediff.label>Призывательница (II)</Miho_Summoner_II_Hediff.label>
+  <Miho_Summoner_II_Hediff.description>Призывательница</Miho_Summoner_II_Hediff.description>
+  <Miho_Summoner_II_Hediff.stages.0.label>a</Miho_Summoner_II_Hediff.stages.0.label>
+  <Miho_Summoner_II_Hediff.stages.1.label>b</Miho_Summoner_II_Hediff.stages.1.label>
+  <Miho_Summoner_II_Hediff.stages.2.label>c</Miho_Summoner_II_Hediff.stages.2.label>
+  <Miho_Summoner_II_Hediff.stages.3.label>d</Miho_Summoner_II_Hediff.stages.3.label>
+
+  <Miho_Summoner_III_Hediff.label>Призывательница (III)</Miho_Summoner_III_Hediff.label>
+  <Miho_Summoner_III_Hediff.description>Призывательница</Miho_Summoner_III_Hediff.description>
+  <Miho_Summoner_III_Hediff.stages.0.label>a</Miho_Summoner_III_Hediff.stages.0.label>
+  <Miho_Summoner_III_Hediff.stages.1.label>b</Miho_Summoner_III_Hediff.stages.1.label>
+  <Miho_Summoner_III_Hediff.stages.2.label>c</Miho_Summoner_III_Hediff.stages.2.label>
+  <Miho_Summoner_III_Hediff.stages.3.label>d</Miho_Summoner_III_Hediff.stages.3.label>
+
+  <Miho_Summoner_IV_Hediff.label>Призывательница (IV)</Miho_Summoner_IV_Hediff.label>
+  <Miho_Summoner_IV_Hediff.description>Призывательница</Miho_Summoner_IV_Hediff.description>
+  <Miho_Summoner_IV_Hediff.stages.0.label>a</Miho_Summoner_IV_Hediff.stages.0.label>
+  <Miho_Summoner_IV_Hediff.stages.1.label>b</Miho_Summoner_IV_Hediff.stages.1.label>
+  <Miho_Summoner_IV_Hediff.stages.2.label>c</Miho_Summoner_IV_Hediff.stages.2.label>
+  <Miho_Summoner_IV_Hediff.stages.3.label>d</Miho_Summoner_IV_Hediff.stages.3.label>
+
+  <Miho_Summoner_V_Hediff.label>Призывательница (V)</Miho_Summoner_V_Hediff.label>
+  <Miho_Summoner_V_Hediff.description>Призывательница</Miho_Summoner_V_Hediff.description>
+  <Miho_Summoner_V_Hediff.stages.0.label>a</Miho_Summoner_V_Hediff.stages.0.label>
+
+  <Miho_Summon_SixHour.label>Оставшееся время</Miho_Summon_SixHour.label>
+  <Miho_Summon_SixHour.description>Оставшееся время</Miho_Summon_SixHour.description>
+  <Miho_Summon_SixHour.stages.0.label>a</Miho_Summon_SixHour.stages.0.label>
+  <Miho_Summon_SixHour.stages.1.label>b</Miho_Summon_SixHour.stages.1.label>
+
+  <Miho_Summon_SevenDay.label>Оставшееся время</Miho_Summon_SevenDay.label>
+  <Miho_Summon_SevenDay.description>Оставшееся время</Miho_Summon_SevenDay.description>
+  <Miho_Summon_SevenDay.stages.0.label>a</Miho_Summon_SevenDay.stages.0.label>
+  <Miho_Summon_SevenDay.stages.1.label>b</Miho_Summon_SevenDay.stages.1.label>
+
+  <Miho_Summon_Dead.label>Динамический срок службы механитов</Miho_Summon_Dead.label>
+  <Miho_Summon_Dead.description>Динамический срок службы механитов</Miho_Summon_Dead.description>
+
+  <Miho_Summon_DeadMech.label>Разобрано на ресурсы</Miho_Summon_DeadMech.label>
+  <Miho_Summon_DeadMech.description>Разобрано на ресурсы</Miho_Summon_DeadMech.description>
+
+
+</LanguageData>

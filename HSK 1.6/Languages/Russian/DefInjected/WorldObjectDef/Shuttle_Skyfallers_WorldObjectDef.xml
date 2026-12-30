@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- Odyssey\Defs\Shuttle_Skyfallers.xml -->
+	
+	<!-- EN: Miho Ornithopter -->
+	<Miho_Shuttle.label>Крейсерский орнитоптер Михо</Miho_Shuttle.label>
+	<!-- EN: A Miho Ornithopter in flight. -->
+	<Miho_Shuttle.description>Орнитоптер Михо в полёте.</Miho_Shuttle.description>
+	
+	<!-- EN: Miho Ornithopter -->
+	<Miho_Shuttle_Civ.label>Гражданский орнитоптер Михо</Miho_Shuttle_Civ.label>
+	<!-- EN: A Miho Ornithopter in flight. -->
+	<Miho_Shuttle_Civ.description>Орнитоптер Михо в полёте.</Miho_Shuttle_Civ.description>
+</LanguageData>

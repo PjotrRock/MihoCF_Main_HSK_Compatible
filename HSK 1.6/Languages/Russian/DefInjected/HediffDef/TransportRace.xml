@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Drone_Psybase.label>Переключение на псибазу</Miho_Drone_Psybase.label>
+  <Miho_Drone_Psybase.description>Переключение на псибазу</Miho_Drone_Psybase.description>
+  <Miho_Drone_Psybase.comps.0.settings.things.0.copyParent.name>true</Miho_Drone_Psybase.comps.0.settings.things.0.copyParent.name>
+
+
+</LanguageData>

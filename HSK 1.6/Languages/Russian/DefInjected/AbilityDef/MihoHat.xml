@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Ability_Command_Charge.label>Команда: В атаку!</Miho_Ability_Command_Charge.label>
+  <Miho_Ability_Command_Charge.description>Отдаёт эффективный приказ к атаке с помощью пси-телепатии.</Miho_Ability_Command_Charge.description>
+
+  <Miho_Ability_Command_Mental.label>Команда: Воодушевление</Miho_Ability_Command_Mental.label>
+  <Miho_Ability_Command_Mental.description>Воодушевляет окружающих с помощью пси-телепатии.</Miho_Ability_Command_Mental.description>
+
+
+</LanguageData>

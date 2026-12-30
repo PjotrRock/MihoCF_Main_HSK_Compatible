@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_DesertSphex.label>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.label>
+  <Miho_Mech_DesertSphex.labelPlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.labelPlural>
+  <Miho_Mech_DesertSphex.lifeStages.0.label>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.lifeStages.0.label>
+  <Miho_Mech_DesertSphex.lifeStages.0.labelPlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.lifeStages.0.labelPlural>
+  <Miho_Mech_DesertSphex.lifeStages.0.labelMale>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.lifeStages.0.labelMale>
+  <Miho_Mech_DesertSphex.lifeStages.0.labelMalePlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.lifeStages.0.labelMalePlural>
+  <Miho_Mech_DesertSphex.lifeStages.0.labelFemale>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.lifeStages.0.labelFemale>
+  <Miho_Mech_DesertSphex.lifeStages.0.labelFemalePlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_DesertSphex.lifeStages.1.label>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.lifeStages.1.label>
+  <Miho_Mech_DesertSphex.lifeStages.1.labelPlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.lifeStages.1.labelPlural>
+  <Miho_Mech_DesertSphex.lifeStages.1.labelMale>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.lifeStages.1.labelMale>
+  <Miho_Mech_DesertSphex.lifeStages.1.labelMalePlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.lifeStages.1.labelMalePlural>
+  <Miho_Mech_DesertSphex.lifeStages.1.labelFemale>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.lifeStages.1.labelFemale>
+  <Miho_Mech_DesertSphex.lifeStages.1.labelFemalePlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_DesertSphex.labelMale>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.labelMale>
+  <Miho_Mech_DesertSphex.labelMalePlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.labelMalePlural>
+  <Miho_Mech_DesertSphex.labelFemale>орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.labelFemale>
+  <Miho_Mech_DesertSphex.labelFemalePlural>орнитоптеры (сельскохозяйственные)</Miho_Mech_DesertSphex.labelFemalePlural>
+
+  <Miho_Mech_DesertSphexExplosion_PawnKind.label>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.label>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.labelPlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.labelPlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.label>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.label>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelPlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelPlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelMale>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelMale>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelMalePlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelMalePlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelFemale>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelFemale>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelFemalePlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.label>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.label>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelPlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelPlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelMale>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelMale>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelMalePlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelMalePlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelFemale>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelFemale>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelFemalePlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.labelMale>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.labelMale>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.labelMalePlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.labelMalePlural>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.labelFemale>орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.labelFemale>
+  <Miho_Mech_DesertSphexExplosion_PawnKind.labelFemalePlural>орнитоптеры (камикадзе)</Miho_Mech_DesertSphexExplosion_PawnKind.labelFemalePlural>
+
+
+</LanguageData>

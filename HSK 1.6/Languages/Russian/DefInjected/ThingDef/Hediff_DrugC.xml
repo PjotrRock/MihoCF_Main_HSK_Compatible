@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PositiveFlower_ChildHuntress.label>Серебряная пилюля пробуждения пси-способностей (Охотник)</Miho_PositiveFlower_ChildHuntress.label>
+  <Miho_PositiveFlower_ChildHuntress.description>Серебряная пилюля, пробуждающая пси-способности. Не действует на михо, у которых уже есть пси-способности.</Miho_PositiveFlower_ChildHuntress.description>
+  <Miho_PositiveFlower_ChildHuntress.ingestible.ingestCommandString>Ввести {0}</Miho_PositiveFlower_ChildHuntress.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_ChildHuntress.ingestible.ingestReportString>Вводит {0}.</Miho_PositiveFlower_ChildHuntress.ingestible.ingestReportString>
+
+  <Miho_PositiveFlower_ChildShamaness.label>Серебряная пилюля пробуждения пси-способностей (Жрица)</Miho_PositiveFlower_ChildShamaness.label>
+  <Miho_PositiveFlower_ChildShamaness.description>Серебряная пилюля, пробуждающая пси-способности. Не действует на михо, у которых уже есть пси-способности.</Miho_PositiveFlower_ChildShamaness.description>
+  <Miho_PositiveFlower_ChildShamaness.ingestible.ingestCommandString>Ввести {0}</Miho_PositiveFlower_ChildShamaness.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_ChildShamaness.ingestible.ingestReportString>Вводит {0}.</Miho_PositiveFlower_ChildShamaness.ingestible.ingestReportString>
+
+  <Miho_PositiveFlower_ChildSummoner.label>Серебряная пилюля пробуждения пси-способностей (Призыватель)</Miho_PositiveFlower_ChildSummoner.label>
+  <Miho_PositiveFlower_ChildSummoner.description>Серебряная пилюля, пробуждающая пси-способности. Не действует на михо, у которых уже есть пси-способности.</Miho_PositiveFlower_ChildSummoner.description>
+  <Miho_PositiveFlower_ChildSummoner.ingestible.ingestCommandString>Ввести {0}</Miho_PositiveFlower_ChildSummoner.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_ChildSummoner.ingestible.ingestReportString>Вводит {0}.</Miho_PositiveFlower_ChildSummoner.ingestible.ingestReportString>
+
+  <Miho_PositiveFlower_ChildTemptress.label>Серебряная пилюля пробуждения пси-способностей (Воин)</Miho_PositiveFlower_ChildTemptress.label>
+  <Miho_PositiveFlower_ChildTemptress.description>Серебряная пилюля, пробуждающая пси-способности. Не действует на михо, у которых уже есть пси-способности.</Miho_PositiveFlower_ChildTemptress.description>
+  <Miho_PositiveFlower_ChildTemptress.ingestible.ingestCommandString>Ввести {0}</Miho_PositiveFlower_ChildTemptress.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_ChildTemptress.ingestible.ingestReportString>Вводит {0}.</Miho_PositiveFlower_ChildTemptress.ingestible.ingestReportString>
+
+  <Miho_PositiveFlower_ChildTinker.label>Серебряная пилюля пробуждения пси-способностей (Умелец)</Miho_PositiveFlower_ChildTinker.label>
+  <Miho_PositiveFlower_ChildTinker.description>Серебряная пилюля, пробуждающая пси-способности. Не действует на михо, у которых уже есть пси-способности.</Miho_PositiveFlower_ChildTinker.description>
+  <Miho_PositiveFlower_ChildTinker.ingestible.ingestCommandString>Ввести {0}</Miho_PositiveFlower_ChildTinker.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_ChildTinker.ingestible.ingestReportString>Вводит {0}.</Miho_PositiveFlower_ChildTinker.ingestible.ingestReportString>
+
+  <Miho_PositiveFlower_ChildCelestial.label>Серебряная пилюля пробуждения пси-способностей (Небесный ткач)</Miho_PositiveFlower_ChildCelestial.label>
+  <Miho_PositiveFlower_ChildCelestial.description>Серебряная пилюля, пробуждающая пси-способности. Не действует на михо, у которых уже есть пси-способности.</Miho_PositiveFlower_ChildCelestial.description>
+  <Miho_PositiveFlower_ChildCelestial.ingestible.ingestCommandString>Ввести {0}</Miho_PositiveFlower_ChildCelestial.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_ChildCelestial.ingestible.ingestReportString>Вводит {0}.</Miho_PositiveFlower_ChildCelestial.ingestible.ingestReportString>
+
+
+</LanguageData>

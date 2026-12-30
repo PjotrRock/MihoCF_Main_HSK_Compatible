@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_HeavyMechCore.jobString>Создаёт механоида.</Miho_Mech_HeavyMechCore.jobString>
+  <Miho_Mech_HeavyMechCore.label>Создать большое механитское ядро</Miho_Mech_HeavyMechCore.label>
+  <Miho_Mech_HeavyMechCore.description>Создание большого механитского ядра.</Miho_Mech_HeavyMechCore.description>
+
+  <Miho_Mech_HeavyRocketCore.jobString>Создаёт механоида.</Miho_Mech_HeavyRocketCore.jobString>
+  <Miho_Mech_HeavyRocketCore.label>Создать артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.label>
+  <Miho_Mech_HeavyRocketCore.description>Создание артиллерийского компьютера михо.</Miho_Mech_HeavyRocketCore.description>
+
+
+</LanguageData>

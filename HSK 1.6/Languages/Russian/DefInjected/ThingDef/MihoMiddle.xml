@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_Middle_Militia.label>Броня пехотинца михо</Miho_Apparel_Middle_Militia.label>
+  <Miho_Apparel_Middle_Militia.description>Тактический бронежилет. Он не только прочный, но и, что более важно, сокращает время перезарядки.</Miho_Apparel_Middle_Militia.description>
+
+  <Miho_Apparel_Middle_Militia_Tan.label>Броня пехотинца михо (песочная)</Miho_Apparel_Middle_Militia_Tan.label>
+  <Miho_Apparel_Middle_Militia_Tan.description>Тактический бронежилет. Он не только прочный, но и, что более важно, сокращает время перезарядки.</Miho_Apparel_Middle_Militia_Tan.description>
+
+  <Miho_Apparel_Middle_MilitiaMedic.label>Броня медика михо</Miho_Apparel_Middle_MilitiaMedic.label>
+  <Miho_Apparel_Middle_MilitiaMedic.description>Тактический бронежилет. Содержит модуль, позволяющий использовать навык "Исцеляющее касание". Если навык уже изучен, его можно использовать ещё раз.</Miho_Apparel_Middle_MilitiaMedic.description>
+
+  <Miho_Apparel_Middle_MilitiaVest.label>Тактический жилет михо</Miho_Apparel_Middle_MilitiaVest.label>
+  <Miho_Apparel_Middle_MilitiaVest.description>Тактический жилет. Обладает некоторой защитой и, что более важно, сокращает время перезарядки.</Miho_Apparel_Middle_MilitiaVest.description>
+
+  <Miho_Apparel_Middle_Powered.label>Тяжёлая броня с экзоскелетом михо</Miho_Apparel_Middle_Powered.label>
+  <Miho_Apparel_Middle_Powered.description>Экзоскелет. На него можно устанавливать различные дополнительные модули.</Miho_Apparel_Middle_Powered.description>
+
+  <Miho_Apparel_Middle_PoweredMechanitor.label>Экзоскелет механатора михо</Miho_Apparel_Middle_PoweredMechanitor.label>
+  <Miho_Apparel_Middle_PoweredMechanitor.description>Экзоскелет со встроенным оборудованием механатора. Из-за наличия передовых компонентов он более уязвим к ударам, чем обычная тяжёлая броня с экзоскелетом.</Miho_Apparel_Middle_PoweredMechanitor.description>
+
+  <Miho_Apparel_Middle_PoweredWorker.label>Защитный экзоскелет михо</Miho_Apparel_Middle_PoweredWorker.label>
+  <Miho_Apparel_Middle_PoweredWorker.description>Экзоскелет. Он не защищает пользователя, но позволяет даже хрупкому михо легко переносить тяжёлые грузы.</Miho_Apparel_Middle_PoweredWorker.description>
+
+
+</LanguageData>

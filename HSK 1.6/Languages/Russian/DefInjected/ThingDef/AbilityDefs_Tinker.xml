@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_HackingSlow -->
+
+  <Miho_NeuroSlow_Proj.label>Нейрозамедление</Miho_NeuroSlow_Proj.label>
+
+
+  <!-- Miho_Ability_HackingKill -->
+
+  <Miho_NeuroKill_Proj.label>Нейроубийство</Miho_NeuroKill_Proj.label>
+
+
+  <!-- Miho_Ability_SpawnGenerator -->
+
+  <Miho_UnstablePowerCell.label>Полевой термоядерный реактор</Miho_UnstablePowerCell.label>
+  <Miho_UnstablePowerCell.description>Полевой термоядерный реактор, подходящий для чрезвычайных ситуаций или кемпинга. Исчезает через день.</Miho_UnstablePowerCell.description>
+  
+  <Miho_Ability_Agneyastra_Skyfaller.label>Агнеястра</Miho_Ability_Agneyastra_Skyfaller.label>
+
+
+</LanguageData>

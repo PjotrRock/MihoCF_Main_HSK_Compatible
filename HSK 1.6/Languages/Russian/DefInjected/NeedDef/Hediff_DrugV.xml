@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Chemical_Miho_PositiveFlower_Juice.label>Зависимость от солнечного цветка</Chemical_Miho_PositiveFlower_Juice.label>
+  <Chemical_Miho_PositiveFlower_Juice.description>При зависимости от сока солнечного цветка необходимо регулярно принимать его, чтобы избежать побочных эффектов.</Chemical_Miho_PositiveFlower_Juice.description>
+
+
+  <!-- Tea addiction -->
+
+  <Chemical_Miho_PositiveFlower_Tea.label>Лёгкая зависимость от солнечного цветка</Chemical_Miho_PositiveFlower_Tea.label>
+  <Chemical_Miho_PositiveFlower_Tea.description>Михо должны периодически употреблять препараты из солнечного цветка, чтобы не потерять свои животные инстинкты.</Chemical_Miho_PositiveFlower_Tea.description>
+
+
+</LanguageData>

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Обычный михо -->
+  <Xeno_CelestialMiho.label>Обычный михо</Xeno_CelestialMiho.label>
+  <Xeno_CelestialMiho.description>Самый распространённый тип михо, оптимально приспособленный для выживания в умеренном климате.</Xeno_CelestialMiho.description>
+  <Xeno_CelestialMiho.descriptionShort>Самый распространённый тип михо, оптимально приспособленный для выживания в умеренном климате.</Xeno_CelestialMiho.descriptionShort>
+
+  <!-- Артикос михо -->
+  <Xeno_CelestialMiho_Arctic.label>Артикос михо</Xeno_CelestialMiho_Arctic.label>
+  <Xeno_CelestialMiho_Arctic.description>Михо-артикос, благодаря правилу Бергмана и маленьким ушам, хорошо переносят холод. Из-за индустриализации северного полушария у них развилась небольшая устойчивость к токсинам. Однако, возможно, из-за того, что энергия, предназначенная для мозга, уходит на обогрев, они немного утратили социальные навыки. Впрочем, их общительность всё равно на уровне обычного человека.</Xeno_CelestialMiho_Arctic.description>
+  <Xeno_CelestialMiho_Arctic.descriptionShort>Михо-артикос, благодаря правилу Бергмана и маленьким ушам, хорошо переносят холод. Из-за индустриализации северного полушария у них развилась небольшая устойчивость к токсинам. Однако они немного утратили социальные навыки, так как энергия уходит на обогрев.</Xeno_CelestialMiho_Arctic.descriptionShort>
+  
+  <!-- Конис михо -->
+  <Xeno_CelestialMiho_Desert.label>Конис михо</Xeno_CelestialMiho_Desert.label>
+  <Xeno_CelestialMiho_Desert.description>Михо-конис — превосходные инженеры и торговцы. Они любопытны и хорошо переносят жару. Однако, поскольку они доверяют многие задачи машинам, их считают более ленивыми, чем обычных михо.</Xeno_CelestialMiho_Desert.description>
+  <Xeno_CelestialMiho_Desert.descriptionShort>Михо-конис — превосходные инженеры и торговцы. Они любопытны, хорошо переносят жару, но считаются более ленивыми из-за использования машин.</Xeno_CelestialMiho_Desert.descriptionShort>
+
+  <!-- Продромос михо -->
+  <Xeno_CelestialMiho_Highland.label>Продромос михо</Xeno_CelestialMiho_Highland.label>
+  <Xeno_CelestialMiho_Highland.description>Михо-продромос — чрезвычайно агрессивные и эффективные убийцы, приспособленные для ведения боевых действий в контролируемых условиях. Они генетически зависимы от го-сока.</Xeno_CelestialMiho_Highland.description>
+  <Xeno_CelestialMiho_Highland.descriptionShort>Михо-продромос — чрезвычайно агрессивные и эффективные убийцы, приспособленные для ведения боевых действий. Они генетически зависимы от го-сока.</Xeno_CelestialMiho_Highland.descriptionShort>
+
+  <!-- Форне михо -->
+  <Xeno_CelestialMiho_Highmate.label>Форне михо</Xeno_CelestialMiho_Highmate.label>
+  <Xeno_CelestialMiho_Highmate.description>Созданные для оказания «особых» услуг в развитых мирах, михо-куртизанки обладают выдающимися социальными навыками и пси-способностями к очарованию. Они демонстрируют большой талант в большинстве ситуаций, связанных с гостеприимством, но, к сожалению, с трудом преуспевают в других областях.</Xeno_CelestialMiho_Highmate.description>
+  <Xeno_CelestialMiho_Highmate.descriptionShort>Михо-куртизанки, созданные для «особых» услуг. Обладают выдающимися социальными навыками и пси-очарованием, но плохо справляются с другими задачами.</Xeno_CelestialMiho_Highmate.descriptionShort>
+
+  <!-- Кенос михо -->
+  <Xeno_CelestialMiho_Voidborn.label>Кенос михо</Xeno_CelestialMiho_Voidborn.label>
+  <Xeno_CelestialMiho_Voidborn.description>Михо, идеально приспособленные к жизни в невесомости. Эти генетически модифицированные создания более хрупкие, чем их наземные собратья, и бесплодны, чтобы предотвратить мальтузианскую катастрофу в космосе. Взамен они обладают очень высокими навыками добычи на астероидах и строительства, а также милыми жабрами.</Xeno_CelestialMiho_Voidborn.description>
+  <Xeno_CelestialMiho_Voidborn.descriptionShort>Михо, приспособленные к жизни в космосе. Хрупкие и бесплодные, но превосходные шахтёры и строители. У них есть милые жабры.</Xeno_CelestialMiho_Voidborn.descriptionShort>
+
+</LanguageData>

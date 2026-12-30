@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Mech_HeavyMechCore.label>Miho Large Mech Core</Miho_Mech_HeavyMechCore.label>
+	<Miho_Mech_HeavyMechCore.description>A massive engine used in the largest Miho mechanoids.</Miho_Mech_HeavyMechCore.description>
+
+	<Miho_Mech_HeavyRocketCore.label>Miho Artillery Computer</Miho_Mech_HeavyRocketCore.label>
+	<Miho_Mech_HeavyRocketCore.description>A computer chip that manages loading, heat dissipation, and firing multi-stage mechanoids rockets.</Miho_Mech_HeavyRocketCore.description>
+
+</LanguageData>

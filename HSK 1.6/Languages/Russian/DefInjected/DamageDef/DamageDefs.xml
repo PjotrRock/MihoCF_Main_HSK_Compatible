@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_MagicBombHawk.label>аркано-механит</Miho_MagicBombHawk.label>
+  <Miho_MagicBombHawk.deathMessage>{0} погиб(ла) от взрыва.</Miho_MagicBombHawk.deathMessage>
+
+  <Miho_MagicBomb.label>аркано-механит</Miho_MagicBomb.label>
+  <Miho_MagicBomb.deathMessage>{0} погиб(ла) от взрыва.</Miho_MagicBomb.deathMessage>
+
+  <Miho_MagicBombBatto.label>аркано-механит</Miho_MagicBombBatto.label>
+  <Miho_MagicBombBatto.deathMessage>{0} погиб(ла) от пореза.</Miho_MagicBombBatto.deathMessage>
+
+  <Miho_MagicBombBig.label>аркано-механит</Miho_MagicBombBig.label>
+  <Miho_MagicBombBig.deathMessage>{0} погиб(ла) от взрыва.</Miho_MagicBombBig.deathMessage>
+
+  <Miho_MagicBombEMP.label>аркано-механит</Miho_MagicBombEMP.label>
+  <Miho_MagicBombEMP.deathMessage>{0} убит(а) лучом.</Miho_MagicBombEMP.deathMessage>
+
+  <Miho_MagicBombGaze.label>аркано-механит</Miho_MagicBombGaze.label>
+  <Miho_MagicBombGaze.deathMessage>{0} убит(а) лучом.</Miho_MagicBombGaze.deathMessage>
+
+  <Miho_MagicBombAnalysis.label>аркано-механит</Miho_MagicBombAnalysis.label>
+  <Miho_MagicBombAnalysis.deathMessage>{0} убит(а) лучом.</Miho_MagicBombAnalysis.deathMessage>
+  
+  <MihoMeltyPlasma.label>плазма</MihoMeltyPlasma.label>
+  <MihoMeltyPlasma.deathMessage>{0} расплавился(ась).</MihoMeltyPlasma.deathMessage>
+  
+  <MihoFieryPlasma.label>плазма</MihoFieryPlasma.label>
+  <MihoFieryPlasma.deathMessage>{0} расплавился(ась).</MihoFieryPlasma.deathMessage>
+
+
+</LanguageData>

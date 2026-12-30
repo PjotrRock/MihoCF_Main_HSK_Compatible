@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Tinker_Start_Hediff.label>Механик (акклиматизация)</Miho_Tinker_Start_Hediff.label>
+  <Miho_Tinker_Start_Hediff.description>Механик</Miho_Tinker_Start_Hediff.description>
+  <Miho_Tinker_Start_Hediff.stages.0.label>a</Miho_Tinker_Start_Hediff.stages.0.label>
+  <Miho_Tinker_Start_Hediff.stages.1.label>c</Miho_Tinker_Start_Hediff.stages.1.label>
+  <Miho_Tinker_Start_Hediff.stages.2.label>d</Miho_Tinker_Start_Hediff.stages.2.label>
+  <Miho_Tinker_Start_Hediff.stages.3.label>e</Miho_Tinker_Start_Hediff.stages.3.label>
+  <Miho_Tinker_Start_Hediff.stages.4.label>f</Miho_Tinker_Start_Hediff.stages.4.label>
+  <Miho_Tinker_Start_Hediff.stages.5.label>g</Miho_Tinker_Start_Hediff.stages.5.label>
+
+  <Miho_Tinker_I_Hediff.label>Механик (I)</Miho_Tinker_I_Hediff.label>
+  <Miho_Tinker_I_Hediff.description>Механик</Miho_Tinker_I_Hediff.description>
+  <Miho_Tinker_I_Hediff.stages.0.label>a</Miho_Tinker_I_Hediff.stages.0.label>
+  <Miho_Tinker_I_Hediff.stages.1.label>b</Miho_Tinker_I_Hediff.stages.1.label>
+  <Miho_Tinker_I_Hediff.stages.2.label>c</Miho_Tinker_I_Hediff.stages.2.label>
+  <Miho_Tinker_I_Hediff.stages.3.label>d</Miho_Tinker_I_Hediff.stages.3.label>
+
+  <Miho_Tinker_II_Hediff.label>Механик (II)</Miho_Tinker_II_Hediff.label>
+  <Miho_Tinker_II_Hediff.description>Механик</Miho_Tinker_II_Hediff.description>
+  <Miho_Tinker_II_Hediff.stages.0.label>a</Miho_Tinker_II_Hediff.stages.0.label>
+  <Miho_Tinker_II_Hediff.stages.1.label>b</Miho_Tinker_II_Hediff.stages.1.label>
+  <Miho_Tinker_II_Hediff.stages.2.label>c</Miho_Tinker_II_Hediff.stages.2.label>
+  <Miho_Tinker_II_Hediff.stages.3.label>d</Miho_Tinker_II_Hediff.stages.3.label>
+
+  <Miho_Tinker_III_Hediff.label>Механик (III)</Miho_Tinker_III_Hediff.label>
+  <Miho_Tinker_III_Hediff.description>Механик</Miho_Tinker_III_Hediff.description>
+  <Miho_Tinker_III_Hediff.stages.0.label>a</Miho_Tinker_III_Hediff.stages.0.label>
+  <Miho_Tinker_III_Hediff.stages.1.label>b</Miho_Tinker_III_Hediff.stages.1.label>
+  <Miho_Tinker_III_Hediff.stages.2.label>c</Miho_Tinker_III_Hediff.stages.2.label>
+  <Miho_Tinker_III_Hediff.stages.3.label>d</Miho_Tinker_III_Hediff.stages.3.label>
+
+  <Miho_Tinker_IV_Hediff.label>Механик (IV)</Miho_Tinker_IV_Hediff.label>
+  <Miho_Tinker_IV_Hediff.description>Механик</Miho_Tinker_IV_Hediff.description>
+  <Miho_Tinker_IV_Hediff.stages.0.label>a</Miho_Tinker_IV_Hediff.stages.0.label>
+  <Miho_Tinker_IV_Hediff.stages.1.label>b</Miho_Tinker_IV_Hediff.stages.1.label>
+  <Miho_Tinker_IV_Hediff.stages.2.label>c</Miho_Tinker_IV_Hediff.stages.2.label>
+  <Miho_Tinker_IV_Hediff.stages.3.label>d</Miho_Tinker_IV_Hediff.stages.3.label>
+
+  <Miho_Tinker_V_Hediff.label>Механик (V)</Miho_Tinker_V_Hediff.label>
+  <Miho_Tinker_V_Hediff.description>Механик</Miho_Tinker_V_Hediff.description>
+  <Miho_Tinker_V_Hediff.stages.0.label>a</Miho_Tinker_V_Hediff.stages.0.label>
+
+  <Miho_Skill_I_Repair_Hediff.label>Ремонт</Miho_Skill_I_Repair_Hediff.label>
+  <Miho_Skill_I_Repair_Hediff.description>Ремонт</Miho_Skill_I_Repair_Hediff.description>
+
+  <Miho_Skill_II_Armor_Hediff.label>Броня</Miho_Skill_II_Armor_Hediff.label>
+  <Miho_Skill_II_Armor_Hediff.description>Броня</Miho_Skill_II_Armor_Hediff.description>
+
+  <Miho_Skill_II_Accuracy_Hediff.label>Наводка</Miho_Skill_II_Accuracy_Hediff.label>
+  <Miho_Skill_II_Accuracy_Hediff.description>Наводка</Miho_Skill_II_Accuracy_Hediff.description>
+
+  <Miho_Skill_III_Overclock_Hediff.label>Разгон</Miho_Skill_III_Overclock_Hediff.label>
+  <Miho_Skill_III_Overclock_Hediff.description>Разгон</Miho_Skill_III_Overclock_Hediff.description>
+
+  <Miho_Skill_IV_BulletHell_Hediff.label>Шквал</Miho_Skill_IV_BulletHell_Hediff.label>
+  <Miho_Skill_IV_BulletHell_Hediff.description>Шквал</Miho_Skill_IV_BulletHell_Hediff.description>
+
+  <Miho_Skill_III_HackingSlow_Hediff.label>Пожирание сознания</Miho_Skill_III_HackingSlow_Hediff.label>
+  <Miho_Skill_III_HackingSlow_Hediff.description>Пожирание сознания</Miho_Skill_III_HackingSlow_Hediff.description>
+
+  <Miho_Skill_IV_SpawnGenerator_Hediff.label>Энергетическая поддержка</Miho_Skill_IV_SpawnGenerator_Hediff.label>
+  <Miho_Skill_IV_SpawnGenerator_Hediff.description>Энергетическая поддержка</Miho_Skill_IV_SpawnGenerator_Hediff.description>
+
+
+</LanguageData>

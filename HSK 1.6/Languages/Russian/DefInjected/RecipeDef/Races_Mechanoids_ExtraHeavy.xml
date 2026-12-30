@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Bulgasal.jobString>Создаёт механоида.</Miho_Mech_Bulgasal.jobString>
+  <Miho_Mech_Bulgasal.label>Создать многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.label>
+  <Miho_Mech_Bulgasal.description>Создание многоногого тяжёлого танка (противотанкового).</Miho_Mech_Bulgasal.description>
+
+  <Miho_Mech_BulgasalSiege.jobString>Создаёт механоида.</Miho_Mech_BulgasalSiege.jobString>
+  <Miho_Mech_BulgasalSiege.label>Создать многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.label>
+  <Miho_Mech_BulgasalSiege.description>Создание многоногого тяжёлого танка (осадного).</Miho_Mech_BulgasalSiege.description>
+
+  <Miho_Mech_BulgasalGrenade.jobString>Создаёт механоида.</Miho_Mech_BulgasalGrenade.jobString>
+  <Miho_Mech_BulgasalGrenade.label>Создать многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.label>
+  <Miho_Mech_BulgasalGrenade.description>Создание многоногого тяжёлого танка (шрапнельного).</Miho_Mech_BulgasalGrenade.description>
+
+
+</LanguageData>

@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Shamaness_Start_Hediff.label>Шаманка (акклиматизация)</Miho_Shamaness_Start_Hediff.label>
+  <Miho_Shamaness_Start_Hediff.description>Шаманка</Miho_Shamaness_Start_Hediff.description>
+  <Miho_Shamaness_Start_Hediff.stages.0.label>a</Miho_Shamaness_Start_Hediff.stages.0.label>
+  <Miho_Shamaness_Start_Hediff.stages.1.label>c</Miho_Shamaness_Start_Hediff.stages.1.label>
+  <Miho_Shamaness_Start_Hediff.stages.2.label>d</Miho_Shamaness_Start_Hediff.stages.2.label>
+  <Miho_Shamaness_Start_Hediff.stages.3.label>e</Miho_Shamaness_Start_Hediff.stages.3.label>
+  <Miho_Shamaness_Start_Hediff.stages.4.label>f</Miho_Shamaness_Start_Hediff.stages.4.label>
+  <Miho_Shamaness_Start_Hediff.stages.5.label>g</Miho_Shamaness_Start_Hediff.stages.5.label>
+
+  <Miho_Shamaness_I_Hediff.label>Шаманка (I)</Miho_Shamaness_I_Hediff.label>
+  <Miho_Shamaness_I_Hediff.description>Шаманка</Miho_Shamaness_I_Hediff.description>
+  <Miho_Shamaness_I_Hediff.stages.0.label>a</Miho_Shamaness_I_Hediff.stages.0.label>
+  <Miho_Shamaness_I_Hediff.stages.1.label>b</Miho_Shamaness_I_Hediff.stages.1.label>
+  <Miho_Shamaness_I_Hediff.stages.2.label>c</Miho_Shamaness_I_Hediff.stages.2.label>
+  <Miho_Shamaness_I_Hediff.stages.3.label>d</Miho_Shamaness_I_Hediff.stages.3.label>
+
+  <Miho_Shamaness_II_Hediff.label>Шаманка (II)</Miho_Shamaness_II_Hediff.label>
+  <Miho_Shamaness_II_Hediff.description>Шаманка</Miho_Shamaness_II_Hediff.description>
+  <Miho_Shamaness_II_Hediff.stages.0.label>a</Miho_Shamaness_II_Hediff.stages.0.label>
+  <Miho_Shamaness_II_Hediff.stages.1.label>b</Miho_Shamaness_II_Hediff.stages.1.label>
+  <Miho_Shamaness_II_Hediff.stages.2.label>c</Miho_Shamaness_II_Hediff.stages.2.label>
+  <Miho_Shamaness_II_Hediff.stages.3.label>d</Miho_Shamaness_II_Hediff.stages.3.label>
+
+  <Miho_Shamaness_III_Hediff.label>Шаманка (III)</Miho_Shamaness_III_Hediff.label>
+  <Miho_Shamaness_III_Hediff.description>Шаманка</Miho_Shamaness_III_Hediff.description>
+  <Miho_Shamaness_III_Hediff.stages.0.label>a</Miho_Shamaness_III_Hediff.stages.0.label>
+  <Miho_Shamaness_III_Hediff.stages.1.label>b</Miho_Shamaness_III_Hediff.stages.1.label>
+  <Miho_Shamaness_III_Hediff.stages.2.label>c</Miho_Shamaness_III_Hediff.stages.2.label>
+  <Miho_Shamaness_III_Hediff.stages.3.label>d</Miho_Shamaness_III_Hediff.stages.3.label>
+
+  <Miho_Shamaness_IV_Hediff.label>Шаманка (IV)</Miho_Shamaness_IV_Hediff.label>
+  <Miho_Shamaness_IV_Hediff.description>Шаманка</Miho_Shamaness_IV_Hediff.description>
+  <Miho_Shamaness_IV_Hediff.stages.0.label>a</Miho_Shamaness_IV_Hediff.stages.0.label>
+  <Miho_Shamaness_IV_Hediff.stages.1.label>b</Miho_Shamaness_IV_Hediff.stages.1.label>
+  <Miho_Shamaness_IV_Hediff.stages.2.label>c</Miho_Shamaness_IV_Hediff.stages.2.label>
+  <Miho_Shamaness_IV_Hediff.stages.3.label>d</Miho_Shamaness_IV_Hediff.stages.3.label>
+
+  <Miho_Shamaness_V_Hediff.label>Шаманка (V)</Miho_Shamaness_V_Hediff.label>
+  <Miho_Shamaness_V_Hediff.description>Шаманка</Miho_Shamaness_V_Hediff.description>
+  <Miho_Shamaness_V_Hediff.stages.0.label>d</Miho_Shamaness_V_Hediff.stages.0.label>
+
+
+</LanguageData>

@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MihoVFE_Hopper.label>Загрузочная воронка Михо</MihoVFE_Hopper.label>
+  <MihoVFE_Hopper.description>Загрузочная воронка для автоматической подачи ресурсов. Совместима не только с оборудованием Михо.</MihoVFE_Hopper.description>
+
+  <MihoVFE_ShaftFurnace.label>Доменная печь Михо</MihoVFE_ShaftFurnace.label>
+  <MihoVFE_ShaftFurnace.description>Большая доменная печь, предназначенная для производства керамики и стали.</MihoVFE_ShaftFurnace.description>
+
+  <MihoVFE_Silk.label>Гнездо шёлкопрядов «Хвахён»</MihoVFE_Silk.label>
+  <MihoVFE_Silk.description>Искусственное гнездо для разведения особых шёлкопрядов. Необходимо поддерживать темноту и высокую температуру, чтобы предотвратить массовую гибель колонии.</MihoVFE_Silk.description>
+
+</LanguageData>

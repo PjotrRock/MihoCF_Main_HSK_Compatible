@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MihoVFE_Mechanoids_BulgasalBase.label>Станция среднего боевого дрона (Испепелитель)</MihoVFE_Mechanoids_BulgasalBase.label>
+  <MihoVFE_Mechanoids_BulgasalBase.description>Станция для подзарядки и обслуживания среднего боевого дрона с испепелителем.</MihoVFE_Mechanoids_BulgasalBase.description>
+
+  <MihoVFE_Mechanoids_BulgasalBase_bolter.label>Станция среднего боевого дрона (Автопушка)</MihoVFE_Mechanoids_BulgasalBase_bolter.label>
+  <MihoVFE_Mechanoids_BulgasalBase_bolter.description>Станция для подзарядки и обслуживания среднего боевого дрона с автопушкой.</MihoVFE_Mechanoids_BulgasalBase_bolter.description>
+
+  <MihoVFE_Mechanoids_BulgasalBase_Melee.label>Станция среднего дрона-подрывника</MihoVFE_Mechanoids_BulgasalBase_Melee.label>
+  <MihoVFE_Mechanoids_BulgasalBase_Melee.description>Станция для подзарядки и обслуживания среднего дрона-подрывника.</MihoVFE_Mechanoids_BulgasalBase_Melee.description>
+
+  <MihoVFE_Mechanoids_SapsalBase.label>Станция легкобронированного дрона (Плазменная катапульта)</MihoVFE_Mechanoids_SapsalBase.label>
+  <MihoVFE_Mechanoids_SapsalBase.description>Станция для подзарядки и обслуживания легкобронированного дрона с плазменной катапультой.</MihoVFE_Mechanoids_SapsalBase.description>
+
+  <MihoVFE_Mechanoids_SapsalBase_LMG.label>Станция легкобронированного дрона (Пулемёт поддержки)</MihoVFE_Mechanoids_SapsalBase_LMG.label>
+  <MihoVFE_Mechanoids_SapsalBase_LMG.description>Станция для подзарядки и обслуживания легкобронированного дрона с пулемётом поддержки.</MihoVFE_Mechanoids_SapsalBase_LMG.description>
+
+  <MihoVFE_Mechanoids_MyeongIlBase.label>Станция командного дрона</MihoVFE_Mechanoids_MyeongIlBase.label>
+  <MihoVFE_Mechanoids_MyeongIlBase.description>Станция для подзарядки и обслуживания командного дрона.</MihoVFE_Mechanoids_MyeongIlBase.description>
+
+  <MihoVFE_Mechanoids_CleanerBase.label>Станция дрона-уборщика</MihoVFE_Mechanoids_CleanerBase.label>
+  <MihoVFE_Mechanoids_CleanerBase.description>Станция для подзарядки и обслуживания дрона-уборщика.</MihoVFE_Mechanoids_CleanerBase.description>
+
+  <MihoVFE_Mechanoids_LogiBase.label>Станция логистического дрона</MihoVFE_Mechanoids_LogiBase.label>
+  <MihoVFE_Mechanoids_LogiBase.description>Станция для подзарядки и обслуживания логистического дрона.</MihoVFE_Mechanoids_LogiBase.description>
+
+  <MihoVFE_Mechanoids_SecurityBase.label>Станция охранного дрона</MihoVFE_Mechanoids_SecurityBase.label>
+  <MihoVFE_Mechanoids_SecurityBase.description>Станция для подзарядки и обслуживания охранного дрона.</MihoVFE_Mechanoids_SecurityBase.description>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Ability_Jump.label>Jump</Miho_Ability_Jump.label>
+	<Miho_Ability_Jump.description>Perfom a leap strengthened by mechanites.</Miho_Ability_Jump.description>
+
+	<Miho_Ability_Shield.label>Fox Shield</Miho_Ability_Shield.label>
+	<Miho_Ability_Shield.description>Create a shield similar to an interceptor protection device that uses mechanites to intercept low-momentum projectiles.</Miho_Ability_Shield.description>
+
+	<Miho_Ability_BerserkPulse.label>Pulse of Doom</Miho_Ability_BerserkPulse.label>
+	<Miho_Ability_BerserkPulse.description>Generate an overwhelming rush of rage in everyone near the target area.</Miho_Ability_BerserkPulse.description>
+
+	<Miho_Ability_Batto.label>Battō</Miho_Ability_Batto.label>
+	<Miho_Ability_Batto.description>A technique for quickly drawing a magical sword and killing enemies with a single blow.</Miho_Ability_Batto.description>
+
+	<Miho_Ability_Skip.label>Foxskip</Miho_Ability_Skip.label>
+	<Miho_Ability_Skip.description>Allows the user to teleport to a specific location.</Miho_Ability_Skip.description>
+
+	<Miho_Ability_Heal.label>Healing Touch</Miho_Ability_Heal.label>
+	<Miho_Ability_Heal.description>Radiates healing rays that heal the sick and closes wounds.</Miho_Ability_Heal.description>
+
+</LanguageData>
+

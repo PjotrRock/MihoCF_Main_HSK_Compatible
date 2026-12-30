@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\Apparels\MihoHat.xml -->
+	
+	<!-- EN: Masked -->
+	<Miho_EltexMask_Hediff.label>в маске</Miho_EltexMask_Hediff.label>
+	<!-- EN: Masked -->
+	<Miho_EltexMask_Hediff.labelNoun>в маске</Miho_EltexMask_Hediff.labelNoun>
+	<!-- EN: Masked -->
+	<Miho_EltexMask_Hediff.description>Носитель надел маску, скрывающую лицо.</Miho_EltexMask_Hediff.description>
+	
+	<!-- EN: Masked -->
+	<Miho_EltexCaptain_Hediff.label>в маске</Miho_EltexCaptain_Hediff.label>
+	<!-- EN: Masked -->
+	<Miho_EltexCaptain_Hediff.labelNoun>в маске</Miho_EltexCaptain_Hediff.labelNoun>
+	<!-- EN: Masked -->
+	<Miho_EltexCaptain_Hediff.description>Носитель надел маску капитана, скрывающую лицо.</Miho_EltexCaptain_Hediff.description>
+	
+	<!-- EN: 돌격 지휘 -->
+	<Miho_Command_Charge_Hediff.label>командование: В атаку!</Miho_Command_Charge_Hediff.label>
+	<!-- EN: "아무튼 꼬라박아! 그리고 이겨!" -->
+	<Miho_Command_Charge_Hediff.description>«Просто рвитесь вперёд! И победите!»</Miho_Command_Charge_Hediff.description>
+	
+	<!-- EN: 돌격 지휘 받음 -->
+	<Miho_Command_ChargeCommand_Hediff.label>под приказом: В атаку!</Miho_Command_ChargeCommand_Hediff.label>
+	<!-- EN: 돌격 지휘를 받았습니다. -->
+	<Miho_Command_ChargeCommand_Hediff.description>Получен приказ на атаку.</Miho_Command_ChargeCommand_Hediff.description>
+	
+	<!-- EN: 격려 -->
+	<Miho_Command_Mental_Hediff.label>воодушевление</Miho_Command_Mental_Hediff.label>
+	<!-- EN: "아무튼 열심히 해봐!" -->
+	<Miho_Command_Mental_Hediff.description>«Просто постарайтесь!»</Miho_Command_Mental_Hediff.description>
+	
+	<!-- EN: 격려 받음 -->
+	<Miho_Command_MentalCommand_Hediff.label>под воодушевлением</Miho_Command_MentalCommand_Hediff.label>
+	<!-- EN: 초능력으로 격려를 받아 무드 보너스를 받았습니다. -->
+	<Miho_Command_MentalCommand_Hediff.description>Получен бонус к настроению благодаря психическому воодушевлению.</Miho_Command_MentalCommand_Hediff.description>
+	<!-- EN: other -->
+	<Miho_Command_MentalCommand_Hediff.debugLabelExtra>прочее</Miho_Command_MentalCommand_Hediff.debugLabelExtra>
+	
+	<!-- EN: 아주 기초적인 임플란트 -->
+	<Miho_Pariah_Hediff.label>простейший имплантат</Miho_Pariah_Hediff.label>
+	<!-- EN: 아주 기초적인 임플란트 -->
+	<Miho_Pariah_Hediff.labelNoun>простейший имплантат</Miho_Pariah_Hediff.labelNoun>
+	<!-- EN: 아주 기초적인 임플란트. -->
+	<Miho_Pariah_Hediff.description>Крайне простой, базовый имплантат.</Miho_Pariah_Hediff.description>
+</LanguageData>

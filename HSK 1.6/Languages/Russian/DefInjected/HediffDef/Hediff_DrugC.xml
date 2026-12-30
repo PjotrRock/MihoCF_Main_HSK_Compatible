@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PositiveFlower_ChildHuntress_High.label>Расцвет охотницы</Miho_PositiveFlower_ChildHuntress_High.label>
+  <Miho_PositiveFlower_ChildHuntress_High.description>Расцвет охотницы</Miho_PositiveFlower_ChildHuntress_High.description>
+  <Miho_PositiveFlower_ChildHuntress_High.labelNoun>расцвет охотницы</Miho_PositiveFlower_ChildHuntress_High.labelNoun>
+
+  <Miho_PositiveFlower_ChildShamaness_High.label>Расцвет шаманки</Miho_PositiveFlower_ChildShamaness_High.label>
+  <Miho_PositiveFlower_ChildShamaness_High.description>Расцвет шаманки</Miho_PositiveFlower_ChildShamaness_High.description>
+  <Miho_PositiveFlower_ChildShamaness_High.labelNoun>расцвет шаманки</Miho_PositiveFlower_ChildShamaness_High.labelNoun>
+
+  <Miho_PositiveFlower_ChildSummoner_High.label>Расцвет призывательницы</Miho_PositiveFlower_ChildSummoner_High.label>
+  <Miho_PositiveFlower_ChildSummoner_High.description>Расцвет призывательницы</Miho_PositiveFlower_ChildSummoner_High.description>
+  <Miho_PositiveFlower_ChildSummoner_High.labelNoun>расцвет призывательницы</Miho_PositiveFlower_ChildSummoner_High.labelNoun>
+
+  <Miho_PositiveFlower_ChildTemptress_High.label>Расцвет воительницы</Miho_PositiveFlower_ChildTemptress_High.label>
+  <Miho_PositiveFlower_ChildTemptress_High.description>Расцвет воительницы</Miho_PositiveFlower_ChildTemptress_High.description>
+  <Miho_PositiveFlower_ChildTemptress_High.labelNoun>расцвет воительницы</Miho_PositiveFlower_ChildTemptress_High.labelNoun>
+
+  <Miho_PositiveFlower_ChildTinker_High.label>Расцвет механика</Miho_PositiveFlower_ChildTinker_High.label>
+  <Miho_PositiveFlower_ChildTinker_High.description>Расцвет механика</Miho_PositiveFlower_ChildTinker_High.description>
+  <Miho_PositiveFlower_ChildTinker_High.labelNoun>расцвет механика</Miho_PositiveFlower_ChildTinker_High.labelNoun>
+
+  <Miho_PositiveFlower_ChildCelestial_High.label>Расцвет небесного колдуна</Miho_PositiveFlower_ChildCelestial_High.label>
+  <Miho_PositiveFlower_ChildCelestial_High.description>Расцвет небесного колдуна</Miho_PositiveFlower_ChildCelestial_High.description>
+  <Miho_PositiveFlower_ChildCelestial_High.labelNoun>расцвет небесного колдуна</Miho_PositiveFlower_ChildCelestial_High.labelNoun>
+
+  <Miho_Nojob.label>Бездействие</Miho_Nojob.label>
+  <Miho_Nojob.description>Бездействие</Miho_Nojob.description>
+  <Miho_Nojob.stages.0.label>a</Miho_Nojob.stages.0.label>
+
+
+</LanguageData>

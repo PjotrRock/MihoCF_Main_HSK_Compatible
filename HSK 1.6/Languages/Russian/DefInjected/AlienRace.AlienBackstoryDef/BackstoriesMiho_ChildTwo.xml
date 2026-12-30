@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Child_FoxTwo.title>Просто лиса</Miho_Child_FoxTwo.title>
+  <Miho_Child_FoxTwo.titleShort>Лиса</Miho_Child_FoxTwo.titleShort>
+  <Miho_Child_FoxTwo.description>[PAWN_nameDef] была просто лисой. Никто не знает, как плачут лисы.</Miho_Child_FoxTwo.description>
+
+  <Miho_Child_RuralTwo.title>Деревенская лиса</Miho_Child_RuralTwo.title>
+  <Miho_Child_RuralTwo.titleShort>Деревенская лиса</Miho_Child_RuralTwo.titleShort>
+  <Miho_Child_RuralTwo.description>[PAWN_nameDef] была деревенской лисой. Обычно она охотилась на белок и кошек.</Miho_Child_RuralTwo.description>
+
+  <Miho_Child_HuntFoxTwo.title>Лиса-охотница</Miho_Child_HuntFoxTwo.title>
+  <Miho_Child_HuntFoxTwo.titleShort>Лиса-охотница</Miho_Child_HuntFoxTwo.titleShort>
+  <Miho_Child_HuntFoxTwo.description>[PAWN_nameDef] была потрясающей охотницей. Правда, никто так и не понял, что в ней было такого потрясающего.</Miho_Child_HuntFoxTwo.description>
+
+  <Miho_Child_OrphanTwo.title>Брошенная лиса</Miho_Child_OrphanTwo.title>
+  <Miho_Child_OrphanTwo.titleShort>Брошенная лиса</Miho_Child_OrphanTwo.titleShort>
+  <Miho_Child_OrphanTwo.description>[PAWN_nameDef] была либо брошена родителями, либо потеряла их. И всё же, ей удалось выжить.</Miho_Child_OrphanTwo.description>
+
+  <Miho_Child_GiftedTwo.title>Одарённая</Miho_Child_GiftedTwo.title>
+  <Miho_Child_GiftedTwo.titleShort>Одарённая</Miho_Child_GiftedTwo.titleShort>
+  <Miho_Child_GiftedTwo.description>[PAWN_nameDef] была лисой с высоким интеллектом. Только какой толк от того, что лиса умная?</Miho_Child_GiftedTwo.description>
+
+  <Miho_Child_DesertTwo.title>Пустынная лиса</Miho_Child_DesertTwo.title>
+  <Miho_Child_DesertTwo.titleShort>Пустынная лиса</Miho_Child_DesertTwo.titleShort>
+  <Miho_Child_DesertTwo.description>В буквальном смысле пустынная лиса. Она хорошо переносит жару.</Miho_Child_DesertTwo.description>
+
+  <Miho_Child_HatihoTwo.title>Лесная лиса</Miho_Child_HatihoTwo.title>
+  <Miho_Child_HatihoTwo.titleShort>Лесная лиса</Miho_Child_HatihoTwo.titleShort>
+  <Miho_Child_HatihoTwo.description>Будучи лесной лисой, [PAWN_nameDef] чуть лучше ладила с другими животными.</Miho_Child_HatihoTwo.description>
+
+  <Miho_Child_BraveTwo.title>Храбрая лиса</Miho_Child_BraveTwo.title>
+  <Miho_Child_BraveTwo.titleShort>Храбрая лиса</Miho_Child_BraveTwo.titleShort>
+  <Miho_Child_BraveTwo.description>Это храбрая лиса. Настолько храбрая, что у неё не было друзей.</Miho_Child_BraveTwo.description>
+
+
+</LanguageData>

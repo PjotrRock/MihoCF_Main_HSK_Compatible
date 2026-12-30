@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Pure stuffs: Basics -->
+
+  <Miho_MechCore.label>Отражающий механит-рой</Miho_MechCore.label>
+  <Miho_MechCore.description>Скопление механитов, позволяющее дронам михо без искусственного интеллекта выполнять команды.</Miho_MechCore.description>
+
+  <Miho_DroneLeg.label>Нога для среднего/тяжёлого дрона</Miho_DroneLeg.label>
+  <Miho_DroneLeg.description>Нога для среднего/тяжёлого дрона.</Miho_DroneLeg.description>
+
+  <Miho_DroneChassis.label>Шасси для среднего/тяжёлого дрона</Miho_DroneChassis.label>
+  <Miho_DroneChassis.description>Шасси для среднего/тяжёлого дрона.</Miho_DroneChassis.description>
+
+  <Miho_DroneArmor.label>Бронепластина для среднего/тяжёлого дрона</Miho_DroneArmor.label>
+  <Miho_DroneArmor.description>Бронепластина для среднего/тяжёлого дрона.</Miho_DroneArmor.description>
+
+  <Miho_Magma.label>остывшая магма</Miho_Magma.label>
+  <Miho_Magma.description>Остывшая магма. Может использоваться для производства керамики или выплавки стали.</Miho_Magma.description>
+
+  <Miho_CeramicDrill.label>керамический бур</Miho_CeramicDrill.label>
+  <Miho_CeramicDrill.description>Керамический бур. Менее прочный, чем пласталевый аналог.</Miho_CeramicDrill.description>
+
+  <Miho_PlasteelDrill.label>пласталевый бур</Miho_PlasteelDrill.label>
+  <Miho_PlasteelDrill.description>Бур из пластали. Очень прочный и долговечный.</Miho_PlasteelDrill.description>
+
+  </LanguageData>

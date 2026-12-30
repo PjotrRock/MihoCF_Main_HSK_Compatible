@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\Hediff_DrugV.xml -->
+	
+	<!-- EN: High on decoction -->
+	<Miho_PositiveFlower_Juice_High.label>Эффект отвара</Miho_PositiveFlower_Juice_High.label>
+	<!-- EN: high on decoction -->
+	<Miho_PositiveFlower_Juice_High.labelNoun>эффект отвара</Miho_PositiveFlower_Juice_High.labelNoun>
+	<!-- EN: 만병통치약! 신경열도 쭉 내려갑니다. -->
+	<Miho_PositiveFlower_Juice_High.description>Панацея от всех болезней! Эффективно снижает нейроперегрев.</Miho_PositiveFlower_Juice_High.description>
+	
+	<!-- EN: Neural heat dump -->
+	<Miho_EntropyDump_High.label>Сброс нейроперегрева</Miho_EntropyDump_High.label>
+	<!-- EN: neural heat dump -->
+	<Miho_EntropyDump_High.labelNoun>сброс нейроперегрева</Miho_EntropyDump_High.labelNoun>
+	<!-- EN: 신경열 떠넘기기 -->
+	<Miho_EntropyDump_High.description>Сброс нейроперегрева.</Miho_EntropyDump_High.description>
+	
+	<!-- EN: 태양화 위험약물 중독 -->
+	<Miho_PositiveFlower_Juice_Addiction.label>Зависимость от концентрата солнцецвета</Miho_PositiveFlower_Juice_Addiction.label>
+	<!-- EN: 태양화 위험약물에 중독되었습니다. -->
+	<Miho_PositiveFlower_Juice_Addiction.description>Возникла зависимость от опасного концентрата из солнцецвета.</Miho_PositiveFlower_Juice_Addiction.description>
+	<!-- EN: withdrawal -->
+	<Miho_PositiveFlower_Juice_Addiction.stages.1.label>ломка</Miho_PositiveFlower_Juice_Addiction.stages.1.label>
+	
+	<!-- EN: small -->
+	<Miho_PositiveFlower_Juice_Tolerance.stages.0.label>малая</Miho_PositiveFlower_Juice_Tolerance.stages.0.label>
+	<!-- EN: large -->
+	<Miho_PositiveFlower_Juice_Tolerance.stages.1.label>большая</Miho_PositiveFlower_Juice_Tolerance.stages.1.label>
+	<!-- EN: massive -->
+	<Miho_PositiveFlower_Juice_Tolerance.stages.2.label>огромная</Miho_PositiveFlower_Juice_Tolerance.stages.2.label>
+	<!-- EN: 태양화 위험약물 허용치 -->
+	<Miho_PositiveFlower_Juice_Tolerance.label>толерантность к концентрату солнцецвета</Miho_PositiveFlower_Juice_Tolerance.label>
+	<!-- EN: 태양화 위험약물 -->
+	<Miho_PositiveFlower_Juice_Tolerance.description>Толерантность к опасному веществу из солнцецвета.</Miho_PositiveFlower_Juice_Tolerance.description>
+	
+	<!-- EN: 태양화 경약물 중독 -->
+	<Miho_PositiveFlower_Tea_Addiction.label>Зависимость от чая из солнцецвета</Miho_PositiveFlower_Tea_Addiction.label>
+	<!-- EN: 태양화를 이용한 경약물에 딱히 휘험한 상황에 처하진 않습니다. 단지 특유의 꽃내음이 그리워질 뿐이죠. -->
+	<Miho_PositiveFlower_Tea_Addiction.description>Лёгкое вещество из солнцецвета не представляет большой опасности. Просто носитель начинает скучать по его особому цветочному аромату.</Miho_PositiveFlower_Tea_Addiction.description>
+	<!-- EN: withdrawal -->
+	<Miho_PositiveFlower_Tea_Addiction.stages.1.label>ломка</Miho_PositiveFlower_Tea_Addiction.stages.1.label>
+	
+	<!-- EN: small -->
+	<Miho_PositiveFlower_Tea_Tolerance.stages.0.label>малая</Miho_PositiveFlower_Tea_Tolerance.stages.0.label>
+	<!-- EN: large -->
+	<Miho_PositiveFlower_Tea_Tolerance.stages.1.label>большая</Miho_PositiveFlower_Tea_Tolerance.stages.1.label>
+	<!-- EN: massive -->
+	<Miho_PositiveFlower_Tea_Tolerance.stages.2.label>огромная</Miho_PositiveFlower_Tea_Tolerance.stages.2.label>
+	<!-- EN: 태양화 경약물 허용치 -->
+	<Miho_PositiveFlower_Tea_Tolerance.label>толерантность к чаю из солнцецвета</Miho_PositiveFlower_Tea_Tolerance.label>
+	<!-- EN: 태양화 경약물 -->
+	<Miho_PositiveFlower_Tea_Tolerance.description>Толерантность к лёгкому веществу из солнцецвета.</Miho_PositiveFlower_Tea_Tolerance.description>
+</LanguageData>

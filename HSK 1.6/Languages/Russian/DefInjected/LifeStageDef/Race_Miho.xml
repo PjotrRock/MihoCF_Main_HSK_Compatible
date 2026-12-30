@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\Race_Miho.xml -->
+	
+	<!-- EN: baby -->
+	<MiholikeBaby.label>младенец</MiholikeBaby.label>
+	<!-- EN: Mood represents how happy or stressed someone is. Babies with low mood are more likely to cry, while babies with a high mood are more likely to giggle. -->
+	<MiholikeBaby.customMoodTipString>Настроение показывает, насколько счастлив или подавлен человек. Младенцы с плохим настроением чаще плачут, а в хорошем расположении духа — чаще смеются.</MiholikeBaby.customMoodTipString>
+	<!-- EN: (.60, Infinity) -->
+	<MiholikeBaby.involuntarySleepMTBDaysFromRest.points.5>(.60, Infinity)</MiholikeBaby.involuntarySleepMTBDaysFromRest.points.5>
+	
+	<!-- EN: child -->
+	<MiholikeChild.label>ребёнок</MiholikeChild.label>
+	
+	<!-- EN: preteen -->
+	<MiholikePreTeenager.label>младший подросток</MiholikePreTeenager.label>
+	
+	<!-- EN: teenager -->
+	<MiholikeTeenager.label>подросток</MiholikeTeenager.label>
+	<!-- EN: teenage -->
+	<MiholikeTeenager.adjective>подростковый</MiholikeTeenager.adjective>
+</LanguageData>

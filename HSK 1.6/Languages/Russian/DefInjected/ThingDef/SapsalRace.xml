@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_SapsalArmorTan.label>Броня для «Сапсала»</Miho_Apparel_SapsalArmorTan.label>
+  <Miho_Apparel_SapsalArmorTan.description>Бронепластины, которые можно установить на «Сапсала».</Miho_Apparel_SapsalArmorTan.description>
+
+  <MihoMechGas.label>Механитовое топливо</MihoMechGas.label>
+  <MihoMechGas.description>Экстракт механитов. Непригоден для потребления людьми. Используется только в качестве топлива для дронов михо типа «Сапсал» и «Мёнгиль».</MihoMechGas.description>
+
+  <MihoMechEliteGas.label>Улучшенное механитовое топливо</MihoMechEliteGas.label>
+  <MihoMechEliteGas.description>Экстракт механитов, обогащённый плазменным теплом. Непригоден для потребления людьми. Используется только в качестве топлива для дронов типа «Булгасал» и «Мёнгиль», модифицированных в псибазу.</MihoMechEliteGas.description>
+
+
+</LanguageData>

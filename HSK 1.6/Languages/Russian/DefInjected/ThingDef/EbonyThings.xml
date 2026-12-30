@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Plant_Ebony_Silk.label>Огнешелковица</Plant_Ebony_Silk.label>
+  <Plant_Ebony_Silk.description>Гигантское тутовое дерево, на котором обитают огненные шелкопряды. Это плодородное дерево, с которого можно собирать ягоды круглый год.</Plant_Ebony_Silk.description>
+
+  <Miho_Ebony_SilkCloth.label>Огнешёлк</Miho_Ebony_SilkCloth.label>
+  <Miho_Ebony_SilkCloth.description>Огнешёлк — это красивый и теплоизолирующий шёлк, полученный путём сжигания коконов шелкопрядов, питающихся лекарственными травами.</Miho_Ebony_SilkCloth.description>
+
+  <Miho_Ebony_Mulberry.label>Ягоды огнешелковицы</Miho_Ebony_Mulberry.label>
+  <Miho_Ebony_Mulberry.description>Плоды огнешелковицы. Используются как ингредиент для лекарств и имеют превосходный вкус в сыром виде. Однако будьте осторожны, так как они быстро портятся.</Miho_Ebony_Mulberry.description>
+
+  <Miho_Ebony_Bonsai.label>Бонсай из огнешелковицы</Miho_Ebony_Bonsai.label>
+  <Miho_Ebony_Bonsai.description>Очень редкое и ценное дерево бонсай. Периодически производит огнешёлк.</Miho_Ebony_Bonsai.description>
+
+</LanguageData>

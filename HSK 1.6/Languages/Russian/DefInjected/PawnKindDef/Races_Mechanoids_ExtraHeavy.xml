@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Bulgasal.label>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.label>
+  <Miho_Mech_Bulgasal.labelPlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.labelPlural>
+  <Miho_Mech_Bulgasal.lifeStages.0.label>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.lifeStages.0.label>
+  <Miho_Mech_Bulgasal.lifeStages.0.labelPlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.lifeStages.0.labelPlural>
+  <Miho_Mech_Bulgasal.lifeStages.0.labelMale>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.lifeStages.0.labelMale>
+  <Miho_Mech_Bulgasal.lifeStages.0.labelMalePlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.lifeStages.0.labelMalePlural>
+  <Miho_Mech_Bulgasal.lifeStages.0.labelFemale>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.lifeStages.0.labelFemale>
+  <Miho_Mech_Bulgasal.lifeStages.0.labelFemalePlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_Bulgasal.lifeStages.1.label>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.lifeStages.1.label>
+  <Miho_Mech_Bulgasal.lifeStages.1.labelPlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.lifeStages.1.labelPlural>
+  <Miho_Mech_Bulgasal.lifeStages.1.labelMale>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.lifeStages.1.labelMale>
+  <Miho_Mech_Bulgasal.lifeStages.1.labelMalePlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.lifeStages.1.labelMalePlural>
+  <Miho_Mech_Bulgasal.lifeStages.1.labelFemale>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.lifeStages.1.labelFemale>
+  <Miho_Mech_Bulgasal.lifeStages.1.labelFemalePlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_Bulgasal.labelMale>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.labelMale>
+  <Miho_Mech_Bulgasal.labelMalePlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.labelMalePlural>
+  <Miho_Mech_Bulgasal.labelFemale>многоногий тяжёлый танк (противотанковый)</Miho_Mech_Bulgasal.labelFemale>
+  <Miho_Mech_Bulgasal.labelFemalePlural>многоногие тяжёлые танки (противотанковые)</Miho_Mech_Bulgasal.labelFemalePlural>
+
+  <Miho_Mech_BulgasalSiege.label>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.label>
+  <Miho_Mech_BulgasalSiege.labelPlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.labelPlural>
+  <Miho_Mech_BulgasalSiege.lifeStages.0.label>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.lifeStages.0.label>
+  <Miho_Mech_BulgasalSiege.lifeStages.0.labelPlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.lifeStages.0.labelPlural>
+  <Miho_Mech_BulgasalSiege.lifeStages.0.labelMale>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.lifeStages.0.labelMale>
+  <Miho_Mech_BulgasalSiege.lifeStages.0.labelMalePlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.lifeStages.0.labelMalePlural>
+  <Miho_Mech_BulgasalSiege.lifeStages.0.labelFemale>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.lifeStages.0.labelFemale>
+  <Miho_Mech_BulgasalSiege.lifeStages.0.labelFemalePlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_BulgasalSiege.lifeStages.1.label>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.lifeStages.1.label>
+  <Miho_Mech_BulgasalSiege.lifeStages.1.labelPlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.lifeStages.1.labelPlural>
+  <Miho_Mech_BulgasalSiege.lifeStages.1.labelMale>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.lifeStages.1.labelMale>
+  <Miho_Mech_BulgasalSiege.lifeStages.1.labelMalePlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.lifeStages.1.labelMalePlural>
+  <Miho_Mech_BulgasalSiege.lifeStages.1.labelFemale>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.lifeStages.1.labelFemale>
+  <Miho_Mech_BulgasalSiege.lifeStages.1.labelFemalePlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_BulgasalSiege.labelMale>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.labelMale>
+  <Miho_Mech_BulgasalSiege.labelMalePlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.labelMalePlural>
+  <Miho_Mech_BulgasalSiege.labelFemale>многоногий тяжёлый танк (осадный)</Miho_Mech_BulgasalSiege.labelFemale>
+  <Miho_Mech_BulgasalSiege.labelFemalePlural>многоногие тяжёлые танки (осадные)</Miho_Mech_BulgasalSiege.labelFemalePlural>
+
+  <Miho_Mech_BulgasalGrenade.label>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.label>
+  <Miho_Mech_BulgasalGrenade.labelPlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.labelPlural>
+  <Miho_Mech_BulgasalGrenade.lifeStages.0.label>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.lifeStages.0.label>
+  <Miho_Mech_BulgasalGrenade.lifeStages.0.labelPlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.lifeStages.0.labelPlural>
+  <Miho_Mech_BulgasalGrenade.lifeStages.0.labelMale>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.lifeStages.0.labelMale>
+  <Miho_Mech_BulgasalGrenade.lifeStages.0.labelMalePlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.lifeStages.0.labelMalePlural>
+  <Miho_Mech_BulgasalGrenade.lifeStages.0.labelFemale>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.lifeStages.0.labelFemale>
+  <Miho_Mech_BulgasalGrenade.lifeStages.0.labelFemalePlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_BulgasalGrenade.lifeStages.1.label>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.lifeStages.1.label>
+  <Miho_Mech_BulgasalGrenade.lifeStages.1.labelPlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.lifeStages.1.labelPlural>
+  <Miho_Mech_BulgasalGrenade.lifeStages.1.labelMale>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.lifeStages.1.labelMale>
+  <Miho_Mech_BulgasalGrenade.lifeStages.1.labelMalePlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.lifeStages.1.labelMalePlural>
+  <Miho_Mech_BulgasalGrenade.lifeStages.1.labelFemale>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.lifeStages.1.labelFemale>
+  <Miho_Mech_BulgasalGrenade.lifeStages.1.labelFemalePlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_BulgasalGrenade.labelMale>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.labelMale>
+  <Miho_Mech_BulgasalGrenade.labelMalePlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.labelMalePlural>
+  <Miho_Mech_BulgasalGrenade.labelFemale>многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.labelFemale>
+  <Miho_Mech_BulgasalGrenade.labelFemalePlural>многоногие тяжёлые танки (шрапнельные)</Miho_Mech_BulgasalGrenade.labelFemalePlural>
+
+
+</LanguageData>

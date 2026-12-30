@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_EltexCaptain_Thought.stages.0.label>Высокомерие</Miho_EltexCaptain_Thought.stages.0.label>
+  <Miho_EltexCaptain_Thought.stages.0.description>Ты не видишь эту форму? Мне нужно больше привилегий!</Miho_EltexCaptain_Thought.stages.0.description>
+
+  <Miho_Command_MentalCommand_Hediff_Thought.stages.0.label>Воодушевление</Miho_Command_MentalCommand_Hediff_Thought.stages.0.label>
+  <Miho_Command_MentalCommand_Hediff_Thought.stages.0.description>Когда поселенец с повязкой на руке говорит мне такие слова, я чувствую прилив сил.</Miho_Command_MentalCommand_Hediff_Thought.stages.0.description>
+
+
+</LanguageData>

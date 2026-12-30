@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Tail_Thought.stages.2.label>Воодушевление</Miho_Tail_Thought.stages.2.label>
+  <Miho_Tail_Thought.stages.2.description>Столько всего интересного! Кажется, я нашёл(а) своё призвание. (виляет хвостом)</Miho_Tail_Thought.stages.2.description>
+
+  <MihoNuzzled.stages.0.label>Потёрлись об меня</MihoNuzzled.stages.0.label>
+  <MihoNuzzled.stages.0.description>Это низшее существо, которое ни в чём не лучше меня, любят только за то, что оно милое? Я этого не потерплю.</MihoNuzzled.stages.0.description>
+  <MihoNuzzled.stages.1.label>Потёрлись об меня</MihoNuzzled.stages.1.label>
+  <MihoNuzzled.stages.1.description>Это низшее существо, которое ни в чём не лучше меня, любят только за то, что оно милое? Я этого не потерплю.</MihoNuzzled.stages.1.description>
+
+  <MihoKilledMyBondedAnimal.stages.0.label>избавился(ась) от своего имущества</MihoKilledMyBondedAnimal.stages.0.label>
+
+  <MihoBondedAnimalMaster.stages.0.label>Хозяин(ка) {0}</MihoBondedAnimalMaster.stages.0.label>
+  <MihoBondedAnimalMaster.stages.0.description>Странное чувство... это низшее существо служит мне.</MihoBondedAnimalMaster.stages.0.description>
+  <MihoBondedAnimalMaster.stages.1.label>Хозяин(ка) {0}</MihoBondedAnimalMaster.stages.1.label>
+  <MihoBondedAnimalMaster.stages.1.description>Странное чувство... это низшее существо служит мне.</MihoBondedAnimalMaster.stages.1.description>
+
+  <MihoNotBondedAnimalMaster.stages.0.label>Не хозяин(ка) {0}</MihoNotBondedAnimalMaster.stages.0.label>
+  <MihoNotBondedAnimalMaster.stages.0.description>Какое мне до этого дело?</MihoNotBondedAnimalMaster.stages.0.description>
+  <MihoNotBondedAnimalMaster.stages.1.label>Не хозяин(ка) {0}</MihoNotBondedAnimalMaster.stages.1.label>
+  <MihoNotBondedAnimalMaster.stages.1.description>Какое мне до этого дело?</MihoNotBondedAnimalMaster.stages.1.description>
+
+  <MihoAteInariZushi.stages.0.label>Съел(а) инаридзуси</MihoAteInariZushi.stages.0.label>
+  <MihoAteInariZushi.stages.0.description>Вкус моей души! Обожаю!</MihoAteInariZushi.stages.0.description>
+
+  <NotMihoAteInariZushi.stages.0.label>Съел(а) инаридзуси</NotMihoAteInariZushi.stages.0.label>
+  <NotMihoAteInariZushi.stages.0.description>Приятный, лёгкий вкус.</NotMihoAteInariZushi.stages.0.description>
+
+
+</LanguageData>

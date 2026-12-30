@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Ammo -->
+
+  <Ammo_75x300mmMiho_Thermobaric.label>плазменный термобарический патрон михо 75x300мм</Ammo_75x300mmMiho_Thermobaric.label>
+  <Ammo_75x300mmMiho_Thermobaric.description>Крупнокалиберный патрон для автопушек и зенитных орудий.</Ammo_75x300mmMiho_Thermobaric.description>
+  
+  <!-- Projectiles -->
+
+  <Bullet_75x300mmMiho_Thermobaric.label>плазменный термобарический снаряд 75x300мм</Bullet_75x300mmMiho_Thermobaric.label>
+
+
+</LanguageData>

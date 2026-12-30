@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_ShuttleIncoming.label>Орнитоптер Михо (прибывает)</Miho_ShuttleIncoming.label>
+  <Miho_ShuttleLeaving.label>Орнитоптер Михо (отбывает)</Miho_ShuttleLeaving.label>
+  
+  <Miho_Shuttle_CivIncoming.label>Орнитоптер Михо (прибывает)</Miho_Shuttle_CivIncoming.label>
+  <Miho_Shuttle_CivLeaving.label>Орнитоптер Михо (отбывает)</Miho_Shuttle_CivLeaving.label>
+
+  <Miho_Shuttle.label>Орнитоптер Михо</Miho_Shuttle.label>
+  <Miho_Shuttle.description>Орнитоптер Михо в полете.</Miho_Shuttle.description>
+
+  <Miho_Shuttle_Civ.label>Орнитоптер Михо</Miho_Shuttle_Civ.label>
+  <Miho_Shuttle_Civ.description>Орнитоптер Михо в полете.</Miho_Shuttle_Civ.description>
+
+
+</LanguageData>

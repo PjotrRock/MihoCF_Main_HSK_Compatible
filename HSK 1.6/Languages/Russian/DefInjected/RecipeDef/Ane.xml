@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Drone_Anestheize.label>Ввести в состояние минимального сознания</Miho_Drone_Anestheize.label>
+  <Miho_Drone_Anestheize.description>Посылает определённый электрический разряд, чтобы остановить активность механитового улья и подавить метаболизм.</Miho_Drone_Anestheize.description>
+
+  <Miho_Cure_Drone_Anestheize.label>Перезапуск сознания</Miho_Cure_Drone_Anestheize.label>
+  <Miho_Cure_Drone_Anestheize.description>Посылает определённый электрический разряд для перезапуска.</Miho_Cure_Drone_Anestheize.description>
+  <Miho_Cure_Drone_Anestheize.jobString>Перезапускает...</Miho_Cure_Drone_Anestheize.jobString>
+  <Miho_Cure_Drone_Anestheize.successfullyRemovedHediffMessage>Перезапуск прошёл успешно.</Miho_Cure_Drone_Anestheize.successfullyRemovedHediffMessage>
+
+
+</LanguageData>

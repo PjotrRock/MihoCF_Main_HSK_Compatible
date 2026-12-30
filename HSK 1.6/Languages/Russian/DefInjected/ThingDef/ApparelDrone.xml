@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_ShieldforDrone.label>Дронный щит-суперконденсатор</Miho_Apparel_ShieldforDrone.label>
+  <Miho_Apparel_ShieldforDrone.description>Мощное устройство для блокировки снарядов. Однако оно постоянно отнимает тепловую энергию дрона.</Miho_Apparel_ShieldforDrone.description>
+
+  <Miho_Apparel_SolarpanelforDrone.label>Дронный солнечный теплосберегатель</Miho_Apparel_SolarpanelforDrone.label>
+  <Miho_Apparel_SolarpanelforDrone.description>Солнечный теплосберегатель согревает всё тело дрона, позволяя экономить тепловую энергию.</Miho_Apparel_SolarpanelforDrone.description>
+
+
+</LanguageData>

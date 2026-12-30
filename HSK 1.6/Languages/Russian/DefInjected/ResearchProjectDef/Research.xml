@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\ResearchProjectDefs\Research.xml -->
+	
+	<!-- Базовое производство михо -->
+	<Miho_BasicFactory.label>Базовое производство михо</Miho_BasicFactory.label>
+	<Miho_BasicFactory.description>Позволяет изучить базовые технологии для производства керамики.</Miho_BasicFactory.description>
+	<Miho_BasicFactory.generalRules.rulesStrings>
+		<li>subject-&gt;базовая промышленность михо</li>
+		<li>subject_story-&gt;Михо научились основам промышленности у «Звёздных».</li>
+		<li>subject_story-&gt;Они приложили много усилий, чтобы освоить гончарное дело.</li>
+		<li>subject_story-&gt;Были построены высокие доменные печи.</li>
+		<li>subject_story-&gt;Они сшивали компоненты воедино с помощью пси-способностей.</li>
+		<li>subject_gerund-&gt;создание промышленной базы михо</li>
+	</Miho_BasicFactory.generalRules.rulesStrings>
+	
+	<!-- Тяжёлая промышленность михо -->
+	<Miho_HeavyFactory.label>Тяжёлая промышленность михо</Miho_HeavyFactory.label>
+	<Miho_HeavyFactory.description>Позволяет наладить массовое производство оружия, брони, боевых дронов и многого другого.</Miho_HeavyFactory.description>
+	<Miho_HeavyFactory.generalRules.rulesStrings>
+		<li>subject-&gt;тяжёлая промышленность михо</li>
+		<li>subject_story-&gt;Михо научились технологиям тяжёлой промышленности у «Звёздных».</li>
+		<li>subject_story-&gt;Механоиды создавались без использования суб-ядер.</li>
+		<li>subject_story-&gt;Все компоненты в поселении были отправлены на автоматизированные фабрики.</li>
+		<li>subject_gerund-&gt;создание тяжёлой промышленности михо</li>
+	</Miho_HeavyFactory.generalRules.rulesStrings>
+	
+	<!-- Взлом меха-пыли -->
+	<Miho_MechHack.label>Взлом меха-пыли</Miho_MechHack.label>
+	<Miho_MechHack.description>Открывает технологии для взлома микроскопических механоидов. Вирусы также можно рассматривать как разновидность биомеханитов. Основная цель этой технологии — модификация пси-сыворотки михо.</Miho_MechHack.description>
+	<Miho_MechHack.generalRules.rulesStrings>
+		<li>subject-&gt;взлом механоидов</li>
+		<li>subject_story-&gt;Проведён анализ меха-пыли.</li>
+		<li>subject_story-&gt;Сконструирован новый электронный микроскоп.</li>
+		<li>subject_story-&gt;Изучен взлом на молекулярном уровне.</li>
+		<li>subject_gerund-&gt;взлом на молекулярном уровне</li>
+	</Miho_MechHack.generalRules.rulesStrings>
+	
+	<!-- Большое механитское ядро -->
+	<Miho_MechCore.label>Большое механитское ядро</Miho_MechCore.label>
+	<Miho_MechCore.description>Разработка технологии для создания ядра, обеспечивающего идеальную циркуляцию меха-пыли.</Miho_MechCore.description>
+	<Miho_MechCore.generalRules.rulesStrings>
+		<li>subject-&gt;механитское ядро</li>
+		<li>subject_story-&gt;Проведены наблюдения за движением меха-пыли.</li>
+		<li>subject_story-&gt;Разработана новая концепция гидравлического насоса.</li>
+		<li>subject_story-&gt;Разработан проект механитского двигателя.</li>
+		<li>subject_gerund-&gt;производство самодостаточного ядра</li>
+	</Miho_MechCore.generalRules.rulesStrings>
+	
+	<!-- Теория объективной редукции -->
+	<Miho_Persona.label>Теория объективной редукции</Miho_Persona.label>
+	<Miho_Persona.description>Открывает технологию, позволяющую наделять механизмы квантовой душой.</Miho_Persona.description>
+	<Miho_Persona.generalRules.rulesStrings>
+		<li>subject-&gt;теория объективной редукции</li>
+		<li>subject_story-&gt;Проведены дебаты о природе квантовой души.</li>
+		<li>subject_story-&gt;Записаны сведения о поклонении племенных народов архотекам.</li>
+		<li>subject_story-&gt;Это помогло в разработке искусственного интеллекта для продвинутых механоидов.</li>
+		<li>subject_gerund-&gt;теория Орх-ОР</li>
+	</Miho_Persona.generalRules.rulesStrings>
+	
+	<!-- Сплавление трансцендентной массы -->
+	<Miho_Celestial.label>Сплавление трансцендентной массы</Miho_Celestial.label>
+	<Miho_Celestial.description>Большой плавильный комплекс, управляемый с помощью ИИ-личности. Позволяет создавать «небесную чешую» — сплав ядра нейтронной звезды и экзоматерии.</Miho_Celestial.description>
+	<Miho_Celestial.generalRules.rulesStrings>
+		<li>subject-&gt;сплавление трансцендентной массы</li>
+		<li>subject_story-&gt;Проект был завершён только с помощью архотека.</li>
+		<li>subject_story-&gt;Создан металл невообразимой плотности.</li>
+		<li>subject_gerund-&gt;строительство сверхновой кузни</li>
+	</Miho_Celestial.generalRules.rulesStrings>
+	
+	<!-- Базовые механоиды михо -->
+	<Miho_Drone.label>Базовые механоиды михо</Miho_Drone.label>
+	<Miho_Drone.description>Технология для разработки простейших механоидов.</Miho_Drone.description>
+	<Miho_Drone.generalRules.rulesStrings>
+		<li>subject-&gt;базовые механоиды михо</li>
+		<li>subject_story-&gt;Созданы механоиды для первичного сектора экономики.</li>
+		<li>subject_story-&gt;Замена простого труда привела к революции.</li>
+		<li>subject_gerund-&gt;механотехника михо</li>
+	</Miho_Drone.generalRules.rulesStrings>
+	
+	<!-- Турельные механоиды михо -->
+	<Miho_GuardDrone.label>Турельные механоиды михо</Miho_GuardDrone.label>
+	<Miho_GuardDrone.description>Технология, позволяющая интегрировать турели с механоидами.</Miho_GuardDrone.description>
+	<Miho_GuardDrone.generalRules.rulesStrings>
+		<li>subject-&gt;турельные механоиды михо</li>
+		<li>subject_story-&gt;Чтобы контролировать людей, было создано нечто страшное.</li>
+		<li>subject_story-&gt;Простая установка автоматической турели произвела революцию в военном деле.</li>
+		<li>subject_gerund-&gt;механические турели михо</li>
+	</Miho_GuardDrone.generalRules.rulesStrings>
+	
+	<!-- Боевые механоиды михо -->
+	<Miho_LightWarDrone.label>Боевые механоиды михо</Miho_LightWarDrone.label>
+	<Miho_LightWarDrone.description>Технология для разработки полноценных боевых механоидов.</Miho_LightWarDrone.description>
+	<Miho_LightWarDrone.generalRules.rulesStrings>
+		<li>subject-&gt;боевые механоиды михо</li>
+		<li>subject_story-&gt;Потребовались сложные средние танки.</li>
+		<li>subject_story-&gt;Композитная броня и гладкоствольные орудия оказались эффективны в войнах механоидов.</li>
+		<li>subject_gerund-&gt;средние танки михо</li>
+	</Miho_LightWarDrone.generalRules.rulesStrings>
+	
+	<!-- Пси-дроны -->
+	<Miho_CommandDrone.label>Пси-дроны</Miho_CommandDrone.label>
+	<Miho_CommandDrone.description>Технология для разработки механоидов, интегрированных с пси-способностями.</Miho_CommandDrone.description>
+	<Miho_CommandDrone.generalRules.rulesStrings>
+		<li>subject-&gt;пси-механоиды михо</li>
+		<li>subject_story-&gt;Разработка началась после больших потерь лис на поле боя.</li>
+		<li>subject_story-&gt;Они были созданы для замены лис, но оказались слишком дорогими.</li>
+		<li>subject_gerund-&gt;пси-танки михо</li>
+	</Miho_CommandDrone.generalRules.rulesStrings>
+	
+	<!-- Тяжёлые боевые механоиды михо -->
+	<Miho_HeavyWarDrone.label>Тяжёлые боевые механоиды михо</Miho_HeavyWarDrone.label>
+	<Miho_HeavyWarDrone.description>Разработка механоидов для замены лёгких танков.</Miho_HeavyWarDrone.description>
+	<Miho_HeavyWarDrone.generalRules.rulesStrings>
+		<li>subject-&gt;ракетные системы михо</li>
+		<li>subject_story-&gt;Требовалось много огневой мощи.</li>
+		<li>subject_story-&gt;Два, три, огонь! Разнеси их вдребезги!</li>
+		<li>subject_gerund-&gt;артиллерия лис</li>
+	</Miho_HeavyWarDrone.generalRules.rulesStrings>
+	
+	<!-- Средняя механоидная батарея -->
+	<Miho_HeavyWarBattery.label>Средняя механоидная батарея</Miho_HeavyWarBattery.label>
+	<Miho_HeavyWarBattery.description>Разработка механоида, оснащённого кассетной ракетной установкой.</Miho_HeavyWarBattery.description>
+	<Miho_HeavyWarBattery.generalRules.rulesStrings>
+		<li>subject-&gt;ещё больше ракетных систем михо</li>
+		<li>subject_story-&gt;Требовалось всё больше и больше огневой мощи.</li>
+		<li>subject_story-&gt;Два, три, огонь! Разнеси их вдребезги!</li>
+		<li>subject_gerund-&gt;ещё больше артиллерии лис</li>
+	</Miho_HeavyWarBattery.generalRules.rulesStrings>
+	
+	<!-- Совместные операции с пехотой -->
+	<Miho_HeavyPlasma.label>Совместные операции с пехотой</Miho_HeavyPlasma.label>
+	<Miho_HeavyPlasma.description>Разработка эффективной тактической системы.</Miho_HeavyPlasma.description>
+	<Miho_HeavyPlasma.generalRules.rulesStrings>
+		<li>subject-&gt;взаимодействие с пехотой михо</li>
+		<li>subject_story-&gt;Для эффективной борьбы с имперскими войсками требовалось органичное взаимодействие с механоидами.</li>
+		<li>subject_story-&gt;Разработан танк, оснащённый защитным щитом.</li>
+		<li>subject_gerund-&gt;разработка механоидов для совместных операций</li>
+	</Miho_HeavyPlasma.generalRules.rulesStrings>
+	
+	<!-- Оружие михо -->
+	<Miho_Weapon.label>Оружие михо</Miho_Weapon.label>
+	<Miho_Weapon.description>Позволяет создавать простое оружие михо.</Miho_Weapon.description>
+	<Miho_Weapon.generalRules.rulesStrings>
+		<li>subject-&gt;зажигательно-бронебойные снаряды</li>
+		<li>subject_story-&gt;Было приложено много усилий для проплавления бронелистов.</li>
+		<li>subject_story-&gt;Преимущества зажигательных и бронебойных снарядов были объединены.</li>
+		<li>subject_gerund-&gt;разработка зажигательно-бронебойных снарядов</li>
+	</Miho_Weapon.generalRules.rulesStrings>
+	
+	<!-- Высокоточное оружие михо -->
+	<Miho_HeavyWeapon.label>Высокоточное оружие михо</Miho_HeavyWeapon.label>
+	<Miho_HeavyWeapon.description>Позволяет создавать высокоточное оружие михо.</Miho_HeavyWeapon.description>
+	<Miho_HeavyWeapon.generalRules.rulesStrings>
+		<li>subject-&gt;оружие нового поколения михо</li>
+		<li>subject_story-&gt;Требовалось больше огневой мощи.</li>
+		<li>subject_story-&gt;Из высокоточных компонентов было создано оружие массового поражения.</li>
+		<li>subject_gerund-&gt;разработка оружия нового поколения</li>
+	</Miho_HeavyWeapon.generalRules.rulesStrings>
+	
+	<!-- Борьба с вредителями -->
+	<Miho_VerminControlWeapon.label>Борьба с вредителями</Miho_VerminControlWeapon.label>
+	<Miho_VerminControlWeapon.description>Как и всегда. Уродливые и бесполезные животные были вредителями. А для их убийства есть отличное оружие.</Miho_VerminControlWeapon.description>
+	<Miho_VerminControlWeapon.generalRules.rulesStrings>
+		<li>subject-&gt;автоматический дробовик</li>
+		<li>subject_story-&gt;Разработано для зачистки неполноценных особей.</li>
+		<li>subject_story-&gt;Численность враждебных существ была эффективно сокращена.</li>
+		<li>subject_gerund-&gt;разработка дробовика для борьбы с вредителями</li>
+	</Miho_VerminControlWeapon.generalRules.rulesStrings>
+	
+	<!-- Плазменное оружие михо -->
+	<Miho_PlasmaWeapon.label>Плазменное оружие михо</Miho_PlasmaWeapon.label>
+	<Miho_PlasmaWeapon.description>Позволяет создавать оружие михо, использующее материю в состоянии плазмы.</Miho_PlasmaWeapon.description>
+	<Miho_PlasmaWeapon.generalRules.rulesStrings>
+		<li>subject-&gt;плазменное оружие михо</li>
+		<li>subject_story-&gt;Требовалось всё больше и больше огневой мощи.</li>
+		<li>subject_story-&gt;В погоне за огневой мощью они стали подражать звёздам.</li>
+		<li>subject_gerund-&gt;разработка плазменного оружия</li>
+	</Miho_PlasmaWeapon.generalRules.rulesStrings>
+	
+	<!-- Культура михо -->
+	<Miho_ApparelBasic.label>Культура михо</Miho_ApparelBasic.label>
+	<Miho_ApparelBasic.description>Изучение культуры михо.</Miho_ApparelBasic.description>
+	<Miho_ApparelBasic.generalRules.rulesStrings>
+		<li>subject-&gt;культура михо</li>
+		<li>subject_story-&gt;Это культура, которую действительно сложно описать.</li>
+		<li>subject_story-&gt;В результате базового нарциссизма они стали ещё милее.</li>
+		<li>subject_gerund-&gt;исследование культуры лис</li>
+	</Miho_ApparelBasic.generalRules.rulesStrings>
+	
+	<!-- Продвинутая одежда михо -->
+	<Miho_ApparelAdvanced.label>Продвинутая одежда михо</Miho_ApparelAdvanced.label>
+	<Miho_ApparelAdvanced.description>Позволяет создавать сложную одежду михо.</Miho_ApparelAdvanced.description>
+	<Miho_ApparelAdvanced.generalRules.rulesStrings>
+		<li>subject-&gt;продвинутая одежда михо</li>
+		<li>subject_story-&gt;Когда появилось много хороших дизайнов, стало больше лис, опьянённых красотой.</li>
+		<li>subject_story-&gt;Когда появилось много хороших дизайнов, стало больше лис, опьянённых своей милотой.</li>
+		<li>subject_gerund-&gt;продвинутая лисья одежда</li>
+	</Miho_ApparelAdvanced.generalRules.rulesStrings>
+	
+	<!-- Огнешёлк -->
+	<Miho_Silk.label>Огнешёлк</Miho_Silk.label>
+	<Miho_Silk.description>Позволяет производить мягкий и термостойкий шёлк.</Miho_Silk.description>
+	<Miho_Silk.generalRules.rulesStrings>
+		<li>subject-&gt;огнешёлк</li>
+		<li>subject_story-&gt;Выращен лучший сорт шёлка.</li>
+		<li>subject_story-&gt;Он не горит, что делает его превосходным для военных целей.</li>
+		<li>subject_gerund-&gt;выращивание огнешелковицы</li>
+	</Miho_Silk.generalRules.rulesStrings>
+	
+	<!-- Элтекс-одежда михо -->
+	<Miho_ApparelEltex.label>Элтекс-одежда михо</Miho_ApparelEltex.label>
+	<Miho_ApparelEltex.description>Позволяет создавать элтекс-одежду, которая увеличивает предел пси-способностей.</Miho_ApparelEltex.description>
+	<Miho_ApparelEltex.generalRules.rulesStrings>
+		<li>subject-&gt;магическая одежда</li>
+		<li>subject_story-&gt;Обнаружено странное явление, при котором снижается нейроперегрев.</li>
+		<li>subject_story-&gt;Это помогло усилить механитские пси-способности.</li>
+		<li>subject_gerund-&gt;магическая одежда лис</li>
+	</Miho_ApparelEltex.generalRules.rulesStrings>
+	
+	<!-- Одежда ассасина михо -->
+	<Miho_ApparelAssassin.label>Одежда ассасина михо</Miho_ApparelAssassin.label>
+	<Miho_ApparelAssassin.description>Позволяет создавать одежду ассасина, которая усиливает физические способности.</Miho_ApparelAssassin.description>
+	<Miho_ApparelAssassin.generalRules.rulesStrings>
+		<li>subject-&gt;боевая одежда парии</li>
+		<li>subject_story-&gt;Физические способности возросли в обмен на подавление пси-способностей.</li>
+		<li>subject_gerund-&gt;подавление пси-способностей</li>
+	</Miho_ApparelAssassin.generalRules.rulesStrings>
+	
+	<!-- Одежда мага михо -->
+	<Miho_ApparelSorcerees.label>Одежда мага михо</Miho_ApparelSorcerees.label>
+	<Miho_ApparelSorcerees.description>Позволяет создавать одежду мага, которая усиливает механитско-магические способности.</Miho_ApparelSorcerees.description>
+	<Miho_ApparelSorcerees.generalRules.rulesStrings>
+		<li>subject-&gt;одежда мага</li>
+		<li>subject_story-&gt;Высшие псайкеры заказали функциональную одежду.</li>
+		<li>subject_gerund-&gt;одежда для высших псайкеров</li>
+	</Miho_ApparelSorcerees.generalRules.rulesStrings>
+</LanguageData>

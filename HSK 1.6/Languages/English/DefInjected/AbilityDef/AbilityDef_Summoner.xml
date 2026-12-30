@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Ability_Spawn_Butterfly.label>Summon Bladefly</Miho_Ability_Spawn_Butterfly.label>
+	<Miho_Ability_Spawn_Butterfly.description>Summons butterflies with very sharp wings.</Miho_Ability_Spawn_Butterfly.description>
+
+	<Miho_Ability_Hawk.label>Hunting Hawk</Miho_Ability_Hawk.label>
+	<Miho_Ability_Hawk.description>Summon a hunting hawk that seeks out enemies and attacks them.</Miho_Ability_Hawk.description>
+
+	<Miho_Ability_Spawn_Fox.label>Summon Helper Fox</Miho_Ability_Spawn_Fox.label>
+	<Miho_Ability_Spawn_Fox.description>Summons a little helper to carry the settlement's luggage.</Miho_Ability_Spawn_Fox.description>
+
+	<Miho_Ability_Spawn_Turret.label>Summon Foxfire Brazier</Miho_Ability_Spawn_Turret.label>
+	<Miho_Ability_Spawn_Turret.description>Summons a brazier that fires foxfire.</Miho_Ability_Spawn_Turret.description>
+
+	<Miho_Ability_Spawn_Abomi.label>Summon Mechanite Abomination</Miho_Ability_Spawn_Abomi.label>
+	<Miho_Ability_Spawn_Abomi.description>Summons the most horrific weapon of war imaginable</Miho_Ability_Spawn_Abomi.description>
+
+</LanguageData>
+

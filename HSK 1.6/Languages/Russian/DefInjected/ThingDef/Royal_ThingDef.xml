@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\CuratorsDefs\Royal.xml -->
+	
+	<!-- EN: Psychic amplifier box -->
+	<Miho_PsychicAmplifier_Box.label>Ящик с усилителем пси-связи</Miho_PsychicAmplifier_Box.label>
+	<!-- EN: A supply box containing a psychic amplifier. -->
+	<Miho_PsychicAmplifier_Box.description>Ящик с припасами, внутри которого находится усилитель пси-связи.</Miho_PsychicAmplifier_Box.description>
+	
+	<!-- EN: Solar flower decoction (x5) box -->
+	<Miho_PositiveFlower_Juice_Box.label>Ящик с отваром из солнцецвета (x5)</Miho_PositiveFlower_Juice_Box.label>
+	<!-- EN: A supply box containing solar flower decoction (x5). -->
+	<Miho_PositiveFlower_Juice_Box.description>Ящик с припасами, внутри которого находится 5 порций отвара из солнцецвета.</Miho_PositiveFlower_Juice_Box.description>
+	
+	<!-- EN: Miho heavy mechanite core box -->
+	<Miho_HeavyMechCore_Box.label>Ящик с большим механитским ядром Михо</Miho_HeavyMechCore_Box.label>
+	<!-- EN: A supply box containing a Miho heavy mechanite. -->
+	<Miho_HeavyMechCore_Box.description>Ящик с припасами, внутри которого находится большое механитское ядро Михо.</Miho_HeavyMechCore_Box.description>
+	
+	<!-- EN: Miho Inarizushi (x20) box -->
+	<Miho_InariZushi_Box.label>Ящик с инаридзуси Михо (x20)</Miho_InariZushi_Box.label>
+	<!-- EN: A supply box containing Miho Inarizushi (x20). -->
+	<Miho_InariZushi_Box.description>Ящик с припасами, внутри которого находится 20 порций инаридзуси Михо.</Miho_InariZushi_Box.description>
+	
+	<!-- EN: Miho solar flower cigarette (x25) box -->
+	<Miho_PositiveFlower_Pipe_Box.label>Ящик с сигаретами из солнцецвета (x25)</Miho_PositiveFlower_Pipe_Box.label>
+	<!-- EN: A supply box containing Miho solar flower cigarettes (x25). -->
+	<Miho_PositiveFlower_Pipe_Box.description>Ящик с припасами, внутри которого находится 25 сигарет из солнцецвета.</Miho_PositiveFlower_Pipe_Box.description>
+	
+	<!-- EN: Miho solar flower dust (x500) box -->
+	<Miho_RawPosFlower_Dust_Box.label>Ящик с меха-пылью из солнцецвета (x500)</Miho_RawPosFlower_Dust_Box.label>
+	<!-- EN: A supply box containing Miho solar flower dust (x500). -->
+	<Miho_RawPosFlower_Dust_Box.description>Ящик с припасами, внутри которого находится 500 единиц меха-пыли из солнцецвета.</Miho_RawPosFlower_Dust_Box.description>
+	
+	<!-- EN: Miho silver (x200) box -->
+	<Miho_Silver_Box.label>Ящик с серебром Михо (x200)</Miho_Silver_Box.label>
+	<!-- EN: A supply box containing Miho silver (x200). -->
+	<Miho_Silver_Box.description>Ящик с припасами, внутри которого находится 200 единиц серебра Михо.</Miho_Silver_Box.description>
+	
+	<!-- EN: Miho exotic matter (x10) box -->
+	<Miho_ExoticMatter_Box.label>Ящик с экзотической материей (x10)</Miho_ExoticMatter_Box.label>
+	<!-- EN: A supply box containing Miho exotic matter (x10). -->
+	<Miho_ExoticMatter_Box.description>Ящик с припасами, внутри которого находится 10 единиц экзотической материи Михо.</Miho_ExoticMatter_Box.description>
+</LanguageData>

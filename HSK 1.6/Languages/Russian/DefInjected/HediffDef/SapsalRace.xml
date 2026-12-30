@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_DroneLeg_Hediff.label>Отремонтированная нога дрона</Miho_DroneLeg_Hediff.label>
+  <Miho_DroneLeg_Hediff.description>Нога дрона.</Miho_DroneLeg_Hediff.description>
+  <Miho_DroneLeg_Hediff.labelNoun>отремонтированная нога дрона</Miho_DroneLeg_Hediff.labelNoun>
+
+  <DroneMalnutrition.label>Недостаток механитового топлива</DroneMalnutrition.label>
+  <DroneMalnutrition.description>Недостаток механитов в теле резко снижает эффективность дрона. Если это состояние сохранится, дрон может быть принудительно введён в гибернацию. Кроме того, активность механитов прекращается, и температура механитового улья падает. При воздействии низких температур существует риск разрыва механитовых трубок.</DroneMalnutrition.description>
+
+
+</LanguageData>

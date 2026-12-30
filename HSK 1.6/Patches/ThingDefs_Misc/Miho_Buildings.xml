@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+	
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/ThingDef[defName="Miho_ShaftFurnace"] </xpath>
+	</Operation>
+	<Operation Class="PatchOperationRemove">
+		<xpath>Defs/WorkGiverDef[defName="DoBillsMake_Miho_ShaftFurnace"] </xpath>
+	</Operation>
+
+	<Operation Class="SK.PatchOperationReplaceExtended">
+		<xpath>Defs/ThingDef[defName="Miho_Shuttle"]</xpath>
+		<value>
+			<costList>
+				<Plasteel>140</Plasteel>
+				<Steel>60</Steel>
+				<Miho_MilitaryGradeBalisticCeramics>200</Miho_MilitaryGradeBalisticCeramics>
+				<ComponentIndustrial>12</ComponentIndustrial>
+				<Miho_HeavyMechCore>1</Miho_HeavyMechCore>
+				<ShuttleEngine>1</ShuttleEngine>
+			</costList>
+		</value>
+	</Operation>
+	<Operation Class="SK.PatchOperationReplaceExtended">
+		<xpath>Defs/ThingDef[defName="Miho_Shuttle_Civ"]</xpath>
+		<value>
+			<costList>
+				<Plasteel>80</Plasteel>
+				<Plasteel>50</Plasteel>
+				<Miho_MilitaryGradeBalisticCeramics>140</Miho_MilitaryGradeBalisticCeramics>
+				<ComponentIndustrial>8</ComponentIndustrial>
+				<Miho_HeavyMechCore>1</Miho_HeavyMechCore>
+				<ShuttleEngine>1</ShuttleEngine>
+			</costList>
+		</value>
+	</Operation>
+</Patch>

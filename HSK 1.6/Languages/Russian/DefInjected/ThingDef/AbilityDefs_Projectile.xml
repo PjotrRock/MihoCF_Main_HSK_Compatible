@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Ensnare_Proj.label>Ловушка</Miho_Ensnare_Proj.label>
+  <Miho_Fireball_Small_Proj.label>огненный шар</Miho_Fireball_Small_Proj.label>
+  <Miho_Fireball_Proj.label>огненный шар</Miho_Fireball_Proj.label>
+  <Miho_PredatoryGaze_Proj.label>взгляд хищника</Miho_PredatoryGaze_Proj.label>
+  <Miho_TalismanStun_Proj.label>Талисман</Miho_TalismanStun_Proj.label>
+
+
+  <!-- 전투 지휘 모듈 -->
+
+  <Filth_MihoMechanite.label>Механитные кристаллы</Filth_MihoMechanite.label>
+  <Miho_BulletShieldPsychic.label>Лисий щит</Miho_BulletShieldPsychic.label>
+
+
+</LanguageData>

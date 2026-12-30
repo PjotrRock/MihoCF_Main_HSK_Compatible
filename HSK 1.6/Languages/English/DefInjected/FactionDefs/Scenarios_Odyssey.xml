@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_GravshipCrew.label>Miho Explorer</Miho_GravshipCrew.label>
+	<Miho_GravshipCrew.description>Your own Miho gravship.</Miho_GravshipCrew.description>
+	<Miho_GravshipCrew.pawnSingular>colonist</Miho_GravshipCrew.pawnSingular>
+	<Miho_GravshipCrew.pawnsPlural>colonists</Miho_GravshipCrew.pawnsPlural>
+
+</LanguageData>

@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\BioDesu\XenotypeDefs.xml -->
+	
+	<Hair_Miho_Violet.label>Фиолетовые лисьи волосы</Hair_Miho_Violet.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_Violet.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_Violet.description>
+	
+	<!-- EN: miho space blonde hair -->
+	<Hair_Miho_SpaceBlonde.label>Космический блонд Михо</Hair_Miho_SpaceBlonde.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_SpaceBlonde.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_SpaceBlonde.description>
+	
+	<!-- EN: oros ash hair -->
+	<Hair_Miho_Ash.label>Пепельные волосы Орос</Hair_Miho_Ash.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_Ash.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_Ash.description>
+	
+	<!-- EN: miho fox pink hair -->
+	<Hair_Miho_Pink.label>Розовые лисьи волосы</Hair_Miho_Pink.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_Pink.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_Pink.description>
+	
+	<!-- EN: miho fox orange hair -->
+	<Hair_Miho_Orange.label>Оранжевые лисьи волосы</Hair_Miho_Orange.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_Orange.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_Orange.description>
+	
+	<!-- EN: miho fox red hair -->
+	<Hair_Miho_Red.label>Рыжие лисьи волосы</Hair_Miho_Red.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_Red.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_Red.description>
+	
+	<!-- EN: miho fox sky blue hair -->
+	<Hair_Miho_Sky.label>Небесно-голубые лисьи волосы</Hair_Miho_Sky.label>
+	<!-- EN: Carriers of this gene have a particular hair color. With multiple hair color genes, one is randomly selected. -->
+	<Hair_Miho_Sky.description>Носители этого гена имеют определённый цвет волос. При наличии нескольких генов цвета волос один из них выбирается случайным образом.</Hair_Miho_Sky.description>
+	
+	<!-- EN: 발달된 청각 -->
+	<Gene_Miho_AdvancedAuditory.label>Развитый слух</Gene_Miho_AdvancedAuditory.label>
+	<!-- EN: 이 유전자를 지닌 폰은 사교 능력과 단거리 사격 명중률이 상승합니다. 하지만 장거리 사격 능력이 줄어들게 됩니다. -->
+	<Gene_Miho_AdvancedAuditory.description>Пешки с этим геном получают бонус к социальным навыкам и точности стрельбы на короткие дистанции. Однако их точность стрельбы на дальние дистанции снижается.</Gene_Miho_AdvancedAuditory.description>
+	
+	<!-- EN: 완벽한 몸 -->
+	<Gene_Miho_Naked.label>Идеальное тело</Gene_Miho_Naked.label>
+	<!-- EN: 이 유전자를 지닌 폰은 옷을 입지 않을시 사교 능력치와 매력이 증가합니다. -->
+	<Gene_Miho_Naked.description>Пешки с этим геном получают бонус к социальным навыкам и привлекательности, когда не носят одежду.</Gene_Miho_Naked.description>
+	
+	<!-- EN: 아르티코스 -->
+	<Ears_Arctic_Miho.label>Артикос</Ears_Arctic_Miho.label>
+	<!-- EN: 아르티코스는 베르그만 법칙과 작은 귀 덕분에 추위를 잘 버티게 되었고, 북방의 공업화 덕분에 조금의 독성 저항력이 생긴 북방의 미호입니다. 다만 뇌에 쓸 열량을 보온에 쓴 탓인지 사교능력을 조금 잃었습니다. 그래봤자 보통 인간 수준이지만 말이죠. -->
+	<Ears_Arctic_Miho.description>Артикос — это северные Михо, которые хорошо переносят холод благодаря правилу Бергмана и маленьким ушам, а также приобрели некоторую устойчивость к токсинам из-за индустриализации Севера. Однако, поскольку энергия, которая могла бы пойти на развитие мозга, тратится на обогрев, они немного утратили социальные навыки. Впрочем, они всё равно на уровне обычного человека.</Ears_Arctic_Miho.description>
+	
+	<!-- EN: 코니스 -->
+	<Ears_Desert_Miho.label>Конис</Ears_Desert_Miho.label>
+	<!-- EN: 코니스는 뛰어난 엔지니어이자 상인인 사막의 미호입니다. 호기심이 많고 더위를 잘 버팁니다. 하지만 많은 일들을 기계들에게 맡기다 보니 보통의 미호들보다 게으르다 평가됩니다. -->
+	<Ears_Desert_Miho.description>Конис — это пустынные Михо, превосходные инженеры и торговцы. Они любопытны и хорошо переносят жару. Однако, поскольку они поручают много работы машинам, их считают более ленивыми, чем обычных Михо.</Ears_Desert_Miho.description>
+	
+	<!-- EN: 프로드로모스 -->
+	<Ears_Highland_Miho.label>Продромос</Ears_Highland_Miho.label>
+	<!-- EN: 프로드로모스는 통제된 전장에 맞춰진, 극도로 공격적이고 효율적인 살인귀들 입니다. 유전적으로 고-주스를 필요로 합니다. -->
+	<Ears_Highland_Miho.description>Продромос — это чрезвычайно агрессивные и эффективные убийцы, созданные для контролируемых полей сражений. Они генетически зависимы от го-сока.</Ears_Highland_Miho.description>
+	
+	<!-- EN: 포르네 -->
+	<Ears_Highmate_Miho.label>Форне</Ears_Highmate_Miho.label>
+	<!-- EN: 번화계의 "특별한" 서비스 용도로 설계된 포르네들은 굉장한 사회적 능력과 상대를 매혹시키는 초능력을 가지고 있습니다. 대부분의 접대 상황에서는 엄청난 재능을 보여주지만, 안타깝게도 다른 분야에서는 쉽게 활약하지 못합니다. -->
+	<Ears_Highmate_Miho.description>Созданные для оказания «особых» услуг в мирах блеска, Форне обладают невероятными социальными навыками и пси-способностями к обольщению. Они проявляют огромный талант в большинстве ситуаций, связанных с гостеприимством, но, к сожалению, с трудом проявляют себя в других областях.</Ears_Highmate_Miho.description>
+	
+	<!-- EN: 케노스 -->
+	<Ears_Voidborn_Miho.label>Кенос</Ears_Voidborn_Miho.label>
+	<!-- EN: 중력이 없는 공간에서의 생활에 최적화된 미호들 입니다. 유전적으로 개조된 이 미호들은 지상의 미호들보다 부서지기 쉬우며, 우주공간에서의 맬서스주의적인 파멸을 방지하기 위해 불임이지만. 굉장히 높은 수준의 소행성 채굴 능력과 기지 건설 능력, 그리고 깜찍한 아가미를 지니고 있습니다. -->
+	<Ears_Voidborn_Miho.description>Кенос — это Михо, оптимизированные для жизни в невесомости. Генетически модифицированные, они более хрупкие, чем их наземные сородичи, и стерильны (для предотвращения мальтузианской катастрофы в космосе). Тем не менее они обладают выдающимися способностями к добыче ресурсов на астероидах и строительству баз, а также имеют милые жабры.</Ears_Voidborn_Miho.description>	
+	
+	<!-- EN: 천상의 여우 -->
+	<Gene_CelestialMiho.label>Небесная лиса</Gene_CelestialMiho.label>
+	<!-- EN: 이 유전자를 지닌 여우는 이 항성의 가호를 받는 듯 합니다. 검증은 되지 않았지만요. -->
+	<Gene_CelestialMiho.description>Кажется, лисы с этим геном находятся под защитой этой звезды. Впрочем, это не доказано.</Gene_CelestialMiho.description>
+</LanguageData>

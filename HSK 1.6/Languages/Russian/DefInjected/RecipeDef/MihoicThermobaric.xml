@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Recipes -->
+
+  <MakeAmmo_75x300mmMiho_Thermobaric.label>создать плазменные термобарические патроны Михо 75x300мм x5</MakeAmmo_75x300mmMiho_Thermobaric.label>
+  <MakeAmmo_75x300mmMiho_Thermobaric.description>Создание 5 плазменных термобарических патронов Михо 75x300мм.</MakeAmmo_75x300mmMiho_Thermobaric.description>
+  <MakeAmmo_75x300mmMiho_Thermobaric.jobString>Создаёт плазменные термобарические патроны Михо 75x300мм.</MakeAmmo_75x300mmMiho_Thermobaric.jobString>
+
+
+</LanguageData>

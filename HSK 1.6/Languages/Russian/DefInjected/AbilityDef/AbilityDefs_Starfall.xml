@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Ability_Starfall.label>Звездопад</Miho_Ability_Starfall.label>
+  <Miho_Ability_Starfall.description>Вас когда-нибудь ранил метеорит, упавший с неба? В этот раз промаха точно не будет.</Miho_Ability_Starfall.description>
+
+  <Miho_Ability_Fireball_Adept.label>Стрелы лисьего огня</Miho_Ability_Fireball_Adept.label>
+  <Miho_Ability_Fireball_Adept.description>Выпускает в небо десятки стрел лисьего огня, обрушивая их на врагов.</Miho_Ability_Fireball_Adept.description>
+
+  <Miho_Ability_Polaris.label>Полярная звезда</Miho_Ability_Polaris.label>
+  <Miho_Ability_Polaris.description>Выстреливает трудноуправляемыми плазменными механ-частицами. Эффективно против тяжелобронированных целей.</Miho_Ability_Polaris.description>
+
+
+</LanguageData>

@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MihoVFE_Mechanoids_Bulgasal.label>Средний боевой дрон (Испепелитель)</MihoVFE_Mechanoids_Bulgasal.label>
+  <MihoVFE_Mechanoids_Bulgasal.description>Четырёхногий боевой механоид «Пульгасаль» от «Михо Хэви Индастриз». Легко передвигается по пересечённой местности, за что ценится в самых разных уголках галактики.</MihoVFE_Mechanoids_Bulgasal.description>
+  <MihoVFE_Mechanoids_Bulgasal.tools.0.label>голова</MihoVFE_Mechanoids_Bulgasal.tools.0.label>
+
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.label>Средний боевой дрон (Автопушка)</MihoVFE_Mechanoids_Bulgasal_Bolter.label>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.description>Четырёхногий боевой механоид «Пульгасаль» от «Михо Хэви Индастриз». Легко передвигается по пересечённой местности, за что ценится в самых разных уголках галактики.</MihoVFE_Mechanoids_Bulgasal_Bolter.description>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.tools.0.label>голова</MihoVFE_Mechanoids_Bulgasal_Bolter.tools.0.label>
+
+  <MihoVFE_Mechanoids_Bulgasal_Melee.label>Средний дрон-подрывник</MihoVFE_Mechanoids_Bulgasal_Melee.label>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.description>Четырёхногий боевой механоид «Пульгасаль» от «Михо Хэви Индастриз». Легко передвигается по пересечённой местности, за что ценится в самых разных уголках галактики.</MihoVFE_Mechanoids_Bulgasal_Melee.description>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.tools.0.label>голова</MihoVFE_Mechanoids_Bulgasal_Melee.tools.0.label>
+
+  <MihoVFE_Mechanoids_Sapsal.label>Легкобронированный боевой дрон (Плазменная катапульта)</MihoVFE_Mechanoids_Sapsal.label>
+  <MihoVFE_Mechanoids_Sapsal.description>Легкобронированный четырёхногий механоид «Сапсаль» от «Михо Хэви Индастриз». Отличается высокой энергоэффективностью и скоростью передвижения.</MihoVFE_Mechanoids_Sapsal.description>
+  <MihoVFE_Mechanoids_Sapsal.tools.0.label>голова</MihoVFE_Mechanoids_Sapsal.tools.0.label>
+
+  <MihoVFE_Mechanoids_Sapsal_LMG.label>Легкобронированный боевой дрон (Пулемёт поддержки)</MihoVFE_Mechanoids_Sapsal_LMG.label>
+  <MihoVFE_Mechanoids_Sapsal_LMG.description>Легкобронированный четырёхногий механоид «Сапсаль» от «Михо Хэви Индастриз». Отличается высокой энергоэффективностью и скоростью передвижения.</MihoVFE_Mechanoids_Sapsal_LMG.description>
+  <MihoVFE_Mechanoids_Sapsal_LMG.tools.0.label>голова</MihoVFE_Mechanoids_Sapsal_LMG.tools.0.label>
+
+  <MihoVFE_Mechanoids_MyeongIl.label>Командный дрон</MihoVFE_Mechanoids_MyeongIl.label>
+  <MihoVFE_Mechanoids_MyeongIl.description>Шестиногий механоид-носитель «Мёнъиль» от «Михо Хэви Индастриз». Оснащён ИИ-ликом, что позволяет ему командовать другими дронами. Также может выпускать небольших лечащих мехитов для оказания медицинской помощи ближайшим бойцам.</MihoVFE_Mechanoids_MyeongIl.description>
+  <MihoVFE_Mechanoids_MyeongIl.tools.0.label>голова</MihoVFE_Mechanoids_MyeongIl.tools.0.label>
+
+  <MihoVFE_Mechanoids_Cleaner.label>Дрон-уборщик</MihoVFE_Mechanoids_Cleaner.label>
+  <MihoVFE_Mechanoids_Cleaner.description>Механоид-уборщик, способный одновременно пылесосить и проводить влажную уборку. Особенно ценится расой Михо, известной своей обильной линькой.</MihoVFE_Mechanoids_Cleaner.description>
+  <MihoVFE_Mechanoids_Cleaner.tools.0.label>голова</MihoVFE_Mechanoids_Cleaner.tools.0.label>
+
+  <MihoVFE_Mechanoids_Logi.label>Логистический дрон</MihoVFE_Mechanoids_Logi.label>
+  <MihoVFE_Mechanoids_Logi.description>Средний дрон, предназначенный для переноски грузов внутри поселения.</MihoVFE_Mechanoids_Logi.description>
+  <MihoVFE_Mechanoids_Logi.tools.0.label>голова</MihoVFE_Mechanoids_Logi.tools.0.label>
+
+  <MihoVFE_Mechanoids_Security.label>Охранный дрон</MihoVFE_Mechanoids_Security.label>
+  <MihoVFE_Mechanoids_Security.description>Двуногий робот-охранник, предназначенный для патрулирования территории.</MihoVFE_Mechanoids_Security.description>
+  <MihoVFE_Mechanoids_Security.tools.0.label>голова</MihoVFE_Mechanoids_Security.tools.0.label>
+
+</LanguageData>

@@ -1059,7 +1059,7 @@
 		</comps>
   </ThingDef>
   
-  <ThingDef ParentName="BaseGun_ShortBarreled">
+  <ThingDef ParentName="BaseGun_LongBarreled">
     <defName>Miho_Weapon_RiflePlasma</defName>
     <label>미호 플라즈마 소총</label>
     <description>순간적으로 태양 내부의 온도에 필적하는 플라즈마를 투사시킬 수 있는 소총입니다.</description>
@@ -1147,7 +1147,7 @@
 		</comps>
   </ThingDef>
 
-  <ThingDef ParentName="BaseGun_ShortBarreled">
+  <ThingDef ParentName="BaseGun_LongBarreled">
     <defName>Miho_Weapon_SniperPlasma</defName>
     <label>미호 플라즈마 중형 소총</label>
     <description>순간적으로 태양 내부의 온도에 필적하는 플라즈마를 투사시킬 수 있는 중형 소총입니다. 보통 화력 투사는 다각전차들의 몫이지만. 정예 중보병들의 전술적 다양성을 위해 가끔 채택됩니다.</description>

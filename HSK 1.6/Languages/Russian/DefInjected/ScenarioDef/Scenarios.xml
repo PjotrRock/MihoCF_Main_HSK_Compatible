@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_TheGravship.label>Гравикорабль (Михо)</Miho_TheGravship.label>
+  <Miho_TheGravship.description>А-а-а-а!!! Кья-я-я-я!!! Кажется, ваши милые лисички разозлили механоидов!!!</Miho_TheGravship.description>
+  <Miho_TheGravship.scenario.parts.GameStartDialog.text>Эти безумные, отвратительные механоиды-убийцы прибудут в течение нескольких часов!!! А-а-а-а!!! Мы собрали всё необходимое, скорее запускайте гравикорабль!!!</Miho_TheGravship.scenario.parts.GameStartDialog.text>
+  <Miho_TheGravship.scenario.parts.ConfigurePawnsXenotypes.customSummary>Вы начинаете с тремя Михо.</Miho_TheGravship.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+  <Miho_TheGravship.scenario.name>Гравикорабль (Михо)</Miho_TheGravship.scenario.name>
+  <Miho_TheGravship.scenario.summary>Три лисички, преследуемые механоидами.</Miho_TheGravship.scenario.summary>
+  <Miho_TheGravship.scenario.description>А-а-а-а!!! Кья-я-я-я!!! Кажется, ваши милые лисички разозлили механоидов!</Miho_TheGravship.scenario.description>
+  <Miho_TheGravship.scenario.parts.1.text>Эти безумные, отвратительные механоиды-убийцы прибудут в течение нескольких часов!!! А-а-а-а!!!</Miho_TheGravship.scenario.parts.1.text>
+  <Miho_TheGravship.scenario.parts.2.customSummary>Вы начинаете с тремя Михо.</Miho_TheGravship.scenario.parts.2.customSummary>
+
+
+</LanguageData>

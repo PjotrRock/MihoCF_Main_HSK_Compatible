@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MihoVFE_Mechanoids_Bulgasal.label>средний боевой дрон (плазменный опустошитель)</MihoVFE_Mechanoids_Bulgasal.label>
+  <MihoVFE_Mechanoids_Bulgasal.labelPlural>средние боевые дроны (плазменный опустошитель)</MihoVFE_Mechanoids_Bulgasal.labelPlural>
+  <MihoVFE_Mechanoids_Bulgasal.labelMale>средний боевой дрон (самец)</MihoVFE_Mechanoids_Bulgasal.labelMale>
+  <MihoVFE_Mechanoids_Bulgasal.labelMalePlural>средние боевые дроны (самцы)</MihoVFE_Mechanoids_Bulgasal.labelMalePlural>
+  <MihoVFE_Mechanoids_Bulgasal.labelFemale>средний боевой дрон (самка)</MihoVFE_Mechanoids_Bulgasal.labelFemale>
+  <MihoVFE_Mechanoids_Bulgasal.labelFemalePlural>средние боевые дроны (самки)</MihoVFE_Mechanoids_Bulgasal.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.label>средний боевой дрон (скорострел)</MihoVFE_Mechanoids_Bulgasal_Bolter.label>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.labelPlural>средние боевые дроны (скорострел)</MihoVFE_Mechanoids_Bulgasal_Bolter.labelPlural>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.labelMale>средний боевой дрон (самец)</MihoVFE_Mechanoids_Bulgasal_Bolter.labelMale>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.labelMalePlural>средние боевые дроны (самцы)</MihoVFE_Mechanoids_Bulgasal_Bolter.labelMalePlural>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.labelFemale>средний боевой дрон (самка)</MihoVFE_Mechanoids_Bulgasal_Bolter.labelFemale>
+  <MihoVFE_Mechanoids_Bulgasal_Bolter.labelFemalePlural>средние боевые дроны (самки)</MihoVFE_Mechanoids_Bulgasal_Bolter.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Bulgasal_Melee.label>средний дрон-разрушитель</MihoVFE_Mechanoids_Bulgasal_Melee.label>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.labelPlural>средние дроны-разрушители</MihoVFE_Mechanoids_Bulgasal_Melee.labelPlural>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.labelMale>средний дрон-разрушитель (самец)</MihoVFE_Mechanoids_Bulgasal_Melee.labelMale>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.labelMalePlural>средние дроны-разрушители (самцы)</MihoVFE_Mechanoids_Bulgasal_Melee.labelMalePlural>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.labelFemale>средний дрон-разрушитель (самка)</MihoVFE_Mechanoids_Bulgasal_Melee.labelFemale>
+  <MihoVFE_Mechanoids_Bulgasal_Melee.labelFemalePlural>средние дроны-разрушители (самки)</MihoVFE_Mechanoids_Bulgasal_Melee.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Sapsal.label>легкобронированный боевой дрон (плазменная катапульта)</MihoVFE_Mechanoids_Sapsal.label>
+  <MihoVFE_Mechanoids_Sapsal.labelPlural>легкобронированные боевые дроны (плазменная катапульта)</MihoVFE_Mechanoids_Sapsal.labelPlural>
+  <MihoVFE_Mechanoids_Sapsal.labelMale>легкобронированный боевой дрон (самец)</MihoVFE_Mechanoids_Sapsal.labelMale>
+  <MihoVFE_Mechanoids_Sapsal.labelMalePlural>легкобронированные боевые дроны (самцы)</MihoVFE_Mechanoids_Sapsal.labelMalePlural>
+  <MihoVFE_Mechanoids_Sapsal.labelFemale>легкобронированный боевой дрон (самка)</MihoVFE_Mechanoids_Sapsal.labelFemale>
+  <MihoVFE_Mechanoids_Sapsal.labelFemalePlural>легкобронированные боевые дроны (самки)</MihoVFE_Mechanoids_Sapsal.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Sapsal_LMG.label>легкобронированный боевой дрон (пулемёт поддержки)</MihoVFE_Mechanoids_Sapsal_LMG.label>
+  <MihoVFE_Mechanoids_Sapsal_LMG.labelPlural>легкобронированные боевые дроны (пулемёт поддержки)</MihoVFE_Mechanoids_Sapsal_LMG.labelPlural>
+  <MihoVFE_Mechanoids_Sapsal_LMG.labelMale>легкобронированный боевой дрон (самец)</MihoVFE_Mechanoids_Sapsal_LMG.labelMale>
+  <MihoVFE_Mechanoids_Sapsal_LMG.labelMalePlural>легкобронированные боевые дроны (самцы)</MihoVFE_Mechanoids_Sapsal_LMG.labelMalePlural>
+  <MihoVFE_Mechanoids_Sapsal_LMG.labelFemale>легкобронированный боевой дрон (самка)</MihoVFE_Mechanoids_Sapsal_LMG.labelFemale>
+  <MihoVFE_Mechanoids_Sapsal_LMG.labelFemalePlural>легкобронированные боевые дроны (самки)</MihoVFE_Mechanoids_Sapsal_LMG.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_MyeongIl.label>командный дрон</MihoVFE_Mechanoids_MyeongIl.label>
+  <MihoVFE_Mechanoids_MyeongIl.labelPlural>командные дроны</MihoVFE_Mechanoids_MyeongIl.labelPlural>
+  <MihoVFE_Mechanoids_MyeongIl.labelMale>командный дрон (самец)</MihoVFE_Mechanoids_MyeongIl.labelMale>
+  <MihoVFE_Mechanoids_MyeongIl.labelMalePlural>командные дроны (самцы)</MihoVFE_Mechanoids_MyeongIl.labelMalePlural>
+  <MihoVFE_Mechanoids_MyeongIl.labelFemale>командный дрон (самка)</MihoVFE_Mechanoids_MyeongIl.labelFemale>
+  <MihoVFE_Mechanoids_MyeongIl.labelFemalePlural>командные дроны (самки)</MihoVFE_Mechanoids_MyeongIl.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Cleaner.label>дрон-уборщик</MihoVFE_Mechanoids_Cleaner.label>
+  <MihoVFE_Mechanoids_Cleaner.labelPlural>дроны-уборщики</MihoVFE_Mechanoids_Cleaner.labelPlural>
+  <MihoVFE_Mechanoids_Cleaner.labelMale>дрон-уборщик (самец)</MihoVFE_Mechanoids_Cleaner.labelMale>
+  <MihoVFE_Mechanoids_Cleaner.labelMalePlural>дроны-уборщики (самцы)</MihoVFE_Mechanoids_Cleaner.labelMalePlural>
+  <MihoVFE_Mechanoids_Cleaner.labelFemale>дрон-уборщик (самка)</MihoVFE_Mechanoids_Cleaner.labelFemale>
+  <MihoVFE_Mechanoids_Cleaner.labelFemalePlural>дроны-уборщики (самки)</MihoVFE_Mechanoids_Cleaner.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Logi.label>логистический дрон</MihoVFE_Mechanoids_Logi.label>
+  <MihoVFE_Mechanoids_Logi.labelPlural>логистические дроны</MihoVFE_Mechanoids_Logi.labelPlural>
+  <MihoVFE_Mechanoids_Logi.labelMale>логистический дрон (самец)</MihoVFE_Mechanoids_Logi.labelMale>
+  <MihoVFE_Mechanoids_Logi.labelMalePlural>логистические дроны (самцы)</MihoVFE_Mechanoids_Logi.labelMalePlural>
+  <MihoVFE_Mechanoids_Logi.labelFemale>логистический дрон (самка)</MihoVFE_Mechanoids_Logi.labelFemale>
+  <MihoVFE_Mechanoids_Logi.labelFemalePlural>логистические дроны (самки)</MihoVFE_Mechanoids_Logi.labelFemalePlural>
+
+  <MihoVFE_Mechanoids_Security.label>дрон-хранитель</MihoVFE_Mechanoids_Security.label>
+  <MihoVFE_Mechanoids_Security.labelPlural>дроны-хранители</MihoVFE_Mechanoids_Security.labelPlural>
+  <MihoVFE_Mechanoids_Security.labelMale>дрон-хранитель (самец)</MihoVFE_Mechanoids_Security.labelMale>
+  <MihoVFE_Mechanoids_Security.labelMalePlural>дроны-хранители (самцы)</MihoVFE_Mechanoids_Security.labelMalePlural>
+  <MihoVFE_Mechanoids_Security.labelFemale>дрон-хранитель (самка)</MihoVFE_Mechanoids_Security.labelFemale>
+  <MihoVFE_Mechanoids_Security.labelFemalePlural>дроны-хранители (самки)</MihoVFE_Mechanoids_Security.labelFemalePlural>
+
+</LanguageData>

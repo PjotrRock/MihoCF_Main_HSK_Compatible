@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Sunlamp -->
+
+  <Miho_Sunlamp.label>Лисья солнечная лампа</Miho_Sunlamp.label>
+  <Miho_Sunlamp.description>Магическая лампа, которая обеспечивает тепло и достаточно света для роста растений.</Miho_Sunlamp.description>
+  <Miho_Sunlamp_Blueprint_Install.label>лисья солнечная лампа (проект)</Miho_Sunlamp_Blueprint_Install.label>
+
+
+  <!-- Miho_Ability_HotFireball -->
+
+  <Miho_Ability_HotFireball_Proj.label>плазма</Miho_Ability_HotFireball_Proj.label>
+
+  <Miho_SteelBuilding.label>Сияющий металл</Miho_SteelBuilding.label>
+  <Miho_SteelBuilding.description>Раскалённый кусок металла.</Miho_SteelBuilding.description>
+
+  <Miho_PlasteelBuilding.label>Сияющий металл</Miho_PlasteelBuilding.label>
+  <Miho_PlasteelBuilding.description>Раскалённый кусок металла.</Miho_PlasteelBuilding.description>
+
+  <Miho_GoldBuilding.label>Сияющий металл</Miho_GoldBuilding.label>
+  <Miho_GoldBuilding.description>Раскалённый кусок металла.</Miho_GoldBuilding.description>
+
+
+</LanguageData>

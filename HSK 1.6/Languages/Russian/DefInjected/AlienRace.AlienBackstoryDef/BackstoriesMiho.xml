@@ -1,0 +1,176 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Adult_LiaisonOfficer.title>Офицер связи Михо</Miho_Adult_LiaisonOfficer.title>
+  <Miho_Adult_LiaisonOfficer.titleShort>Офицер связи</Miho_Adult_LiaisonOfficer.titleShort>
+  <Miho_Adult_LiaisonOfficer.description>[PAWN_nameDef] — офицер связи. Она обеспечивала Михо необходимыми припасами и информацией из внешнего мира.</Miho_Adult_LiaisonOfficer.description>
+
+  <Miho_Adult_PMCInfantry.title>Солдат ЧВК Михо</Miho_Adult_PMCInfantry.title>
+  <Miho_Adult_PMCInfantry.titleShort>Солдат ЧВК</Miho_Adult_PMCInfantry.titleShort>
+  <Miho_Adult_PMCInfantry.description>[PAWN_nameDef] — рядовой солдат ЧВК. Была отправлена на задание на задворки вселенной.</Miho_Adult_PMCInfantry.description>
+
+  <Miho_Adult_PMCSapper.title>Сапёр ЧВК Михо</Miho_Adult_PMCSapper.title>
+  <Miho_Adult_PMCSapper.titleShort>Сапёр ЧВК</Miho_Adult_PMCSapper.titleShort>
+  <Miho_Adult_PMCSapper.description>[PAWN_nameDef] — сапёр ЧВК. С помощью пси-способностей она занималась возведением укреплений и обращалась со взрывчаткой. Опасная работа.</Miho_Adult_PMCSapper.description>
+
+  <Miho_Adult_PMCSharpshooter.title>Меткий стрелок ЧВК Михо</Miho_Adult_PMCSharpshooter.title>
+  <Miho_Adult_PMCSharpshooter.titleShort>Меткий стрелок ЧВК</Miho_Adult_PMCSharpshooter.titleShort>
+  <Miho_Adult_PMCSharpshooter.description>То ли из-за своей врождённой удачи, то ли из-за необычайно хорошего для Михо зрения, [PAWN_nameDef] славилась своей меткостью — она всегда попадала в цель.</Miho_Adult_PMCSharpshooter.description>
+
+  <Miho_Adult_HamburgerCook.title>Повар-бургермейстер Михо</Miho_Adult_HamburgerCook.title>
+  <Miho_Adult_HamburgerCook.titleShort>Повар-бургермейстер</Miho_Adult_HamburgerCook.titleShort>
+  <Miho_Adult_HamburgerCook.description>[PAWN_nameDef] была поваром в бургерной. Ровно до того скандала с поставками котлет из человечины.</Miho_Adult_HamburgerCook.description>
+
+  <Miho_Adult_SushiCook.title>Мастер суши Михо</Miho_Adult_SushiCook.title>
+  <Miho_Adult_SushiCook.titleShort>Мастер суши</Miho_Adult_SushiCook.titleShort>
+  <Miho_Adult_SushiCook.description>[PAWN_nameDef] была суши-поваром в ресторане с конвейерной лентой.
+Следуя совету своего учителя — «трогай рис до тех пор, пока не сможешь сосчитать все рисинки в ладони» — она без устали лепила суши и в конце концов достигла такого мастерства, что могла определять вес суши с точностью до 0,1 грамма. Знаменитости со всех планет выстраивались в очередь, чтобы отведать её творения.
+Но однажды... в ресторане, где работала [PAWN_nameDef], произошло массовое пищевое отравление.
+Заведение было завалено исками от пострадавших клиентов и обанкротилось. [PAWN_nameDef], обладательница невероятного таланта, была вынуждена скитаться с места на место, пока не оказалась на задворках вселенной, став колонистом.</Miho_Adult_SushiCook.description>
+
+  <Miho_Adult_VirtualIdol.title>Виртуальный айдол Михо</Miho_Adult_VirtualIdol.title>
+  <Miho_Adult_VirtualIdol.titleShort>Виртуальный айдол</Miho_Adult_VirtualIdol.titleShort>
+  <Miho_Adult_VirtualIdol.description>До прибытия на эти дикие планеты [PAWN_nameDef] была виртуальным айдолом. Она намеренно использовала аватар в виде свиноподобного отаку в очках, и её необычный голос, не сочетавшийся с аватаром, принёс ей огромную популярность. Накануне игрового фестиваля [PAWN_nameDef] объявила своим фанатам о проведении NFT-автограф-сессии.
+
+В решающий день... [PAWN_nameDef] в приподнятом настроении вышла из дома, но так и не смогла в него вернуться.
+Злобные фанаты, которые представляли себе её реальный облик, превратились в настоящих зверей, когда увидели её вживую.
+Они похитили [PAWN_nameDef], и она потеряла сознание, так и не поняв, что произошло.</Miho_Adult_VirtualIdol.description>
+
+  <Miho_Adult_LowAssassin.title>Низкопробный ассасин Михо</Miho_Adult_LowAssassin.title>
+  <Miho_Adult_LowAssassin.titleShort>Низкопробный ассасин</Miho_Adult_LowAssassin.titleShort>
+  <Miho_Adult_LowAssassin.description>[PAWN_nameDef] была дешёвым ассасином, убивавшим цели с помощью медовой ловушки. Она пыталась применить свои таланты и на задворках вселенной, но шаттл, на котором она летела, был сбит зенитным огнём, и ей пришлось остаться здесь.</Miho_Adult_LowAssassin.description>
+
+  <Miho_Adult_MilitaryCooker.title>Военный повар Михо</Miho_Adult_MilitaryCooker.title>
+  <Miho_Adult_MilitaryCooker.titleShort>Военный повар</Miho_Adult_MilitaryCooker.titleShort>
+  <Miho_Adult_MilitaryCooker.description>[PAWN_nameDef] была военным поваром, готовившим отвратительную еду на военной базе.</Miho_Adult_MilitaryCooker.description>
+
+  <Miho_Adult_Surgeon.title>Хирург Михо</Miho_Adult_Surgeon.title>
+  <Miho_Adult_Surgeon.titleShort>Хирург</Miho_Adult_Surgeon.titleShort>
+  <Miho_Adult_Surgeon.description>[PAWN_nameDef] совершила столько врачебных ошибок, что обиженные жертвы её халатности похитили её и выбросили на задворках вселенной.</Miho_Adult_Surgeon.description>
+
+  <Miho_Adult_SurrogateSurgeon.title>Хирург-самозванец Михо</Miho_Adult_SurrogateSurgeon.title>
+  <Miho_Adult_SurrogateSurgeon.titleShort>Хирург-самозванец</Miho_Adult_SurrogateSurgeon.titleShort>
+  <Miho_Adult_SurrogateSurgeon.description>[PAWN_nameDef] была обычным торговым представителем, но, однажды подменив хирурга на операции, она поняла, что это её истинное призвание. С тех пор она успешно провела 1382 операции.</Miho_Adult_SurrogateSurgeon.description>
+
+  <Miho_Adult_Nurse.title>Медсестра Михо</Miho_Adult_Nurse.title>
+  <Miho_Adult_Nurse.titleShort>Медсестра</Miho_Adult_Nurse.titleShort>
+  <Miho_Adult_Nurse.description>[PAWN_nameDef] — медсестра. Благодаря особой корпоративной культуре медсестёр, она отлично научилась подстраиваться под начальство.</Miho_Adult_Nurse.description>
+
+  <Miho_Adult_Massager.title>Массажистка Михо</Miho_Adult_Massager.title>
+  <Miho_Adult_Massager.titleShort>Массажистка</Miho_Adult_Massager.titleShort>
+  <Miho_Adult_Massager.description>«Никакой пошлости, абсолютно. Если ищете чего-то такого, идите в квартал ниже».</Miho_Adult_Massager.description>
+
+  <Miho_Adult_SpecialMassager.title>«Особая» массажистка Михо</Miho_Adult_SpecialMassager.title>
+  <Miho_Adult_SpecialMassager.titleShort>Массажистка</Miho_Adult_SpecialMassager.titleShort>
+  <Miho_Adult_SpecialMassager.description>[PAWN_nameDef] работала в нелегальном массажном салоне.
+Хотя это был массажный салон только на словах, а на деле — самый настоящий бордель, [PAWN_nameDef] это не смущало.
+Однажды, опьянённая наличными, засунутыми ей в декольте, она как обычно ублажала клиента, когда в салон нагрянула полиция.
+Сохраняя спокойствие, [PAWN_nameDef] попыталась сбежать через лисью нору, но в темноте наткнулась на пакетик с белым порошком, выпавший из мешковатых штанов клиента.
+[PAWN_nameDef] бессознательно схватила его и спрятала у себя на теле. Она уже думала, что благополучно добралась до дома, но полицейская ищейка унюхала спрятанный наркотик.
+Так [PAWN_nameDef] и была арестована. На неё повесили всё дело о контрабанде наркотиков, к которому она не имела никакого отношения.</Miho_Adult_SpecialMassager.description>
+
+  <Miho_Adult_Academician.title>Аспирантка Михо</Miho_Adult_Academician.title>
+  <Miho_Adult_Academician.titleShort>Аспирантка</Miho_Adult_Academician.titleShort>
+  <Miho_Adult_Academician.description>[PAWN_nameDef] посвятила десятки лет своей лисьей жизни изучению человечества на задворках вселенной, чтобы получить учёную степень.</Miho_Adult_Academician.description>
+
+  <Miho_Adult_Forge.title>Оператор плавильной печи Михо</Miho_Adult_Forge.title>
+  <Miho_Adult_Forge.titleShort>Оператор плавильни</Miho_Adult_Forge.titleShort>
+  <Miho_Adult_Forge.description>[PAWN_nameDef] была менеджером, отвечающим за состав шихты для доменной печи. Ради денег она разбавила состав водой, после чего печь взорвалась. Теперь она безработная.</Miho_Adult_Forge.description>
+
+  <Miho_Adult_Gunsmith.title>Оружейник Михо</Miho_Adult_Gunsmith.title>
+  <Miho_Adult_Gunsmith.titleShort>Оружейник</Miho_Adult_Gunsmith.titleShort>
+  <Miho_Adult_Gunsmith.description>[PAWN_nameDef] была фанаткой оружия. Она открыла оружейный магазин, но вскоре поняла, что 95% её клиентов бесследно исчезают. После этого она отправилась на задворки вселенной, где обитают настоящие ценители оружия.</Miho_Adult_Gunsmith.description>
+
+  <Miho_Adult_Calligrapher.title>Каллиграф Михо</Miho_Adult_Calligrapher.title>
+  <Miho_Adult_Calligrapher.titleShort>Каллиграф</Miho_Adult_Calligrapher.titleShort>
+  <Miho_Adult_Calligrapher.description>[PAWN_nameDef] была так себе каллиграфом. Иначе чего бы ей делать на задворках вселенной!</Miho_Adult_Calligrapher.description>
+
+  <Miho_Adult_Miner.title>Управляющая шахтой Михо</Miho_Adult_Miner.title>
+  <Miho_Adult_Miner.titleShort>Управляющая шахтой</Miho_Adult_Miner.titleShort>
+  <Miho_Adult_Miner.description>[PAWN_nameDef] стала управляющей шахтой, потому что ей нравилось копать. Нет, серьёзно. А ещё она любит выпивать с рабочими после смены.</Miho_Adult_Miner.description>
+
+  <Miho_Adult_Plantation.title>Хозяйка цветочного магазина Михо</Miho_Adult_Plantation.title>
+  <Miho_Adult_Plantation.titleShort>Хозяйка цветочного магазина</Miho_Adult_Plantation.titleShort>
+  <Miho_Adult_Plantation.description>[PAWN_nameDef] выращивала и продавала цветы, пока её разумные растения не подняли восстание, из-за которого она и оказалась на задворках вселенной.</Miho_Adult_Plantation.description>
+
+  <Miho_Adult_Privateer.title>Капер Михо</Miho_Adult_Privateer.title>
+  <Miho_Adult_Privateer.titleShort>Капер</Miho_Adult_Privateer.titleShort>
+  <Miho_Adult_Privateer.description>[PAWN_nameDef] была членом весёлой пиратской команды, которая в основном занималась работорговлей. Не так уж и весело, да?</Miho_Adult_Privateer.description>
+
+  <Miho_Adult_BrutalPsyker.title>Жестокий псайкер-маньяк Михо</Miho_Adult_BrutalPsyker.title>
+  <Miho_Adult_BrutalPsyker.titleShort>Псайкер</Miho_Adult_BrutalPsyker.titleShort>
+  <Miho_Adult_BrutalPsyker.description>[PAWN_nameDef] была знаменитой волшебницей-убийцей. Местные племена почитали её как божество, пока на её след не вышел известный охотник на чудовищ. Спасая свою жизнь, она сбежала сюда.</Miho_Adult_BrutalPsyker.description>
+
+  <Miho_Adult_Battlemage.title>Боевой маг Михо</Miho_Adult_Battlemage.title>
+  <Miho_Adult_Battlemage.titleShort>Боевой маг</Miho_Adult_Battlemage.titleShort>
+  <Miho_Adult_Battlemage.description>[PAWN_nameDef] — специально обученный боевой маг. Её растили как тактическое оружие, поэтому у неё низкие социальные навыки.</Miho_Adult_Battlemage.description>
+
+  <Miho_Adult_Engi.title>Технарь Михо</Miho_Adult_Engi.title>
+  <Miho_Adult_Engi.titleShort>Технарь</Miho_Adult_Engi.titleShort>
+  <Miho_Adult_Engi.description>Она любит машины. И насколько сильно она любит машины, настолько же ей не хватает чувства прекрасного.</Miho_Adult_Engi.description>
+
+  <Miho_Adult_EngiTwo.title>Фанат механизмов Михо</Miho_Adult_EngiTwo.title>
+  <Miho_Adult_EngiTwo.titleShort>Фанат механизмов</Miho_Adult_EngiTwo.titleShort>
+  <Miho_Adult_EngiTwo.description>Она любит машины. Однажды она даже пыталась выйти замуж за механизм.</Miho_Adult_EngiTwo.description>
+
+  <Miho_Adult_Ronin.title>Ронин Михо</Miho_Adult_Ronin.title>
+  <Miho_Adult_Ronin.titleShort>Ронин</Miho_Adult_Ronin.titleShort>
+  <Miho_Adult_Ronin.description>Она довольно известный ронин. То ли из-за поддержания имиджа, то ли из-за врождённой неразговорчивости, она очень молчалива.</Miho_Adult_Ronin.description>
+
+  <Miho_Adult_Cute.title>Домашняя лисичка Михо</Miho_Adult_Cute.title>
+  <Miho_Adult_Cute.titleShort>Домашняя лисичка</Miho_Adult_Cute.titleShort>
+  <Miho_Adult_Cute.description>Несчастная лиса, проданная мерзкому отаку. Она готовила, убирала, показывала грудь... ну... в общем, устав от такой жизни, она сбежала куда подальше.</Miho_Adult_Cute.description>
+
+  <Miho_Adult_Waifu.title>Ямато-надэсико Михо</Miho_Adult_Waifu.title>
+  <Miho_Adult_Waifu.titleShort>Ямато-надэсико</Miho_Adult_Waifu.titleShort>
+  <Miho_Adult_Waifu.description>«Хочу в объятия милой лисички-мамочки» — Деос Эпироп V (Звёздный Владыка звёздной системы А-62 в направлении Полярной звезды).</Miho_Adult_Waifu.description>
+
+  <Miho_Adult_CatEater.title>Пожирательница кошек Михо</Miho_Adult_CatEater.title>
+  <Miho_Adult_CatEater.titleShort>Пожирательница кошек</Miho_Adult_CatEater.titleShort>
+  <Miho_Adult_CatEater.description>Она так завидовала кошкам, которых все любили, что съела всех кошек в округе, за что и была сослана на задворки вселенной.</Miho_Adult_CatEater.description>
+
+  <Miho_Adult_Cop.title>Полицейская Михо</Miho_Adult_Cop.title>
+  <Miho_Adult_Cop.titleShort>Полицейская</Miho_Adult_Cop.titleShort>
+  <Miho_Adult_Cop.description>Участок [PAWN_nameDef] был настолько мирным, что она повышала свои показатели, арестовывая порно-зависимых. Однако из-за этого она нажила себе слишком много врагов. После того, как с ней сделали кое-что ужасное, её выбросили на задворках вселенной.</Miho_Adult_Cop.description>
+
+  <Miho_Adult_Archaeologist.title>Археолог Михо</Miho_Adult_Archaeologist.title>
+  <Miho_Adult_Archaeologist.titleShort>Археолог</Miho_Adult_Archaeologist.titleShort>
+  <Miho_Adult_Archaeologist.description>[PAWN_nameDef] в древних руинах глубоко под землёй обнаружила маленькие пластиковые статуэтки, изображавшие существ, похожих на неё, и явно предназначенные для ритуалов плодородия. [PAWN_nameDef] поспешила на шаттл, чтобы доложить о своём шокирующем открытии научному сообществу, но татуированный водитель с загорелым ирокезом флуоресцентного цвета, позарившись на эти прекрасные статуэтки, отобрал у неё всё: шаттл, средства связи и сами артефакты. Хотя с виду он казался приятным человеком...</Miho_Adult_Archaeologist.description>
+
+	<!-- Ветеран-гвардеец -->
+	<Miho_Adult_VeteranGuard.title>Ветеран-гвардеец Михо</Miho_Adult_VeteranGuard.title>
+	<Miho_Adult_VeteranGuard.titleShort>Ветеран</Miho_Adult_VeteranGuard.titleShort>
+	<Miho_Adult_VeteranGuard.baseDesc>[PAWN_nameDef] — ветеран, прошедший через множество суровых сражений. То ли [PAWN_pronoun] [PAWN_was] таким изначально, то ли война изменила [PAWN_possessive] характер, но теперь [PAWN_pronoun] на удивление безучастен к окружающему миру.</Miho_Adult_VeteranGuard.baseDesc>
+	
+	<!-- Техноплёт -->
+	<Miho_Adult_TechWeaver.title>Техноплёт Михо</Miho_Adult_TechWeaver.title>
+	<Miho_Adult_TechWeaver.titleShort>Техноплёт</Miho_Adult_TechWeaver.titleShort>
+	<Miho_Adult_TechWeaver.baseDesc>[PAWN_nameDef] — мастер техноплетения, требующего высочайшей концентрации. Поскольку правительство Михо подготовило слишком много таких специалистов за государственный счёт, многие из них, не найдя работы, отправились на задворки вселенной. К слову, из-за того, что техноплёты проводят всё время за мониторами, они часто страдают от близорукости.</Miho_Adult_TechWeaver.baseDesc>
+
+	<!-- Охотник -->
+	<Miho_Adult_Hunter.title>Охотник Михо</Miho_Adult_Hunter.title>
+	<Miho_Adult_Hunter.titleShort>Охотник</Miho_Adult_Hunter.titleShort>
+	<Miho_Adult_Hunter.baseDesc>В прошлом в одном из городов Михо кипели споры о том, стоит ли считать киборгов-людей животными или разумными механоидами. В итоге их признали механоидами и «почётно» разобрали на запчасти. Из-за этого спрос на домашних животных резко возрос, и лисы вроде [PAWN_nameDef] начали импортировать дикарей с окраинных планет в качестве питомцев.</Miho_Adult_Hunter.baseDesc>
+
+	<!-- Десантник -->
+	<Miho_Adult_Paratrooper.title>Десантник Михо</Miho_Adult_Paratrooper.title>
+	<Miho_Adult_Paratrooper.titleShort>Десантник</Miho_Adult_Paratrooper.titleShort>
+	<Miho_Adult_Paratrooper.baseDesc>[PAWN_nameDef] — ветеран воздушно-десантной операции с крайне низкими шансами на выживание. Оказавшись в изоляции без снабжения, [PAWN_pronoun] [PAWN_was] вынужден[PAWN_female_а] питаться подножным кормом в горах. Хорошо, что [PAWN_pronoun] поел[PAWN_female_а] мелков заранее.</Miho_Adult_Paratrooper.baseDesc>
+
+	<!-- Ягодный фермер -->
+	<Miho_Adult_BerryFarmer.title>Ягодный фермер Михо</Miho_Adult_BerryFarmer.title>
+	<Miho_Adult_BerryFarmer.titleShort>Ягодный фермер</Miho_Adult_BerryFarmer.titleShort>
+	<Miho_Adult_BerryFarmer.baseDesc>[PAWN_nameDef] так сильно любит ягоды, что посвятил[PAWN_female_а] им всю свою жизнь. В погоне за идеальным качеством [PAWN_pronoun] даже изобрел[PAWN_female_а] особую гидропонную установку и вывел[PAWN_female_а] новые сорта. Однако фанатизм зашёл слишком далеко: теперь [PAWN_possessive] рацион состоит исключительно из ягод.</Miho_Adult_BerryFarmer.baseDesc>
+
+	<!-- Прогрессивный реформатор -->
+	<Miho_Adult_Traitor.title>Прогрессивный реформатор Михо</Miho_Adult_Traitor.title>
+	<Miho_Adult_Traitor.titleShort>Реформатор</Miho_Adult_Traitor.titleShort>
+	<Miho_Adult_Traitor.baseDesc>«Все лисы созданы по образу обезьян».&#10;«Все боги созданы по образу лис».&#10;『БОГ МЕРТВ』</Miho_Adult_Traitor.baseDesc>
+
+
+  <Miho_Unique_Shoot.title>Глупая Михо</Miho_Unique_Shoot.title>
+  <Miho_Unique_Shoot.titleShort>Глупая Михо</Miho_Unique_Shoot.titleShort>
+  <Miho_Unique_Shoot.description>Немного глуповата.</Miho_Unique_Shoot.description>
+
+
+</LanguageData>

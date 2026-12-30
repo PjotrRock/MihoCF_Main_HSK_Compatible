@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Weapon_RifleCQB.label>Карабин михо</Miho_Weapon_RifleCQB.label>
+  <Miho_Weapon_RifleCQB.description>Многоцелевой пистолет-пулемёт, использующий зажигательные пистолетные патроны калибра 9 мм. Он неэргономичен и имеет некоторые недостатки, но михо сходятся во мнении, что для ближнего боя нет оружия лучше.</Miho_Weapon_RifleCQB.description>
+  <Miho_Weapon_RifleCQB.tools.0.label>приклад</Miho_Weapon_RifleCQB.tools.0.label>
+  <Miho_Weapon_RifleCQB.tools.1.label>ствол</Miho_Weapon_RifleCQB.tools.1.label>
+
+  <Miho_Weapon_RifleCQB_Proj.label>пуля ПП</Miho_Weapon_RifleCQB_Proj.label>
+
+  <Miho_Weapon_Pistol.label>Гвоздестрел михо</Miho_Weapon_Pistol.label>
+  <Miho_Weapon_Pistol.description>Гвоздестрел, модифицированный для убийства. У него гораздо большая отдача и убойная сила, чем у обычного гвоздестрела. Его также можно использовать по прямому назначению, как обычный инструмент.</Miho_Weapon_Pistol.description>
+  <Miho_Weapon_Pistol.tools.0.label>гвоздь</Miho_Weapon_Pistol.tools.0.label>
+  <Miho_Weapon_Pistol.tools.1.label>ствол</Miho_Weapon_Pistol.tools.1.label>
+
+  <Miho_Weapon_Pistol_Proj.label>гвоздь</Miho_Weapon_Pistol_Proj.label>
+
+  <Miho_Weapon_RifleDefence.label>Пехотная винтовка михо</Miho_Weapon_RifleDefence.label>
+  <Miho_Weapon_RifleDefence.description>Автоматическая винтовка для пехоты, использующая зажигательные винтовочные патроны калибра 5.56 мм. Её преимущество в том, что её легко производить даже на небольших, слаборазвитых заводах.</Miho_Weapon_RifleDefence.description>
+  <Miho_Weapon_RifleDefence.tools.0.label>приклад</Miho_Weapon_RifleDefence.tools.0.label>
+  <Miho_Weapon_RifleDefence.tools.1.label>ствол</Miho_Weapon_RifleDefence.tools.1.label>
+
+  <Miho_Weapon_RifleDefenceGrenade.label>Пехотная винтовка михо (с гранатомётом)</Miho_Weapon_RifleDefenceGrenade.label>
+  <Miho_Weapon_RifleDefenceGrenade.description>Автоматическая винтовка для пехоты, использующая зажигательные винтовочные патроны калибра 5.56 мм. Её преимущество в том, что её легко производить даже на небольших, слаборазвитых заводах. Также оснащена подствольным гранатомётом.</Miho_Weapon_RifleDefenceGrenade.description>
+  <Miho_Weapon_RifleDefenceGrenade.tools.0.label>приклад</Miho_Weapon_RifleDefenceGrenade.tools.0.label>
+  <Miho_Weapon_RifleDefenceGrenade.tools.1.label>ствол</Miho_Weapon_RifleDefenceGrenade.tools.1.label>
+
+  <Miho_Weapon_RifleMachinegun.label>Лёгкий пулемёт михо</Miho_Weapon_RifleMachinegun.label>
+  <Miho_Weapon_RifleMachinegun.description>Лёгкий пулемёт, использующий зажигательные винтовочные патроны калибра 5.56 мм. Хорошо подходит для создания шквального огня на средних дистанциях.</Miho_Weapon_RifleMachinegun.description>
+  <Miho_Weapon_RifleMachinegun.tools.0.label>приклад</Miho_Weapon_RifleMachinegun.tools.0.label>
+  <Miho_Weapon_RifleMachinegun.tools.1.label>ствол</Miho_Weapon_RifleMachinegun.tools.1.label>
+
+  <Miho_Weapon_RifleDefence_Proj.label>пуля штурмовой винтовки</Miho_Weapon_RifleDefence_Proj.label>
+
+  <Miho_Weapon_RifleOld.label>Старая пехотная винтовка михо</Miho_Weapon_RifleOld.label>
+  <Miho_Weapon_RifleOld.description>Пехотная винтовка, использующая зажигательные винтовочные патроны калибра .303 мм. Хотя она и устарела, у неё всё ещё хорошая кучность, поэтому её часто используют как марксманскую винтовку. Её особый прицел оптимизирован для глаз михо, и у других рас при прицеливании может сильно кружиться голова.</Miho_Weapon_RifleOld.description>
+  <Miho_Weapon_RifleOld.tools.0.label>приклад</Miho_Weapon_RifleOld.tools.0.label>
+  <Miho_Weapon_RifleOld.tools.1.label>ствол</Miho_Weapon_RifleOld.tools.1.label>
+
+  <Miho_Weapon_RiflePrecision_Proj.label>винтовочная пуля</Miho_Weapon_RiflePrecision_Proj.label>
+
+  <Miho_Weapon_RifleGrenade.label>Пехотный гранатомёт михо</Miho_Weapon_RifleGrenade.label>
+  <Miho_Weapon_RifleGrenade.description>Тяжёлое оружие, стреляющее 30-мм осколочными гранатами.</Miho_Weapon_RifleGrenade.description>
+  <Miho_Weapon_RifleGrenade.tools.0.label>приклад</Miho_Weapon_RifleGrenade.tools.0.label>
+  <Miho_Weapon_RifleGrenade.tools.1.label>ствол</Miho_Weapon_RifleGrenade.tools.1.label>
+
+  <Miho_Weapon_RifleGrenade_Proj.label>граната</Miho_Weapon_RifleGrenade_Proj.label>
+  <Miho_Weapon_RifleGrenade_ProjSub.label>осколок</Miho_Weapon_RifleGrenade_ProjSub.label>
+
+  <Miho_Weapon_Shotgun.label>Охотничье ружьё михо</Miho_Weapon_Shotgun.label>
+  <Miho_Weapon_Shotgun.description>Точное ружьё, подходящее для охоты. Как всегда, охота без разрешения на определённые категории Homo sapiens (хорошо одетых и относительно цивилизованных) является незаконной.</Miho_Weapon_Shotgun.description>
+  <Miho_Weapon_Shotgun.tools.0.label>приклад</Miho_Weapon_Shotgun.tools.0.label>
+  <Miho_Weapon_Shotgun.tools.1.label>ствол</Miho_Weapon_Shotgun.tools.1.label>
+
+  <Miho_Weapon_AutoShotgun.label>Тяжёлый дробовик михо</Miho_Weapon_AutoShotgun.label>
+  <Miho_Weapon_AutoShotgun.description>Классический, но грозный автоматический дробовик.</Miho_Weapon_AutoShotgun.description>
+  <Miho_Weapon_AutoShotgun.tools.0.label>приклад</Miho_Weapon_AutoShotgun.tools.0.label>
+  <Miho_Weapon_AutoShotgun.tools.1.label>ствол</Miho_Weapon_AutoShotgun.tools.1.label>
+
+  <Miho_Weapon_Shotgun_Proj.label>картечь</Miho_Weapon_Shotgun_Proj.label>
+
+  <Miho_Weapon_RiflePlasma.label>Плазменная винтовка михо</Miho_Weapon_RiflePlasma.label>
+  <Miho_Weapon_RiflePlasma.description>Винтовка, способная мгновенно проецировать плазму, сравнимую по температуре с ядром солнца.</Miho_Weapon_RiflePlasma.description>
+  <Miho_Weapon_RiflePlasma.tools.0.label>приклад</Miho_Weapon_RiflePlasma.tools.0.label>
+  <Miho_Weapon_RiflePlasma.tools.1.label>ствол</Miho_Weapon_RiflePlasma.tools.1.label>
+
+  <Miho_Weapon_RiflePlasma_Proj.label>плазменная пуля</Miho_Weapon_RiflePlasma_Proj.label>
+
+  <Miho_Weapon_SniperPlasma.label>Тяжёлая плазменная винтовка михо</Miho_Weapon_SniperPlasma.label>
+  <Miho_Weapon_SniperPlasma.description>Тяжёлая винтовка, способная мгновенно проецировать плазму, сравнимую по температуре с ядром солнца. Обычно огневую поддержку обеспечивают многоногие танки, но иногда её берут на вооружение элитные тяжёлые пехотинцы для тактического разнообразия.</Miho_Weapon_SniperPlasma.description>
+  <Miho_Weapon_SniperPlasma.tools.0.label>приклад</Miho_Weapon_SniperPlasma.tools.0.label>
+  <Miho_Weapon_SniperPlasma.tools.1.label>ствол</Miho_Weapon_SniperPlasma.tools.1.label>
+
+  <Miho_Weapon_SniperPlasma_Proj.label>плазма</Miho_Weapon_SniperPlasma_Proj.label>
+
+  <Miho_Weapon_ShotgunPsychic.label>Ускорительная винтовка михо</Miho_Weapon_ShotgunPsychic.label>
+  <Miho_Weapon_ShotgunPsychic.description>Винтовка, которая использует пси-способности стрелка для ускорения и выстрела зарядами частиц. Одно из самых простых видов оружия с ускорителем частиц.</Miho_Weapon_ShotgunPsychic.description>
+  <Miho_Weapon_ShotgunPsychic.tools.0.label>приклад</Miho_Weapon_ShotgunPsychic.tools.0.label>
+  <Miho_Weapon_ShotgunPsychic.tools.1.label>ствол</Miho_Weapon_ShotgunPsychic.tools.1.label>
+
+  <Miho_Weapon_ShotgunPsychic_Proj.label>ускоренная частица</Miho_Weapon_ShotgunPsychic_Proj.label>
+
+  <Miho_Weapon_RiflePsychic.label>Адронная винтовка михо</Miho_Weapon_RiflePsychic.label>
+  <Miho_Weapon_RiflePsychic.description>Миниатюрный ускоритель частиц. Работает на пси-способностях стрелка и буквально разрывает врага изнутри выстреливаемыми адронами.</Miho_Weapon_RiflePsychic.description>
+  <Miho_Weapon_RiflePsychic.tools.0.label>приклад</Miho_Weapon_RiflePsychic.tools.0.label>
+  <Miho_Weapon_RiflePsychic.tools.1.label>ствол</Miho_Weapon_RiflePsychic.tools.1.label>
+
+  <Miho_Weapon_RiflePsychic_Proj.label>ускоренная частица</Miho_Weapon_RiflePsychic_Proj.label>
+  
+  <Miho_Filth_BlastMarkSmall.label>след от взрыва</Miho_Filth_BlastMarkSmall.label>
+
+</LanguageData>

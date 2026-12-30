@@ -1,0 +1,64 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Celestial_Start_Hediff.label>Небесный колдун (акклиматизация)</Miho_Celestial_Start_Hediff.label>
+  <Miho_Celestial_Start_Hediff.description>Небесный колдун</Miho_Celestial_Start_Hediff.description>
+  <Miho_Celestial_Start_Hediff.stages.0.label>a</Miho_Celestial_Start_Hediff.stages.0.label>
+  <Miho_Celestial_Start_Hediff.stages.1.label>c</Miho_Celestial_Start_Hediff.stages.1.label>
+  <Miho_Celestial_Start_Hediff.stages.2.label>d</Miho_Celestial_Start_Hediff.stages.2.label>
+  <Miho_Celestial_Start_Hediff.stages.3.label>e</Miho_Celestial_Start_Hediff.stages.3.label>
+  <Miho_Celestial_Start_Hediff.stages.4.label>f</Miho_Celestial_Start_Hediff.stages.4.label>
+  <Miho_Celestial_Start_Hediff.stages.5.label>g</Miho_Celestial_Start_Hediff.stages.5.label>
+
+  <Miho_Celestial_I_Hediff.label>Небесный колдун (I)</Miho_Celestial_I_Hediff.label>
+  <Miho_Celestial_I_Hediff.description>Небесный колдун</Miho_Celestial_I_Hediff.description>
+  <Miho_Celestial_I_Hediff.stages.0.label>a</Miho_Celestial_I_Hediff.stages.0.label>
+  <Miho_Celestial_I_Hediff.stages.1.label>b</Miho_Celestial_I_Hediff.stages.1.label>
+  <Miho_Celestial_I_Hediff.stages.2.label>c</Miho_Celestial_I_Hediff.stages.2.label>
+  <Miho_Celestial_I_Hediff.stages.3.label>d</Miho_Celestial_I_Hediff.stages.3.label>
+
+  <Miho_Celestial_II_Hediff.label>Небесный колдун (II)</Miho_Celestial_II_Hediff.label>
+  <Miho_Celestial_II_Hediff.description>Небесный колдун</Miho_Celestial_II_Hediff.description>
+  <Miho_Celestial_II_Hediff.stages.0.label>a</Miho_Celestial_II_Hediff.stages.0.label>
+  <Miho_Celestial_II_Hediff.stages.1.label>b</Miho_Celestial_II_Hediff.stages.1.label>
+  <Miho_Celestial_II_Hediff.stages.2.label>c</Miho_Celestial_II_Hediff.stages.2.label>
+  <Miho_Celestial_II_Hediff.stages.3.label>d</Miho_Celestial_II_Hediff.stages.3.label>
+
+  <Miho_Celestial_III_Hediff.label>Небесный колдун (III)</Miho_Celestial_III_Hediff.label>
+  <Miho_Celestial_III_Hediff.description>Небесный колдун</Miho_Celestial_III_Hediff.description>
+  <Miho_Celestial_III_Hediff.stages.0.label>a</Miho_Celestial_III_Hediff.stages.0.label>
+  <Miho_Celestial_III_Hediff.stages.1.label>b</Miho_Celestial_III_Hediff.stages.1.label>
+  <Miho_Celestial_III_Hediff.stages.2.label>c</Miho_Celestial_III_Hediff.stages.2.label>
+  <Miho_Celestial_III_Hediff.stages.3.label>d</Miho_Celestial_III_Hediff.stages.3.label>
+
+  <Miho_Celestial_IV_Hediff.label>Небесный колдун (IV)</Miho_Celestial_IV_Hediff.label>
+  <Miho_Celestial_IV_Hediff.description>Небесный колдун</Miho_Celestial_IV_Hediff.description>
+  <Miho_Celestial_IV_Hediff.stages.0.label>a</Miho_Celestial_IV_Hediff.stages.0.label>
+  <Miho_Celestial_IV_Hediff.stages.1.label>b</Miho_Celestial_IV_Hediff.stages.1.label>
+  <Miho_Celestial_IV_Hediff.stages.2.label>c</Miho_Celestial_IV_Hediff.stages.2.label>
+  <Miho_Celestial_IV_Hediff.stages.3.label>d</Miho_Celestial_IV_Hediff.stages.3.label>
+
+  <Miho_Celestial_V_Hediff.label>Небесный колдун (V)</Miho_Celestial_V_Hediff.label>
+  <Miho_Celestial_V_Hediff.description>Небесный колдун</Miho_Celestial_V_Hediff.description>
+  <Miho_Celestial_V_Hediff.stages.0.label>a</Miho_Celestial_V_Hediff.stages.0.label>
+
+  <Miho_Skill_I_Sunlamp_Hediff.label>Солнечная лампа</Miho_Skill_I_Sunlamp_Hediff.label>
+  <Miho_Skill_I_Sunlamp_Hediff.description>Солнечная лампа</Miho_Skill_I_Sunlamp_Hediff.description>
+
+  <Miho_Skill_II_HotFirespew_Hediff.label>Огненная струя</Miho_Skill_II_HotFirespew_Hediff.label>
+  <Miho_Skill_II_HotFirespew_Hediff.description>Огненная струя</Miho_Skill_II_HotFirespew_Hediff.description>
+
+  <Miho_Skill_II_MakeSteel_Hediff.label>Плетение металла</Miho_Skill_II_MakeSteel_Hediff.label>
+  <Miho_Skill_II_MakeSteel_Hediff.description>Плетение металла (сталь)</Miho_Skill_II_MakeSteel_Hediff.description>
+
+  <Miho_Skill_III_HotFireball_Hediff.label>Горячий лисий огонь</Miho_Skill_III_HotFireball_Hediff.label>
+  <Miho_Skill_III_HotFireball_Hediff.description>Горячий лисий огонь</Miho_Skill_III_HotFireball_Hediff.description>
+
+  <Miho_Skill_III_HeatArmor_Hediff.label>Мантия</Miho_Skill_III_HeatArmor_Hediff.label>
+  <Miho_Skill_III_HeatArmor_Hediff.description>Мантия</Miho_Skill_III_HeatArmor_Hediff.description>
+
+  <Miho_Skill_IV_MakePlasteel_Hediff.label>Плетение металла</Miho_Skill_IV_MakePlasteel_Hediff.label>
+  <Miho_Skill_IV_MakePlasteel_Hediff.description>Плетение металла (пласталь)</Miho_Skill_IV_MakePlasteel_Hediff.description>
+
+
+</LanguageData>

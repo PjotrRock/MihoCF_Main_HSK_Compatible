@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Ability_StunTalisman.label>Stun Talisman</Miho_Ability_StunTalisman.label>
+	<Miho_Ability_StunTalisman.description>Throw a talisman to breefly stun the enemy.</Miho_Ability_StunTalisman.description>
+
+	<Miho_Ability_Ensnare.label>Hunting Net</Miho_Ability_Ensnare.label>
+	<Miho_Ability_Ensnare.description>Throw a machanite net to slow down your target.</Miho_Ability_Ensnare.description>
+
+	<Miho_Ability_Fireball_Small.label>Small Foxfire</Miho_Ability_Fireball_Small.label>
+	<Miho_Ability_Fireball_Small.description>Summons a small foxfire with enough destructive power to kill people. It would be more accurate to say gathering rather than summoning fire.</Miho_Ability_Fireball_Small.description>
+
+	<Miho_Ability_Fireball.label>Foxfire</Miho_Ability_Fireball.label>
+	<Miho_Ability_Fireball.description>Summons a foxfire with powerful destructive power. It would be more accurate to say gathering rather than summoning fire.</Miho_Ability_Fireball.description>
+
+	<Miho_Ability_PredatoryGaze.label>Predator's Gaze</Miho_Ability_PredatoryGaze.label>
+	<Miho_Ability_PredatoryGaze.description>Fires a projectile at your target reducing their movement speed and melee damage. 
+Foxes are predators, too. You can't ignore them.</Miho_Ability_PredatoryGaze.description>
+
+</LanguageData>
+

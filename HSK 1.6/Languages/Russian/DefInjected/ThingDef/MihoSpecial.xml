@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_Special_Magnifier.label>Увеличитель михо</Miho_Apparel_Special_Magnifier.label>
+  <Miho_Apparel_Special_Magnifier.description>Устройство, позволяющее точно прицеливаться на большие расстояния. Хорошо подходит для михо с плохим зрением.</Miho_Apparel_Special_Magnifier.description>
+
+  <Miho_Apparel_Special_TacticalAssist.label>Компьютер помощи прицеливанию михо</Miho_Apparel_Special_TacticalAssist.label>
+  <Miho_Apparel_Special_TacticalAssist.description>Устройство помощи прицеливанию, оснащённое функциями баллистического расчёта, распознавания "свой-чужой" и увеличения.</Miho_Apparel_Special_TacticalAssist.description>
+
+  <Miho_Apparel_Special_Glasses.label>Очки михо</Miho_Apparel_Special_Glasses.label>
+  <Miho_Apparel_Special_Glasses.description>Отличные очки. Или ужасные, как посмотреть.</Miho_Apparel_Special_Glasses.description>	
+  
+  <Miho_Apparel_Special_RoundGlasses.label>Круглые очки Михо</Miho_Apparel_Special_RoundGlasses.label>
+  <Miho_Apparel_Special_RoundGlasses.description>Очки в круглой оправе. Отличные или ужасные — решать вам.</Miho_Apparel_Special_RoundGlasses.description>
+  
+  <Miho_Apparel_Special_SunGlasses.label>Солнцезащитные очки Михо</Miho_Apparel_Special_SunGlasses.label>
+  <Miho_Apparel_Special_SunGlasses.description>Тактические солнцезащитные очки с функцией защиты глаз от осколков.</Miho_Apparel_Special_SunGlasses.description>
+  
+
+  <Miho_Apparel_Special_Visor.label>Визор михо</Miho_Apparel_Special_Visor.label>
+  <Miho_Apparel_Special_Visor.description>Полупрозрачный визор из пуленепробиваемого материала.</Miho_Apparel_Special_Visor.description>
+
+  <Miho_Apparel_Special_Toxmask.label>Противогаз михо</Miho_Apparel_Special_Toxmask.label>
+  <Miho_Apparel_Special_Toxmask.description>Противогаз с фильтром из огнешёлка, обеспечивающим лучшую фильтрацию токсинов, выполненный в скучном киберпанк-дизайне.</Miho_Apparel_Special_Toxmask.description>
+
+  <Miho_Apparel_Special_Maid.label>Французский чепчик горничной михо</Miho_Apparel_Special_Maid.label>
+  <Miho_Apparel_Special_Maid.description>Наверное, в галльских землях древней Земли это называли чепчиком горничной. Но раз это мило, то простительно.</Miho_Apparel_Special_Maid.description>
+
+
+</LanguageData>

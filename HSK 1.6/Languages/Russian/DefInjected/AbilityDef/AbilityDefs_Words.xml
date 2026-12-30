@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Love -->
+
+  <Miho_Ability_Love.label>Укол хвостом: Очарование</Miho_Ability_Love.label>
+  <Miho_Ability_Love.description>Сводит двух людей вместе. Серьёзно!</Miho_Ability_Love.description>
+
+
+  <!-- Miho_Ability_Powerstrike -->
+
+  <Miho_Ability_Powerstrike.label>Рассекающий удар</Miho_Ability_Powerstrike.label>
+  <Miho_Ability_Powerstrike.description>Истинному воину нужны лишь воля и терпение. Раз-руб!</Miho_Ability_Powerstrike.description>
+
+
+  <!-- Miho_Ability_Defence -->
+
+  <Miho_Ability_Defence.label>Воин в белом</Miho_Ability_Defence.label>
+  <Miho_Ability_Defence.description>Вселяет в тело заклинателя дух воина в белых доспехах, который поглощает урон вместо него.</Miho_Ability_Defence.description>
+
+
+  <!-- Miho_Ability_Serenity -->
+
+  <Miho_Ability_Serenity.label>Укол хвостом: Спокойствие</Miho_Ability_Serenity.label>
+  <Miho_Ability_Serenity.description>Останавливает нервный срыв! Лисички не могут устоять! Хе-хе.</Miho_Ability_Serenity.description>
+
+
+  <!-- Miho_Ability_Inspiration -->
+
+  <Miho_Ability_Inspiration.label>Укол хвостом: Радость</Miho_Ability_Inspiration.label>
+  <Miho_Ability_Inspiration.description>Дарит счастье. Лучше не спрашивайте, каким образом.</Miho_Ability_Inspiration.description>
+
+
+  <!-- Miho_Ability_Spiritualize -->
+
+  <Miho_Ability_Spiritualize.label>Одухотворение</Miho_Ability_Spiritualize.label>
+  <Miho_Ability_Spiritualize.description>Заклинатель становится проводником меха-психической энергии, снимая нейронную нагрузку у окружающих псайкеров.</Miho_Ability_Spiritualize.description>
+
+
+</LanguageData>

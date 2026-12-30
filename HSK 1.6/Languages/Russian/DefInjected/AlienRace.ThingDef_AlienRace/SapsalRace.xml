@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Alien_Miho_Mech_Sapsal.label>Лёгкий четвероногий дрон «Сапсал»</Alien_Miho_Mech_Sapsal.label>
+  <Alien_Miho_Mech_Sapsal.description>Легкобронированный четвероногий механоид «Сапсал» от Miho Heavy Industries. Отличается высокой энергоэффективностью и скоростью передвижения.</Alien_Miho_Mech_Sapsal.description>
+  <Alien_Miho_Mech_Sapsal.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>skin</Alien_Miho_Mech_Sapsal.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>
+  <Alien_Miho_Mech_Sapsal.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>hair</Alien_Miho_Mech_Sapsal.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>
+  <Alien_Miho_Mech_Sapsal.tools.0.label>голова</Alien_Miho_Mech_Sapsal.tools.0.label>
+
+
+</LanguageData>

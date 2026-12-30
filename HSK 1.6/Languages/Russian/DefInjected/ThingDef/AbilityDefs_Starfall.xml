@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Ability_Starfall_Proj.label>звездопад</Miho_Ability_Starfall_Proj.label>
+  <Miho_Ability_Starfall_ProjSub.label>звездопад</Miho_Ability_Starfall_ProjSub.label>
+  <Miho_SKYIncoming.label>звездопад</Miho_SKYIncoming.label>
+  <Miho_SKYIncomingSmall.label>звездопад</Miho_SKYIncomingSmall.label>
+  <Miho_SKYIncoming_Ready.label>Miho_SKYIncoming_Ready</Miho_SKYIncoming_Ready.label>
+  <Miho_SKYIncomingSmall_Ready.label>Miho_SKYIncomingSmall_Ready</Miho_SKYIncomingSmall_Ready.label>
+  <Miho_Fireball_Adept_Proj.label>огненная стрела</Miho_Fireball_Adept_Proj.label>
+  <Miho_Fireball_Adept_ProjSub.label>огненная стрела</Miho_Fireball_Adept_ProjSub.label>
+  <Miho_SKYIncomingSmallArrow.label>огненная стрела</Miho_SKYIncomingSmallArrow.label>
+  <MihoPolaris_Proj.label>огненный шар Полярной звезды</MihoPolaris_Proj.label>
+  <Miho_SKYIncomingPolaris.label>звездопад</Miho_SKYIncomingPolaris.label>
+
+
+</LanguageData>

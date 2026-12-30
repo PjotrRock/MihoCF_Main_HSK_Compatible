@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MihoVFE_Mechanoids_Bulgasal_NP.label>Средний боевой дрон</MihoVFE_Mechanoids_Bulgasal_NP.label>
+  <MihoVFE_Mechanoids_Bulgasal_NP.description>Четырёхногий боевой механоид «Пульгасаль» от «Михо Хэви Индастриз». Легко передвигается по пересечённой местности, за что ценится в самых разных уголках галактики.</MihoVFE_Mechanoids_Bulgasal_NP.description>
+  <MihoVFE_Mechanoids_Bulgasal_NP.tools.0.label>голова</MihoVFE_Mechanoids_Bulgasal_NP.tools.0.label>
+
+  <MihoVFE_Mechanoids_Sapsal_NP.label>Легкобронированный боевой дрон</MihoVFE_Mechanoids_Sapsal_NP.label>
+  <MihoVFE_Mechanoids_Sapsal_NP.description>Легкобронированный четырёхногий механоид «Сапсаль» от «Михо Хэви Индастриз». Отличается высокой энергоэффективностью и скоростью передвижения.</MihoVFE_Mechanoids_Sapsal_NP.description>
+  <MihoVFE_Mechanoids_Sapsal_NP.tools.0.label>голова</MihoVFE_Mechanoids_Sapsal_NP.tools.0.label>
+
+</LanguageData>

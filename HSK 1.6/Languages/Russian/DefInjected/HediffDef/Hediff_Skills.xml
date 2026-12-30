@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Skill_I_StunTalisman_Hediff.label>Талисман бессознательности</Miho_Skill_I_StunTalisman_Hediff.label>
+  <Miho_Skill_I_StunTalisman_Hediff.description>Талисман бессознательности</Miho_Skill_I_StunTalisman_Hediff.description>
+
+  <Miho_Skill_II_Ensnare_Hediff.label>Силки</Miho_Skill_II_Ensnare_Hediff.label>
+  <Miho_Skill_II_Ensnare_Hediff.description>Силки</Miho_Skill_II_Ensnare_Hediff.description>
+
+  <Miho_Skill_II_Jump_Hediff.label>Прыжок</Miho_Skill_II_Jump_Hediff.label>
+  <Miho_Skill_II_Jump_Hediff.description>Прыжок</Miho_Skill_II_Jump_Hediff.description>
+
+  <Miho_Skill_I_Powerstrike_Hediff.label>Рассекающий удар</Miho_Skill_I_Powerstrike_Hediff.label>
+  <Miho_Skill_I_Powerstrike_Hediff.description>Рассекающий удар</Miho_Skill_I_Powerstrike_Hediff.description>
+
+  <Miho_Skill_I_Hawk_Hediff.label>Охотничий ястреб</Miho_Skill_I_Hawk_Hediff.label>
+  <Miho_Skill_I_Hawk_Hediff.description>Охотничий ястреб</Miho_Skill_I_Hawk_Hediff.description>
+
+  <Miho_Skill_II_FireballSmall_Hediff.label>Лисий уголёк</Miho_Skill_II_FireballSmall_Hediff.label>
+  <Miho_Skill_II_FireballSmall_Hediff.description>Лисий уголёк</Miho_Skill_II_FireballSmall_Hediff.description>
+
+  <Miho_Skill_III_Fireball_Hediff.label>Лисий огонь</Miho_Skill_III_Fireball_Hediff.label>
+  <Miho_Skill_III_Fireball_Hediff.description>Лисий огонь</Miho_Skill_III_Fireball_Hediff.description>
+
+  <Miho_Skill_IV_FireballAdept_Hediff.label>Стрела лисьего огня</Miho_Skill_IV_FireballAdept_Hediff.label>
+  <Miho_Skill_IV_FireballAdept_Hediff.description>Стрела лисьего огня</Miho_Skill_IV_FireballAdept_Hediff.description>
+
+  <Miho_Skill_IV_Thunder_Hediff.label>Лисья молния</Miho_Skill_IV_Thunder_Hediff.label>
+  <Miho_Skill_IV_Thunder_Hediff.description>Лисья молния</Miho_Skill_IV_Thunder_Hediff.description>
+
+  <Miho_Skill_IV_Serenity_Hediff.label>Укол хвостом: Безмятежность</Miho_Skill_IV_Serenity_Hediff.label>
+  <Miho_Skill_IV_Serenity_Hediff.description>Укол хвостом: Безмятежность</Miho_Skill_IV_Serenity_Hediff.description>
+
+  <Miho_Skill_III_Inspiration_Hediff.label>Укол хвостом: Поддержка</Miho_Skill_III_Inspiration_Hediff.label>
+  <Miho_Skill_III_Inspiration_Hediff.description>Укол хвостом: Поддержка</Miho_Skill_III_Inspiration_Hediff.description>
+
+  <Miho_Skill_I_Love_Hediff.label>Укол хвостом: Соблазнение</Miho_Skill_I_Love_Hediff.label>
+  <Miho_Skill_I_Love_Hediff.description>Укол хвостом: Соблазнение</Miho_Skill_I_Love_Hediff.description>
+
+  <Miho_Skill_III_Defence_Hediff.label>Тотем защиты</Miho_Skill_III_Defence_Hediff.label>
+  <Miho_Skill_III_Defence_Hediff.description>Тотем защиты</Miho_Skill_III_Defence_Hediff.description>
+
+  <Miho_Skill_IV_Shield_Hediff.label>Лисий щит</Miho_Skill_IV_Shield_Hediff.label>
+  <Miho_Skill_IV_Shield_Hediff.description>Лисий щит</Miho_Skill_IV_Shield_Hediff.description>
+
+  <Miho_Skill_IV_Heal_Hediff.label>Исцеляющее прикосновение</Miho_Skill_IV_Heal_Hediff.label>
+  <Miho_Skill_IV_Heal_Hediff.description>Исцеляющее прикосновение</Miho_Skill_IV_Heal_Hediff.description>
+
+  <Miho_Skill_I_Fox_Hediff.label>Лиса-переносчик</Miho_Skill_I_Fox_Hediff.label>
+  <Miho_Skill_I_Fox_Hediff.description>Лиса-переносчик</Miho_Skill_I_Fox_Hediff.description>
+
+  <Miho_Skill_II_Butterfly_Hediff.label>Бабочка-клинок</Miho_Skill_II_Butterfly_Hediff.label>
+  <Miho_Skill_II_Butterfly_Hediff.description>Бабочка-клинок</Miho_Skill_II_Butterfly_Hediff.description>
+
+  <Miho_Skill_III_Skip_Hediff.label>Пересборка</Miho_Skill_III_Skip_Hediff.label>
+  <Miho_Skill_III_Skip_Hediff.description>Пересборка</Miho_Skill_III_Skip_Hediff.description>
+
+  <Miho_Skill_IV_Turret_Hediff.label>Лисий маяк</Miho_Skill_IV_Turret_Hediff.label>
+  <Miho_Skill_IV_Turret_Hediff.description>Лисий маяк</Miho_Skill_IV_Turret_Hediff.description>
+
+  <Miho_Skill_IV_Batto_Hediff.label>Силки</Miho_Skill_IV_Batto_Hediff.label>
+  <Miho_Skill_IV_Batto_Hediff.description>Силки</Miho_Skill_IV_Batto_Hediff.description>
+
+
+</LanguageData>

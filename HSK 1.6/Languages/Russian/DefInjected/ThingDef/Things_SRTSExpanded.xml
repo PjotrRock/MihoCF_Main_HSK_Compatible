@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <!-- Skip -->
+
+  <MihoSRTSKaminari_Incoming.label>Прибытие «Каминари»</MihoSRTSKaminari_Incoming.label>
+  <MihoSRTSKaminari_BomberRun.label>Бомбардировка «Каминари»</MihoSRTSKaminari_BomberRun.label>
+  <MihoSRTSKaminari_Leaving.label>«Каминари» убывает</MihoSRTSKaminari_Leaving.label>
+  <MihoSRTSKaminari_Active.label>«Каминари» активен</MihoSRTSKaminari_Active.label>
+
+</LanguageData>

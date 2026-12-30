@@ -160,7 +160,48 @@
 		<useQualityIncreasing>false</useQualityIncreasing>
 		<singleTimeIfNotQualityIncreasing>0.125</singleTimeIfNotQualityIncreasing>
 	</ItemProcessor.CombinationDef>
-
+	
+	<ItemProcessor.CombinationDef>
+		<defName>MihoVFE_SmallIndustry_Factory_Three</defName>
+		<building>MihoVFE_SmallIndustry</building>
+		<items>
+			<li>Miho_Weapon_RifleCQB</li>
+		</items>	
+		<secondItems>
+			<li>ComponentSpacer</li>
+		</secondItems>
+		<amount>
+			<li>1</li>
+			<li>1</li>
+		</amount>
+		<outputLimitControlled>true</outputLimitControlled>
+		<maxTotalOutput>500</maxTotalOutput>
+		<result>Miho_Weapon_RifleCQBGap</result>	
+		<yield>1</yield>
+		<useQualityIncreasing>false</useQualityIncreasing>
+		<singleTimeIfNotQualityIncreasing>1</singleTimeIfNotQualityIncreasing>
+	</ItemProcessor.CombinationDef>
+	
+	<ItemProcessor.CombinationDef>
+		<defName>MihoVFE_SmallIndustry_Factory_Four</defName>
+		<building>MihoVFE_SmallIndustry</building>
+		<items>
+			<li>Miho_Weapon_RifleDefence</li>
+		</items>	
+		<secondItems>
+			<li>ComponentSpacer</li>
+		</secondItems>
+		<amount>
+			<li>1</li>
+			<li>2</li>
+		</amount>
+		<outputLimitControlled>true</outputLimitControlled>
+		<maxTotalOutput>500</maxTotalOutput>
+		<result>Miho_Weapon_RifleDefenceGap</result>	
+		<yield>1</yield>
+		<useQualityIncreasing>false</useQualityIncreasing>
+		<singleTimeIfNotQualityIncreasing>2</singleTimeIfNotQualityIncreasing>
+	</ItemProcessor.CombinationDef>	
 	
 	<ItemProcessor.CombinationDef>
 		<defName>MihoVFE_SmallIndustry_Factory_Five</defName>

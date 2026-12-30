@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_HackingSlow -->
+
+  <Miho_NeuroSlow.label>аркано-механит</Miho_NeuroSlow.label>
+  <Miho_NeuroSlow.deathMessage>{0} погиб(ла) от взрыва.</Miho_NeuroSlow.deathMessage>
+
+
+  <!-- Miho_Ability_HackingKill -->
+
+  <Miho_NeuroKill.label>аркано-механит</Miho_NeuroKill.label>
+  <Miho_NeuroKill.deathMessage>{0} погиб(ла) от взрыва.</Miho_NeuroKill.deathMessage>
+
+  <MihoPlasmaAgni.label>плазма</MihoPlasmaAgni.label>
+  <MihoPlasmaAgni.deathMessage>{0} расплавлен(а).</MihoPlasmaAgni.deathMessage>
+
+
+</LanguageData>

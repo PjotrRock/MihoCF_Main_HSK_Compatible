@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Weapon_RifleOld_Unique.label>Miho Unique Anti-Material Rifle</Miho_Weapon_RifleOld_Unique.label>
+	<Miho_Weapon_RifleOld_Unique.verbs.Verb_Shoot.label>Miho Unique Anti-Material Rifle</Miho_Weapon_RifleOld_Unique.verbs.Verb_Shoot.label>
+	<Miho_Weapon_RifleOld_Unique.description>A rare 13.7mm anti-material rifle equipped with custom parts. Only a few of these were produced on the rimworlds.</Miho_Weapon_RifleOld_Unique.description>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.0>heavy rifle</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.0>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.1>medium rifle</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.1>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.2>anti-material rifle</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.2>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.3>head-smasher</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.3>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.4>can opener</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.4>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.5>super-large hunting rifle</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.5>
+	<Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.6>headache medicine</Miho_Weapon_RifleOld_Unique.comps.CompUniqueWeapon.namerLabels.6>
+
+	<Miho_Weapon_RifleDefence_Unique.label>Unique Miho Short-Barreled Light Machine Gun</Miho_Weapon_RifleDefence_Unique.label>
+	<Miho_Weapon_RifleDefence_Unique.verbs.Verb_Shoot.label>Unique Miho Short-Barreled Light Machine Gun</Miho_Weapon_RifleDefence_Unique.verbs.Verb_Shoot.label>
+	<Miho_Weapon_RifleDefence_Unique.description>This is a custom light machine gun used by the elite marines units of the Miho Navy. It is well-suited for use in confined spaces like the interior of a ships.</Miho_Weapon_RifleDefence_Unique.description>
+	<Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.0>Grinder</Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.0>
+	<Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.1>Fear</Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.1>
+	<Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.2>Kang Kang's Rage</Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.2>
+	<Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.3>Submachine Gun</Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.3>
+	<Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.4>Elite Forces Machine Gun</Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.4>
+	<Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.5>Prototype Machine Gun</Miho_Weapon_RifleDefence_Unique.comps.CompUniqueWeapon.namerLabels.5>
+	
+	<Miho_Weapon_RiflePlasma_Unique.label>Unique Miho Plasma Rifle</Miho_Weapon_RiflePlasma_Unique.label>
+	<Miho_Weapon_RiflePlasma_Unique.verbs.Verb_Shoot.label>Unique Miho Plasma Rifle</Miho_Weapon_RiflePlasma_Unique.verbs.Verb_Shoot.label>
+	<Miho_Weapon_RiflePlasma_Unique.description>This is an experimental plasma rifle developed by a  group of Miho unknown to the general public on the rimworlds.</Miho_Weapon_RiflePlasma_Unique.description>
+	<Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.0>Dazzling Star</Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.0>
+	<Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.1>Sun</Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.1>
+	<Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.2>Tubangi's Wrath</Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.2>
+	<Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.3>Prototype Plasma Rifle</Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.3>
+	<Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.4>Custom Plasma Rifle</Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.4>
+	<Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.5>Evaporator</Miho_Weapon_RiflePlasma_Unique.comps.CompUniqueWeapon.namerLabels.5>
+	
+</LanguageData>

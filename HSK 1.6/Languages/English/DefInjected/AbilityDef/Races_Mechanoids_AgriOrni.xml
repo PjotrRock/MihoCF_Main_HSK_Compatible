@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_MechAbility_High_Jump.label>High-Speed Jump</Miho_MechAbility_High_Jump.label>
+	<Miho_MechAbility_High_Jump.description>Use stored heat to rapidly discharge steam and propel the mech forward.</Miho_MechAbility_High_Jump.description>
+	
+	<Miho_MechAbility_High_JumpExplosion.label>High-Speed Suicide Jump</Miho_MechAbility_High_JumpExplosion.label>
+	<Miho_MechAbility_High_JumpExplosion.description>Use stored heat to rapidly discharge steam and propel the mech towards it's final destination.</Miho_MechAbility_High_JumpExplosion.description>
+
+</LanguageData>
+

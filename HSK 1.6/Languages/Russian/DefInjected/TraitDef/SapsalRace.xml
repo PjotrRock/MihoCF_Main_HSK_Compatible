@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <MihoicDrone_Heavy.degreeDatas.0.label>Тяжёлый</MihoicDrone_Heavy.degreeDatas.0.label>
+  <MihoicDrone_Heavy.degreeDatas.0.description>Из-за своей уникальной конструкции он медленнее, но немного прочнее других дронов.</MihoicDrone_Heavy.degreeDatas.0.description>
+
+  <MihoicDrone_Light.degreeDatas.0.label>Лёгкий</MihoicDrone_Light.degreeDatas.0.label>
+  <MihoicDrone_Light.degreeDatas.0.description>Из-за своей уникальной конструкции он быстрее других дронов.</MihoicDrone_Light.degreeDatas.0.description>
+
+  <MihoicDrone_Superdreadnought.degreeDatas.0.label>Сверхдредноут</MihoicDrone_Superdreadnought.degreeDatas.0.label>
+  <MihoicDrone_Superdreadnought.degreeDatas.0.description>Этот экземпляр — любимчик своего создателя. Обладает высочайшей производительностью, но низкой энергоэффективностью.</MihoicDrone_Superdreadnought.degreeDatas.0.description>
+
+  <MihoicDrone_GoodEnergy.degreeDatas.0.label>Энергоэффективный</MihoicDrone_GoodEnergy.degreeDatas.0.label>
+  <MihoicDrone_GoodEnergy.degreeDatas.0.description>Благодаря оптимальной конструкции внутренней циркуляции обладает высокой энергоэффективностью.</MihoicDrone_GoodEnergy.degreeDatas.0.description>
+
+
+</LanguageData>

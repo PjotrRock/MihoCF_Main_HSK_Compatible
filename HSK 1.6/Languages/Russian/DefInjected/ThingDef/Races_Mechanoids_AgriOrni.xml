@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_DesertSphex.label>Орнитоптер (сельскохозяйственный)</Miho_Mech_DesertSphex.label>
+  <Miho_Mech_DesertSphex.description>Орнитоптер класса "Сфекс", оснащённый манипуляторами и резаками для сельскохозяйственных работ.</Miho_Mech_DesertSphex.description>
+  <Miho_Mech_DesertSphex.tools.0.label>правое лезвие</Miho_Mech_DesertSphex.tools.0.label>
+
+  <Miho_Mech_DesertSphexExplosion.label>Орнитоптер (камикадзе)</Miho_Mech_DesertSphexExplosion.label>
+  <Miho_Mech_DesertSphexExplosion.description>Орнитоптер класса "Сфекс", ранее оснащенный манипуляторами и резаками. Сильно облегчен для установки взрывчатки.</Miho_Mech_DesertSphexExplosion.description>
+  <Miho_Mech_DesertSphexExplosion.tools.0.label>правое лезвие</Miho_Mech_DesertSphexExplosion.tools.0.label>
+  
+  <Miho_MechAbility_High_JumpExplosion_Proj.label>взрыв</Miho_MechAbility_High_JumpExplosion_Proj.label>
+
+</LanguageData>

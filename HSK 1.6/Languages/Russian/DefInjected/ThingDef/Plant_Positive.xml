@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Plant_PosFlower.label>Солнцецвет</Plant_PosFlower.label>
+  <Plant_PosFlower.description>Генетически модифицированное растение. В основном служит маяком для сбора веществ, усиливающих пси-способности михо.</Plant_PosFlower.description>
+
+  <RawPosFlower.label>Лепестки солнцецвета</RawPosFlower.label>
+  <RawPosFlower.description>Лепестки, в которых концентрируется вещество, помогающее михо пробуждать свои пси-способности.</RawPosFlower.description>
+
+  <Plant_PosFlower_Wild.label>Дикий солнцецвет</Plant_PosFlower_Wild.label>
+  <Plant_PosFlower_Wild.description>Генетически модифицированное растение. В основном служит маяком для сбора веществ, усиливающих пси-способности михо.</Plant_PosFlower_Wild.description>
+
+  <Plant_PosFlowerPot.label>Солнцецвет (в горшке)</Plant_PosFlowerPot.label>
+  <Plant_PosFlowerPot.description>Генетически модифицированное растение. В основном служит маяком для сбора веществ, усиливающих пси-способности михо.</Plant_PosFlowerPot.description>
+
+  <Plant_PosMoss_Hydro.label>Мох Рассвета</Plant_PosMoss_Hydro.label>
+  <Plant_PosMoss_Hydro.description>Генетически модифицированное растение. В основном служит маяком для сбора веществ, усиливающих пси-способности михо. Это растение очень вязкое и имеет крайне неприятный вкус, поэтому его необходимо обрабатывать в порошок на плите.</Plant_PosMoss_Hydro.description>
+
+  <RawPosMoss.label>Маримо Мха Рассвета</RawPosMoss.label>
+  <RawPosMoss.description>Мох, в котором концентрируется вещество, помогающее михо проявлять свои пси-способности. Это растение очень вязкое и имеет крайне неприятный вкус, поэтому его необходимо обрабатывать в порошок на плите.</RawPosMoss.description>
+
+  <RawPosFlower.label>Лепестки солнцецвета</RawPosFlower.label>
+  <RawPosFlower.description>Лепестки, в которых концентрируется вещество, помогающее михо пробуждать свои пси-способности.</RawPosFlower.description>
+
+  <RawPosFlower_Dust.label>Пыльца солнцецвета</RawPosFlower_Dust.label>
+  <RawPosFlower_Dust.description>Порошок, полученный путем чистого сбора меха-пыли, содержащейся в лепестках солнцецвета. Легче хранить.</RawPosFlower_Dust.description>
+
+
+</LanguageData>

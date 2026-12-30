@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Armor -->
+
+  <Miho_Armor_HediffTwo.label>Укреплённая механитовая броня</Miho_Armor_HediffTwo.label>
+  <Miho_Armor_HediffTwo.description>Защита улучшена с помощью механит-пси-способностей.</Miho_Armor_HediffTwo.description>
+
+
+  <!-- Miho_Ability_Accuracy -->
+
+  <Miho_Accuracy_HediffTwo.label>Голографическая наводка</Miho_Accuracy_HediffTwo.label>
+  <Miho_Accuracy_HediffTwo.description>Точность улучшена с помощью механит-пси-способностей.</Miho_Accuracy_HediffTwo.description>
+
+
+  <!-- Miho_Ability_Overclock -->
+
+  <Miho_Overclock_HediffTwo.label>Разгон</Miho_Overclock_HediffTwo.label>
+  <Miho_Overclock_HediffTwo.description>Сознание улучшено с помощью механит-пси-способностей.</Miho_Overclock_HediffTwo.description>
+
+
+  <!-- Miho_Ability_BulletHell -->
+
+  <Miho_BulletHell_HediffTwo.label>Адский шквал</Miho_BulletHell_HediffTwo.label>
+  <Miho_BulletHell_HediffTwo.description>Скорость перезарядки улучшена с помощью механит-пси-способностей.</Miho_BulletHell_HediffTwo.description>
+
+
+  <!-- Miho_Ability_HackingSlow -->
+
+  <Miho_HackingSlow_Hediff.label>Пожирание сознания</Miho_HackingSlow_Hediff.label>
+  <Miho_HackingSlow_Hediff.description>Пожирает сознание.</Miho_HackingSlow_Hediff.description>
+
+
+  <!-- Miho_Ability_HackingKill -->
+
+  <Miho_HackingKill_Hediff.label>Взрыв отработанного тепла</Miho_HackingKill_Hediff.label>
+  <Miho_HackingKill_Hediff.description>Все механоиды, неспособные отводить тепло, погибли...</Miho_HackingKill_Hediff.description>
+  <Miho_HackingKill_Hediff.stages.0.label>a</Miho_HackingKill_Hediff.stages.0.label>
+  <Miho_HackingKill_Hediff.stages.1.label>b</Miho_HackingKill_Hediff.stages.1.label>
+  <Miho_HackingKill_Hediff.stages.2.label>c</Miho_HackingKill_Hediff.stages.2.label>
+  <Miho_HackingKill_Hediff.stages.3.label>d</Miho_HackingKill_Hediff.stages.3.label>
+
+  <Miho_Repair_Hediff.label>Ремонт</Miho_Repair_Hediff.label>
+  <Miho_Repair_Hediff.description>Ремонт</Miho_Repair_Hediff.description>
+
+  <Miho_Repair_HediffTwo.label>Идёт ремонт</Miho_Repair_HediffTwo.label>
+  <Miho_Repair_HediffTwo.description>Производится ремонт с использованием механит-пси-способностей.</Miho_Repair_HediffTwo.description>
+
+  <Miho_Armor_Hediff.label>Броня</Miho_Armor_Hediff.label>
+  <Miho_Armor_Hediff.description>Броня</Miho_Armor_Hediff.description>
+
+  <Miho_Armor_HediffTwo.label>Механитовая закалённая броня</Miho_Armor_HediffTwo.label>
+  <Miho_Armor_HediffTwo.description>Защита улучшена с использованием механит-пси-способностей.</Miho_Armor_HediffTwo.description>
+
+  <Miho_Accuracy_Hediff.label>Точность</Miho_Accuracy_Hediff.label>
+  <Miho_Accuracy_Hediff.description>Точность</Miho_Accuracy_Hediff.description>
+
+  <Miho_Accuracy_HediffTwo.label>Голографическая артиллерия</Miho_Accuracy_HediffTwo.label>
+  <Miho_Accuracy_HediffTwo.description>Точность стрельбы улучшена с использованием механит-пси-способностей.</Miho_Accuracy_HediffTwo.description>
+
+  <Miho_Overclock_Hediff.label>Разгон</Miho_Overclock_Hediff.label>
+  <Miho_Overclock_Hediff.description>Разгон</Miho_Overclock_Hediff.description>
+
+  <Miho_Overclock_HediffTwo.label>Разгон</Miho_Overclock_HediffTwo.label>
+  <Miho_Overclock_HediffTwo.description>Сознание улучшено с использованием механит-пси-способностей.</Miho_Overclock_HediffTwo.description>
+
+  <Miho_BulletHell_Hediff.label>Адский шквал</Miho_BulletHell_Hediff.label>
+  <Miho_BulletHell_Hediff.description>Адский шквал</Miho_BulletHell_Hediff.description>
+
+  <Miho_BulletHell_HediffTwo.label>Адский шквал</Miho_BulletHell_HediffTwo.label>
+  <Miho_BulletHell_HediffTwo.description>Скорость перезарядки увеличена с использованием механит-пси-способностей.</Miho_BulletHell_HediffTwo.description>
+
+  <Miho_RepairAdv_Hediff.label>Продвинутый ремонт</Miho_RepairAdv_Hediff.label>
+  <Miho_RepairAdv_Hediff.description>Продвинутый ремонт</Miho_RepairAdv_Hediff.description>
+
+  <Miho_RepairAdv_HediffTwo.label>Идёт экстренный быстрый ремонт</Miho_RepairAdv_HediffTwo.label>
+  <Miho_RepairAdv_HediffTwo.description>Производится ремонт с использованием механит-пси-способностей.</Miho_RepairAdv_HediffTwo.description>
+
+  <Miho_Ability_Agneyastra_Skyfaller_Hediff.label>Miho_Ability_Agneyastra_Skyfaller</Miho_Ability_Agneyastra_Skyfaller_Hediff.label>
+  <Miho_Ability_Agneyastra_Skyfaller_Hediff.description>взрыв.</Miho_Ability_Agneyastra_Skyfaller_Hediff.description>
+
+
+</LanguageData>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Apparel_Shell_Winter.label>Зимнее пончо михо</Miho_Apparel_Shell_Winter.label>
+  <Miho_Apparel_Shell_Winter.description>Традиционная одежда михо. Несомненно, тёплый дизайн.</Miho_Apparel_Shell_Winter.description>
+
+  <Miho_Apparel_Shell_Padding.label>Пуховик михо</Miho_Apparel_Shell_Padding.label>
+  <Miho_Apparel_Shell_Padding.description>Пуховик, который был популярен на Земле тысячи лет назад. Очень тёплый.</Miho_Apparel_Shell_Padding.description>
+
+  <Miho_Apparel_Shell_PMC.label>Военное пальто михо</Miho_Apparel_Shell_PMC.label>
+  <Miho_Apparel_Shell_PMC.description>Прочное пальто с противоосколочными свойствами.</Miho_Apparel_Shell_PMC.description>
+
+  <Miho_Apparel_Shell_Sorceress.label>Плащ колдуньи михо</Miho_Apparel_Shell_Sorceress.label>
+  <Miho_Apparel_Shell_Sorceress.description>Элитный плащ, который активизирует меха-пыль в теле носителя.</Miho_Apparel_Shell_Sorceress.description>
+
+  <Ammo_Miho47x285mm_HE.label>патрон для противотанкового орудия михо 47x285мм (ОФ)</Ammo_Miho47x285mm_HE.label>
+  <Ammo_Miho47x285mm_HE.description>Крупнокалиберный патрон для автопушек и зенитных орудий.</Ammo_Miho47x285mm_HE.description>
+
+  <Ammo_Miho47x285mm_AP.label>патрон для противотанкового орудия михо 47x285мм (БКС)</Ammo_Miho47x285mm_AP.label>
+  <Ammo_Miho47x285mm_AP.description>Крупнокалиберный патрон для автопушек и зенитных орудий.</Ammo_Miho47x285mm_AP.description>
+
+  <Bullet_Miho47x285mm_HE.label>противотанковый снаряд михо 47x285мм (ОФ)</Bullet_Miho47x285mm_HE.label>
+  <Bullet_Miho47x285mm_AP.label>противотанковый снаряд михо 47x285мм (БКС)</Bullet_Miho47x285mm_AP.label>
+
+  <Ammo_PlasmaCellMihoHeavy.label>Звёздное семя</Ammo_PlasmaCellMihoHeavy.label>
+  <Ammo_PlasmaCellMihoHeavy.description>Энергоблок с удерживаемой плазмой, оптимизированный для тяжёлого оружия.</Ammo_PlasmaCellMihoHeavy.description>
+
+  <Bullet_PlasmaCellMihoHeavy.label>Плазменный сгусток</Bullet_PlasmaCellMihoHeavy.label>
+
+</LanguageData>

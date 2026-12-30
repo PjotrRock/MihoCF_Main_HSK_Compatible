@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Sunlamp -->
+
+  <Miho_Ability_Sunlamp.label>Солнечная лампа лисы</Miho_Ability_Sunlamp.label>
+  <Miho_Ability_Sunlamp.description>Призывает волшебную лампу, которая даёт тепло и достаточно света для роста растений.</Miho_Ability_Sunlamp.description>
+
+
+  <!-- Miho_Ability_HotFireball -->
+
+  <Miho_Ability_HotFireball.label>Раскалённый лисий огонь</Miho_Ability_HotFireball.label>
+  <Miho_Ability_HotFireball.description>Призывает плазменный лисий огонь огромной разрушительной силы. Обращаться с осторожностью!!!</Miho_Ability_HotFireball.description>
+
+
+  <!-- Miho_Ability_HeatArmor -->
+
+  <Miho_Ability_HeatArmor.label>Пылающая мантия лисы</Miho_Ability_HeatArmor.label>
+  <Miho_Ability_HeatArmor.description>Окутывает тело высокотемпературным барьером, который защищает носителя и усиливает его атаки в ближнем бою.</Miho_Ability_HeatArmor.description>
+
+
+  <!-- Miho_Ability_MakeSteel -->
+
+  <Miho_Ability_MakeSteel.label>Сотворение металла (Сталь)</Miho_Ability_MakeSteel.label>
+  <Miho_Ability_MakeSteel.description>Создаёт 225 единиц стали. Сначала появляется в виде раскалённого куска металла, но, остывая, превращается в полноценную сталь.</Miho_Ability_MakeSteel.description>
+
+
+  <!-- Miho_Ability_MakePlasteel -->
+
+  <Miho_Ability_MakePlasteel.label>Сотворение металла (Пласталь)</Miho_Ability_MakePlasteel.label>
+  <Miho_Ability_MakePlasteel.description>Создаёт 50 единиц пластали. Сначала появляется в виде раскалённого куска металла, но, остывая, превращается в полноценную пласталь.</Miho_Ability_MakePlasteel.description>
+
+
+  <!-- Miho_Ability_MakeGold -->
+
+  <Miho_Ability_MakeGold.label>Сотворение металла (Золото)</Miho_Ability_MakeGold.label>
+  <Miho_Ability_MakeGold.description>Создаёт 75 единиц золота. Сначала появляется в виде раскалённого куска металла, но, остывая, превращается в полноценное золото.</Miho_Ability_MakeGold.description>
+
+
+</LanguageData>

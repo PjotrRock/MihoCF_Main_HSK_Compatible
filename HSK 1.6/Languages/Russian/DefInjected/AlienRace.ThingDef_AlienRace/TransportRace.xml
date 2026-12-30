@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Alien_Miho_Mech_MyeongilTransport.label>Транспортный дрон «Мёнгиль»</Alien_Miho_Mech_MyeongilTransport.label>
+  <Alien_Miho_Mech_MyeongilTransport.description>Большой транспортный дрон от Miho Heavy Industries. Среди михо известен как «Илдонбан».</Alien_Miho_Mech_MyeongilTransport.description>
+  <Alien_Miho_Mech_MyeongilTransport.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>skin</Alien_Miho_Mech_MyeongilTransport.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>
+  <Alien_Miho_Mech_MyeongilTransport.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>hair</Alien_Miho_Mech_MyeongilTransport.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>
+  <Alien_Miho_Mech_MyeongilTransport.tools.0.label>голова</Alien_Miho_Mech_MyeongilTransport.tools.0.label>
+
+
+</LanguageData>

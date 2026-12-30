@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Recipes -->
+
+  <MakeAmmo_Miho47x285mm_HE.label>создать патроны 47x285мм Михо (ОФ) x25</MakeAmmo_Miho47x285mm_HE.label>
+  <MakeAmmo_Miho47x285mm_HE.description>Создание 25 патронов 47x285мм Михо (ОФ).</MakeAmmo_Miho47x285mm_HE.description>
+  <MakeAmmo_Miho47x285mm_HE.jobString>Создаёт патроны 47x285мм Михо (ОФ).</MakeAmmo_Miho47x285mm_HE.jobString>
+
+  <MakeAmmo_Miho47x285mm_AP.label>создать патроны 47x285мм Михо (БКС) x25</MakeAmmo_Miho47x285mm_AP.label>
+  <MakeAmmo_Miho47x285mm_AP.description>Создание 25 патронов 47x285мм Михо (БКС).</MakeAmmo_Miho47x285mm_AP.description>
+  <MakeAmmo_Miho47x285mm_AP.jobString>Создаёт патроны 47x285мм Михо (БКС).</MakeAmmo_Miho47x285mm_AP.jobString>
+
+  <MakeAmmo_PlasmaCellMihoHeavy.label>создать тяжёлые плазменные энергоблоки</MakeAmmo_PlasmaCellMihoHeavy.label>
+  <MakeAmmo_PlasmaCellMihoHeavy.description>Создание тяжёлых плазменных энергоблоков на 25 выстрелов.</MakeAmmo_PlasmaCellMihoHeavy.description>
+  <MakeAmmo_PlasmaCellMihoHeavy.jobString>Создаёт тяжёлые плазменные энергоблоки.</MakeAmmo_PlasmaCellMihoHeavy.jobString>
+
+
+</LanguageData>

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_HeavyMechCore.label>большое механитское ядро михо</Miho_Mech_HeavyMechCore.label>
+  <Miho_Mech_HeavyMechCore.labelPlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.labelPlural>
+  <Miho_Mech_HeavyMechCore.lifeStages.0.label>большое механитское ядро михо</Miho_Mech_HeavyMechCore.lifeStages.0.label>
+  <Miho_Mech_HeavyMechCore.lifeStages.0.labelPlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.lifeStages.0.labelPlural>
+  <Miho_Mech_HeavyMechCore.lifeStages.0.labelMale>большое механитское ядро михо</Miho_Mech_HeavyMechCore.lifeStages.0.labelMale>
+  <Miho_Mech_HeavyMechCore.lifeStages.0.labelMalePlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.lifeStages.0.labelMalePlural>
+  <Miho_Mech_HeavyMechCore.lifeStages.0.labelFemale>большое механитское ядро михо</Miho_Mech_HeavyMechCore.lifeStages.0.labelFemale>
+  <Miho_Mech_HeavyMechCore.lifeStages.0.labelFemalePlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_HeavyMechCore.lifeStages.1.label>большое механитское ядро михо</Miho_Mech_HeavyMechCore.lifeStages.1.label>
+  <Miho_Mech_HeavyMechCore.lifeStages.1.labelPlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.lifeStages.1.labelPlural>
+  <Miho_Mech_HeavyMechCore.lifeStages.1.labelMale>большое механитское ядро михо</Miho_Mech_HeavyMechCore.lifeStages.1.labelMale>
+  <Miho_Mech_HeavyMechCore.lifeStages.1.labelMalePlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.lifeStages.1.labelMalePlural>
+  <Miho_Mech_HeavyMechCore.lifeStages.1.labelFemale>большое механитское ядро михо</Miho_Mech_HeavyMechCore.lifeStages.1.labelFemale>
+  <Miho_Mech_HeavyMechCore.lifeStages.1.labelFemalePlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_HeavyMechCore.labelMale>большое механитское ядро михо</Miho_Mech_HeavyMechCore.labelMale>
+  <Miho_Mech_HeavyMechCore.labelMalePlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.labelMalePlural>
+  <Miho_Mech_HeavyMechCore.labelFemale>большое механитское ядро михо</Miho_Mech_HeavyMechCore.labelFemale>
+  <Miho_Mech_HeavyMechCore.labelFemalePlural>большие механитские ядра михо</Miho_Mech_HeavyMechCore.labelFemalePlural>
+
+  <Miho_Mech_HeavyRocketCore.label>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.label>
+  <Miho_Mech_HeavyRocketCore.labelPlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.labelPlural>
+  <Miho_Mech_HeavyRocketCore.lifeStages.0.label>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.lifeStages.0.label>
+  <Miho_Mech_HeavyRocketCore.lifeStages.0.labelPlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.lifeStages.0.labelPlural>
+  <Miho_Mech_HeavyRocketCore.lifeStages.0.labelMale>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.lifeStages.0.labelMale>
+  <Miho_Mech_HeavyRocketCore.lifeStages.0.labelMalePlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.lifeStages.0.labelMalePlural>
+  <Miho_Mech_HeavyRocketCore.lifeStages.0.labelFemale>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.lifeStages.0.labelFemale>
+  <Miho_Mech_HeavyRocketCore.lifeStages.0.labelFemalePlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_HeavyRocketCore.lifeStages.1.label>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.lifeStages.1.label>
+  <Miho_Mech_HeavyRocketCore.lifeStages.1.labelPlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.lifeStages.1.labelPlural>
+  <Miho_Mech_HeavyRocketCore.lifeStages.1.labelMale>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.lifeStages.1.labelMale>
+  <Miho_Mech_HeavyRocketCore.lifeStages.1.labelMalePlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.lifeStages.1.labelMalePlural>
+  <Miho_Mech_HeavyRocketCore.lifeStages.1.labelFemale>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.lifeStages.1.labelFemale>
+  <Miho_Mech_HeavyRocketCore.lifeStages.1.labelFemalePlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_HeavyRocketCore.labelMale>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.labelMale>
+  <Miho_Mech_HeavyRocketCore.labelMalePlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.labelMalePlural>
+  <Miho_Mech_HeavyRocketCore.labelFemale>артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.labelFemale>
+  <Miho_Mech_HeavyRocketCore.labelFemalePlural>артиллерийские компьютеры михо</Miho_Mech_HeavyRocketCore.labelFemalePlural>
+
+
+</LanguageData>

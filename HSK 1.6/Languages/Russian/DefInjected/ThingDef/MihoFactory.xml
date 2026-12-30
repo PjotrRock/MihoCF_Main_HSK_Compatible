@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Factory.label>Фабрика Михо</Miho_Factory.label>
+  <Miho_Factory.description>Фабрика механитовой печати с невероятной производительностью.</Miho_Factory.description>
+
+  <Miho_Silkfarm.label>Гнездо шёлкопрядов-воплощений Михо</Miho_Silkfarm.label>
+  <Miho_Silkfarm.description>Гнездо шёлкопрядов, которые поедают лечебные травы и производят шёлк.</Miho_Silkfarm.description>
+
+  <Miho_StoneCutter.label>Керамический тестомес Михо</Miho_StoneCutter.label>
+  <Miho_StoneCutter.description>Механизм, который автоматически обрабатывает каменные блоки и замешивает из них массу.</Miho_StoneCutter.description>
+
+  <Miho_GeoWeb.label>Гео-сеть Михо</Miho_GeoWeb.label>
+  <Miho_GeoWeb.description>Здание для сбора деактивированных механитов из обширных земных недр. Использует керамические фильтры для отсеивания примесей.</Miho_GeoWeb.description>
+  <Miho_GeoWeb.comps.6.mote.0.label>Пыль</Miho_GeoWeb.comps.6.mote.0.label>
+  <Miho_GeoWeb.comps.6.mote.1.label>Паутина</Miho_GeoWeb.comps.6.mote.1.label>
+
+
+</LanguageData>

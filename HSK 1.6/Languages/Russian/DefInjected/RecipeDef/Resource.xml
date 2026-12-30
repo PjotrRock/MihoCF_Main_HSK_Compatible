@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_MeattoDust.label>Извлечь механитную пыль</Miho_MeattoDust.label>
+  <Miho_MeattoDust.description>Извлечение кристаллов меха-пыли из плоти с помощью сложного оборудования.</Miho_MeattoDust.description>
+  <Miho_MeattoDust.jobString>Извлекает кристаллы.</Miho_MeattoDust.jobString>
+
+  <Miho_PastetoCeramic.label>Создать керамику михо</Miho_PastetoCeramic.label>
+  <Miho_PastetoCeramic.description>Создание керамики.</Miho_PastetoCeramic.description>
+  <Miho_PastetoCeramic.jobString>Создаёт керамику.</Miho_PastetoCeramic.jobString>
+  
+  <Miho_FlowertoDust.label>Измельчить солнцецвет в пыль</Miho_FlowertoDust.label>
+  <Miho_FlowertoDust.description>Измельчение цветков солнцецвета для получения меха-пыли.</Miho_FlowertoDust.description>
+  <Miho_FlowertoDust.jobString>Измельчает солнцецвет.</Miho_FlowertoDust.jobString>
+
+  <Miho_TeatoTea.label>Заварить чай из солнцецвета</Miho_TeatoTea.label>
+  <Miho_TeatoTea.description>Заварить чай из листьев солнцецвета.</Miho_TeatoTea.description>
+  <Miho_TeatoTea.jobString>Готовит чай.</Miho_TeatoTea.jobString>
+
+  <Miho_SmoketoSmoke.label>Скрутить сигареты из солнцецвета</Miho_SmoketoSmoke.label>
+  <Miho_SmoketoSmoke.description>Скрутить сигареты для курения.</Miho_SmoketoSmoke.description>
+  <Miho_SmoketoSmoke.jobString>Скручивает сигареты.</Miho_SmoketoSmoke.jobString>
+
+  <Miho_ComponentIndustrial.label>Техноплетение</Miho_ComponentIndustrial.label>
+  <Miho_ComponentIndustrial.description>Использование пси-способностей михо для создания компонентов.</Miho_ComponentIndustrial.description>
+  <Miho_ComponentIndustrial.jobString>Занимается техноплетением.</Miho_ComponentIndustrial.jobString>
+
+  <Miho_ComponentSpacer.label>Продвинутое техноплетение</Miho_ComponentSpacer.label>
+  <Miho_ComponentSpacer.description>Использование пси-способностей михо для создания продвинутых компонентов.</Miho_ComponentSpacer.description>
+  <Miho_ComponentSpacer.jobString>Занимается техноплетением.</Miho_ComponentSpacer.jobString>
+
+  <Miho_CookInari.label>Приготовить инаридзуси михо</Miho_CookInari.label>
+  <Miho_CookInari.description>Приготовление инаридзуси михо.</Miho_CookInari.description>
+  <Miho_CookInari.jobString>Готовит инаридзуси михо.</Miho_CookInari.jobString>
+
+  <Miho_CookInarimore.label>Приготовить инаридзуси михо x4</Miho_CookInarimore.label>
+  <Miho_CookInarimore.description>Приготовление инаридзуси михо.</Miho_CookInarimore.description>
+  <Miho_CookInarimore.jobString>Готовит инаридзуси михо.</Miho_CookInarimore.jobString>
+
+
+</LanguageData>

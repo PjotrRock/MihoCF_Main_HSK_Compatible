@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PositiveFlower_Pipe.label>Сигарета из солнцецвета</Miho_PositiveFlower_Pipe.label>
+  <Miho_PositiveFlower_Pipe.description>Сигарета, скрученная из высушенного солнцецвета. Курение быстро восполняет энергию Ян и улучшает настроение.</Miho_PositiveFlower_Pipe.description>
+  <Miho_PositiveFlower_Pipe.ingestible.ingestCommandString>Выкурить {0}</Miho_PositiveFlower_Pipe.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_Pipe.ingestible.ingestReportString>Курит {0}.</Miho_PositiveFlower_Pipe.ingestible.ingestReportString>
+
+  <Miho_PositiveFlower_Tea.label>Чай из солнцецвета</Miho_PositiveFlower_Tea.label>
+  <Miho_PositiveFlower_Tea.description>Чай, заваренный из лепестков солнцецвета. У него приятный аромат, а его тепло может вызвать лёгкую сонливость.</Miho_PositiveFlower_Tea.description>
+  <Miho_PositiveFlower_Tea.ingestible.ingestCommandString>Выпить {0}</Miho_PositiveFlower_Tea.ingestible.ingestCommandString>
+  <Miho_PositiveFlower_Tea.ingestible.ingestReportString>Пьёт {0}.</Miho_PositiveFlower_Tea.ingestible.ingestReportString>
+
+
+</LanguageData>

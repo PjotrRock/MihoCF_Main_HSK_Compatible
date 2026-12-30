@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_MechAbility_High_Jump.label>Высокоскоростной полёт</Miho_MechAbility_High_Jump.label>
+  <Miho_MechAbility_High_Jump.description>Использует тепло внутри корпуса для выброса пара, что позволяет взлететь на высокой скорости.</Miho_MechAbility_High_Jump.description>
+
+  <Miho_MechAbility_High_JumpExplosion.label>Последний высокоскоростной полёт</Miho_MechAbility_High_JumpExplosion.label>
+  <Miho_MechAbility_High_JumpExplosion.description>Использует тепло внутри корпуса для выброса пара, что позволяет взлететь на высокой скорости, а затем исчезает вместе с встроенной взрывчаткой.</Miho_MechAbility_High_JumpExplosion.description>
+
+  <Miho_MechAbility_High_JumpExplosion_Proj.label>взрыв</Miho_MechAbility_High_JumpExplosion_Proj.label>
+
+</LanguageData>

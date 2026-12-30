@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Plasma_Hediff.label>Плавление брони</Miho_Plasma_Hediff.label>
+  <Miho_Plasma_Hediff.description>Броня частично расплавилась от жара.</Miho_Plasma_Hediff.description>
+  <Miho_Plasma_Hediff.stages.0.label>начальное</Miho_Plasma_Hediff.stages.0.label>
+  <Miho_Plasma_Hediff.stages.1.label>начальное</Miho_Plasma_Hediff.stages.1.label>
+  <Miho_Plasma_Hediff.stages.2.label>лёгкое плавление</Miho_Plasma_Hediff.stages.2.label>
+  <Miho_Plasma_Hediff.stages.3.label>умеренное плавление</Miho_Plasma_Hediff.stages.3.label>
+  <Miho_Plasma_Hediff.stages.4.label>сильное плавление</Miho_Plasma_Hediff.stages.4.label>
+  <Miho_Plasma_Hediff.stages.5.label>полное плавление</Miho_Plasma_Hediff.stages.5.label>
+
+
+</LanguageData>

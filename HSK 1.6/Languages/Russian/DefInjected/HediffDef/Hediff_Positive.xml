@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Elegans_Hediff.label>потенциал органа Элеганс</Miho_Elegans_Hediff.label>
+  <Miho_Elegans_Hediff.description>Орган «Туманный цветок», или орган Элеганс, — это уникальный для Михо орган, который активирует водорастворимых механитов и распространяет их по всему телу. Он был назван так потому, что пронизывающие всё тело каналы напоминают стебли туманного цветка (гипсофилы). \n\nДля поддержания органа «Туманный цветок» необходимо периодически снабжать его механитами с помощью солнцецвета.</Miho_Elegans_Hediff.description>
+  <Miho_Elegans_Hediff.stages.0.label>отказ</Miho_Elegans_Hediff.stages.0.label>
+  <Miho_Elegans_Hediff.stages.1.label>сильно ослаблен</Miho_Elegans_Hediff.stages.1.label>
+  <Miho_Elegans_Hediff.stages.2.label>ослаблен</Miho_Elegans_Hediff.stages.2.label>
+  <Miho_Elegans_Hediff.stages.3.label>норма</Miho_Elegans_Hediff.stages.3.label>
+  <Miho_Elegans_Hediff.stages.4.label>перегрузка</Miho_Elegans_Hediff.stages.4.label>
+
+  <Miho_PositiveFlower_Pipe_High.label>Курение трубки с солнцецветом</Miho_PositiveFlower_Pipe_High.label>
+  <Miho_PositiveFlower_Pipe_High.description>Курение солнцецвета проясняет разум. Также он ускоряет метаболизм.</Miho_PositiveFlower_Pipe_High.description>
+  <Miho_PositiveFlower_Pipe_High.labelNoun>курение трубки с солнцецветом</Miho_PositiveFlower_Pipe_High.labelNoun>
+
+  <Miho_PositiveFlower_Tea_High.label>Выпит чай из солнцецвета</Miho_PositiveFlower_Tea_High.label>
+  <Miho_PositiveFlower_Tea_High.description>Чай из солнцецвета восстанавливает жизненную энергию. Он повышает эффективность сна, поэтому его хорошо пить перед сном.</Miho_PositiveFlower_Tea_High.description>
+  <Miho_PositiveFlower_Tea_High.labelNoun>выпит чай из солнцецвета</Miho_PositiveFlower_Tea_High.labelNoun>
+
+  <Miho_PositiveFlower_High.label>Съеден лепесток солнцецвета</Miho_PositiveFlower_High.label>
+  <Miho_PositiveFlower_High.description>Лепесток солнцецвета восстанавливает жизненную энергию.</Miho_PositiveFlower_High.description>
+  <Miho_PositiveFlower_High.labelNoun>съеден лепесток солнцецвета</Miho_PositiveFlower_High.labelNoun>
+
+
+  <!-- <maxHediffSevertyMessage>AAAAAAAAAA</maxHediffSevertyMessage>
+    </JobHediff.JobHediffDef> -->
+
+  <Miho_Restraint_Hediff.label>Запечатано</Miho_Restraint_Hediff.label>
+  <Miho_Restraint_Hediff.description>Пси-способности были запечатаны некой силой.</Miho_Restraint_Hediff.description>
+  <Miho_Restraint_Hediff.stages.0.label>Печать (сопротивление)</Miho_Restraint_Hediff.stages.0.label>
+  <Miho_Restraint_Hediff.stages.1.label>Печать (частичная)</Miho_Restraint_Hediff.stages.1.label>
+  <Miho_Restraint_Hediff.stages.2.label>Печать (покорность)</Miho_Restraint_Hediff.stages.2.label>
+
+
+</LanguageData>

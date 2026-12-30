@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Jump -->
+
+  <Miho_Ability_Jump.label>Прыжок</Miho_Ability_Jump.label>
+  <Miho_Ability_Jump.description>Усиление мышц механитами позволяет совершать дальние прыжки.</Miho_Ability_Jump.description>
+  <Miho_Ability_Jump.verbProperties.label>прыгнуть</Miho_Ability_Jump.verbProperties.label>
+
+
+  <!-- Miho_Ability_Shield -->
+
+  <Miho_Ability_Shield.label>Щит лисы</Miho_Ability_Shield.label>
+  <Miho_Ability_Shield.description>Вид защитного устройства-перехватчика, которое выпускает механиты для перехвата снарядов с низкой кинетической энергией.</Miho_Ability_Shield.description>
+
+
+  <!-- Miho_Ability_BerserkPulse -->
+
+  <Miho_Ability_BerserkPulse.label>Львиный рык</Miho_Ability_BerserkPulse.label>
+  <Miho_Ability_BerserkPulse.description>Заставляет всё вокруг съёжиться от страха.</Miho_Ability_BerserkPulse.description>
+
+
+  <!-- melee batto -->
+
+  <Miho_Ability_Batto.label>Прыжок с выпадом</Miho_Ability_Batto.label>
+  <Miho_Ability_Batto.description>Техника, позволяющая быстро выхватить волшебный меч и убить врага одним ударом.</Miho_Ability_Batto.description>
+
+
+  <!-- Miho_Ability_Skip -->
+
+  <Miho_Ability_Skip.label>Квантовый скачок</Miho_Ability_Skip.label>
+  <Miho_Ability_Skip.description>Способность, позволяющая телепортироваться в указанное место.</Miho_Ability_Skip.description>
+
+
+  <!-- Miho_Ability_Heal -->
+
+  <Miho_Ability_Heal.label>Целебное касание</Miho_Ability_Heal.label>
+  <Miho_Ability_Heal.description>Излучает целебное касание, которое излечивает болезни и заживляет раны.</Miho_Ability_Heal.description>
+
+
+</LanguageData>

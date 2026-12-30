@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Start.label>Ради однохвостой кометы</Miho_Start.label>
+  <Miho_Start.description>Какой же конец ждёт этого одинокого мага?</Miho_Start.description>
+  <Miho_Start.scenario.name>Ради однохвостой кометы</Miho_Start.scenario.name>
+  <Miho_Start.scenario.summary>Поворотный момент в жизни одной лисы.</Miho_Start.scenario.summary>
+  <Miho_Start.scenario.description>Какой же конец ждёт этого одинокого мага?</Miho_Start.scenario.description>
+  <Miho_Start.scenario.parts.ConfigurePawnsXenotypes.customSummary>Вы начинаете с одной обычной Михо.</Miho_Start.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+
+  <Miho_Start_Three.label>Три лисы-первопроходца</Miho_Start_Three.label>
+  <Miho_Start_Three.description>Эти три очаровательные лисички-первопроходца смотрят на Пограничье как на лёгкую прогулку. Пора показать им, что к чему.</Miho_Start_Three.description>
+  <Miho_Start_Three.scenario.name>Три лисы-первопроходца</Miho_Start_Three.scenario.name>
+  <Miho_Start_Three.scenario.summary>Поворотный момент в жизни трёх лис.</Miho_Start_Three.scenario.summary>
+  <Miho_Start_Three.scenario.description>Эти три очаровательные лисички-первопроходца смотрят на Пограничье как на лёгкую прогулку. Пора показать им, что к чему.</Miho_Start_Three.scenario.description>
+  <Miho_Start_Three.scenario.parts.ConfigurePawnsXenotypes.customSummary>Вы начинаете с тремя обычными Михо.</Miho_Start_Three.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+
+
+</LanguageData>

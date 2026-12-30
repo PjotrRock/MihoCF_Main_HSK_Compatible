@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_TheGravship.label>Gravship (Miho)</Miho_TheGravship.label>
+	<Miho_TheGravship.description>Aaaah!!! Aaaah!!! It looks like your adorable foxes have upset the mechanoids!</Miho_TheGravship.description>
+	<Miho_TheGravship.scenario.name>Gravship (Miho)</Miho_TheGravship.scenario.name>
+	<Miho_TheGravship.scenario.description>Aaaah!!! Aaaah!!! It looks like your adorable foxes have upset the mechanoids!</Miho_TheGravship.scenario.description>
+	<Miho_TheGravship.scenario.summary>Three foxes being chased by mechanoids.</Miho_TheGravship.scenario.summary>
+	<Miho_TheGravship.scenario.parts.GameStartDialog.text>Crazy, lowlife, perverted, murderous mechanoids will be here in a few hours!!! Aah!!!</Miho_TheGravship.scenario.parts.GameStartDialog.text>
+	<Miho_TheGravship.scenario.parts.ConfigurePawnsXenotypes.customSummary>Start with three Miho.</Miho_TheGravship.scenario.parts.ConfigurePawnsXenotypes.customSummary>
+
+</LanguageData>

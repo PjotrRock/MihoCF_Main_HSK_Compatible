@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PsybaseAbility_Heal_One.label>Исцеляющее касание (Порт 1)</Miho_PsybaseAbility_Heal_One.label>
+  <Miho_PsybaseAbility_Heal_One.description>Излучает исцеляющее касание, которое излечивает болезни и заживляет раны.</Miho_PsybaseAbility_Heal_One.description>
+
+  <Miho_PsybaseAbility_Heal_Two.label>Исцеляющее касание (Порт 2)</Miho_PsybaseAbility_Heal_Two.label>
+  <Miho_PsybaseAbility_Heal_Two.description>Излучает исцеляющее касание, которое излечивает болезни и заживляет раны.</Miho_PsybaseAbility_Heal_Two.description>
+
+  <Miho_PsybaseAbility_Heal_Three.label>Исцеляющее касание (Порт 3)</Miho_PsybaseAbility_Heal_Three.label>
+  <Miho_PsybaseAbility_Heal_Three.description>Излучает исцеляющее касание, которое излечивает болезни и заживляет раны.</Miho_PsybaseAbility_Heal_Three.description>
+
+  <Miho_PsybaseAbility_Heal_Four.label>Исцеляющее касание (Порт 4)</Miho_PsybaseAbility_Heal_Four.label>
+  <Miho_PsybaseAbility_Heal_Four.description>Излучает исцеляющее касание, которое излечивает болезни и заживляет раны.</Miho_PsybaseAbility_Heal_Four.description>
+
+
+</LanguageData>

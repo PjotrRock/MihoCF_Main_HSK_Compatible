@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Miho_Tattoo_Focus.label>Техно-тату «Поток»</Miho_Tattoo_Focus.label>
+  <Miho_Tattoo_Focus.description>Технотканевая татуировка в виде капли. Стимулирует ключевые акупунктурные точки, помогая достичь глубокой концентрации.</Miho_Tattoo_Focus.description>
+
+  <Miho_Tattoo_Scale.label>Техно-тату «Чешуя дракона»</Miho_Tattoo_Scale.label>
+  <Miho_Tattoo_Scale.description>Технотканевая татуировка в виде чешуи. Делает кожу в месте нанесения прочной, словно чешуя дракона.</Miho_Tattoo_Scale.description>
+
+  <Miho_Tattoo_ScaleTwo.label>Техно-тату «Рыбья чешуя»</Miho_Tattoo_ScaleTwo.label>
+  <Miho_Tattoo_ScaleTwo.description>Технотканевая татуировка в виде чешуи. Делает кожу в месте нанесения прочной, словно чешуя дракона.</Miho_Tattoo_ScaleTwo.description>
+
+  <Miho_Tattoo_Flame.label>Техно-тату «Пламя»</Miho_Tattoo_Flame.label>
+  <Miho_Tattoo_Flame.description>Технотканевая татуировка в виде пламени. Увеличивает сопротивляемость жаре в месте нанесения.</Miho_Tattoo_Flame.description>
+
+  <Miho_Tattoo_Heart.label>Техно-тату «Сердце»</Miho_Tattoo_Heart.label>
+  <Miho_Tattoo_Heart.description>Технотканевая татуировка в виде сердца. Носитель этой татуировки становится более «умелым» в разных делах.</Miho_Tattoo_Heart.description>
+
+  <Miho_Tattoo_Flower.label>Техно-тату «Роза»</Miho_Tattoo_Flower.label>
+  <Miho_Tattoo_Flower.description>Технотканевая татуировка в виде цветка. У роз, как известно, есть шипы.</Miho_Tattoo_Flower.description>
+
+  <Miho_Tattoo_FlowerTwo.label>Техно-тату «Лотос»</Miho_Tattoo_FlowerTwo.label>
+  <Miho_Tattoo_FlowerTwo.description>Технотканевая татуировка в виде цветка. Ускоряет регенерацию, словно носитель возрождается заново.</Miho_Tattoo_FlowerTwo.description>
+
+  <!-- Технические элементы, невидимые игроку -->
+  <Miho_Tattoo_None.label>Тату Михо (техн.)</Miho_Tattoo_None.label>
+  <Miho_Tattoo_None.description>Технический элемент для татуировок расы Михо.</Miho_Tattoo_None.description>
+
+  <Miho_Tattoo.label>Тату Михо (техн.)</Miho_Tattoo.label>
+  <Miho_Tattoo.description>Технический элемент для татуировок расы Михо.</Miho_Tattoo.description>
+
+  <Miho_TattooPrepare.label>Тату Михо (техн.)</Miho_TattooPrepare.label>
+  <Miho_TattooPrepare.description>Технический элемент для татуировок расы Михо.</Miho_TattooPrepare.description>
+
+</LanguageData>

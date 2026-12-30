@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Child_Urban.title>Городская лиса</Miho_Child_Urban.title>
+  <Miho_Child_Urban.titleShort>Городская лиса</Miho_Child_Urban.titleShort>
+  <Miho_Child_Urban.description>[PAWN_nameDef] — городская лиса, выросшая в небесном городе в семье лис. Она получила базовое государственное образование в городе. Неизвестно, как она сюда попала, но ей наверняка будет трудно приспособиться к жизни на задворках вселенной.</Miho_Child_Urban.description>
+
+  <Miho_Child_UrbanStudent.title>Ученица промтехникума</Miho_Child_UrbanStudent.title>
+  <Miho_Child_UrbanStudent.titleShort>Ученица</Miho_Child_UrbanStudent.titleShort>
+  <Miho_Child_UrbanStudent.description>[PAWN_nameDef] отстала от своего шаттла во время школьной экскурсии и пропала без вести. К счастью, она выжила, но...</Miho_Child_UrbanStudent.description>
+
+  <Miho_Child_Urban_Rural.title>Лиса с окраин</Miho_Child_Urban_Rural.title>
+  <Miho_Child_Urban_Rural.titleShort>Лиса с окраин</Miho_Child_Urban_Rural.titleShort>
+  <Miho_Child_Urban_Rural.description>[PAWN_nameDef] — первопроходец, которая в детстве переехала на окраины вместе с родителями. Ей нравилось охотиться на белок с маленьким ружьём.</Miho_Child_Urban_Rural.description>
+
+  <Miho_Child_Urban_RuralAnimal.title>Лиса с фермы</Miho_Child_Urban_RuralAnimal.title>
+  <Miho_Child_Urban_RuralAnimal.titleShort>Лиса с фермы</Miho_Child_Urban_RuralAnimal.titleShort>
+  <Miho_Child_Urban_RuralAnimal.description>[PAWN_nameDef] — дитя плантации по производству молока. Можно с уверенностью сказать, что из всех лис она выросла в самом «западном» месте.</Miho_Child_Urban_RuralAnimal.description>
+
+  <Miho_Child_Urban_Farm.title>Лиса с фермы</Miho_Child_Urban_Farm.title>
+  <Miho_Child_Urban_Farm.titleShort>Лиса с фермы</Miho_Child_Urban_Farm.titleShort>
+  <Miho_Child_Urban_Farm.description>Предки [PAWN_nameDef] из поколения в поколение жили здесь, выращивая сладкие ягоды. В какой-то момент ей наскучила эта мирная жизнь, и она отправилась странствовать.</Miho_Child_Urban_Farm.description>
+
+  <Miho_Child_Urban_Inari.title>Лиса из лавки инари</Miho_Child_Urban_Inari.title>
+  <Miho_Child_Urban_Inari.titleShort>Лиса из лавки инари</Miho_Child_Urban_Inari.titleShort>
+  <Miho_Child_Urban_Inari.description>По какой-то причине [PAWN_nameDef] в детстве воспитывалась в лавке, торгующей инари-дзуси на задворках вселенной. Эта лиса старается отплатить за эту доброту.</Miho_Child_Urban_Inari.description>
+
+  <Miho_Child_Urban_Soldier.title>Лиса-доброволец</Miho_Child_Urban_Soldier.title>
+  <Miho_Child_Urban_Soldier.titleShort>Лиса-новобранец</Miho_Child_Urban_Soldier.titleShort>
+  <Miho_Child_Urban_Soldier.description>[PAWN_nameDef] была настоящей занозой. Чтобы досадить родителям, она подделала свой возраст и пошла в армию добровольцем. Теперь она об этом жалеет.</Miho_Child_Urban_Soldier.description>
+
+  <Miho_Child_Urban_BadStudent.title>Сбежавшая лиса</Miho_Child_Urban_BadStudent.title>
+  <Miho_Child_Urban_BadStudent.titleShort>Ученица</Miho_Child_Urban_BadStudent.titleShort>
+  <Miho_Child_Urban_BadStudent.description>[PAWN_nameDef] была отличницей, метившей в медицинский, но, не выдержав давления властных родителей, сбежала на задворки вселенной.</Miho_Child_Urban_BadStudent.description>
+
+  <Miho_Child_Urban_UrbanPoor.title>Лиса из трущоб</Miho_Child_Urban_UrbanPoor.title>
+  <Miho_Child_Urban_UrbanPoor.titleShort>Лиса из трущоб</Miho_Child_Urban_UrbanPoor.titleShort>
+  <Miho_Child_Urban_UrbanPoor.description>[PAWN_nameDef] родилась в самой обычной семье. Здесь «обычная» означает жизнь, в которой ты никогда не знаешь, когда отключат электричество и воду. Она научилась большему у взрослых из подворотен, чем у школьных учителей. К тому времени, как она поняла, что эти взрослые — всего лишь отбросы, [PAWN_nameDef] уже могла стоять на ногах без слабой поддержки родителей. И она это сделала.</Miho_Child_Urban_UrbanPoor.description>
+
+  <Miho_Child_Urban_EngineerApprentice.title>Лиса-подмастерье механика</Miho_Child_Urban_EngineerApprentice.title>
+  <Miho_Child_Urban_EngineerApprentice.titleShort>Подмастерье</Miho_Child_Urban_EngineerApprentice.titleShort>
+  <Miho_Child_Urban_EngineerApprentice.description>[PAWN_nameDef] смогла найти свой талант в раннем возрасте. Вместо неэффективной системы социальной защиты, она училась ремеслу напрямую у доброго, но не брезгующего экономией на рабочей силе механика. У людей, предпочитающих нелегальные мастерские корпоративным сервисам, она научилась искусству переговоров, а у уличной шпаны, требующей свою долю, — как махать гаечным ключом.</Miho_Child_Urban_EngineerApprentice.description>
+
+
+</LanguageData>

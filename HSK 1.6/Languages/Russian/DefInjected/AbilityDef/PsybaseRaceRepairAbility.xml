@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_PsybaseAbility_Repair_One.label>Полевой ремонт (Порт 1)</Miho_PsybaseAbility_Repair_One.label>
+  <Miho_PsybaseAbility_Repair_One.description>Мгновенно ремонтирует дрона без штрафов.</Miho_PsybaseAbility_Repair_One.description>
+
+  <Miho_PsybaseAbility_Repair_Two.label>Полевой ремонт (Порт 2)</Miho_PsybaseAbility_Repair_Two.label>
+  <Miho_PsybaseAbility_Repair_Two.description>Мгновенно ремонтирует дрона без штрафов.</Miho_PsybaseAbility_Repair_Two.description>
+
+  <Miho_PsybaseAbility_Repair_Three.label>Полевой ремонт (Порт 3)</Miho_PsybaseAbility_Repair_Three.label>
+  <Miho_PsybaseAbility_Repair_Three.description>Мгновенно ремонтирует дрона без штрафов.</Miho_PsybaseAbility_Repair_Three.description>
+
+  <Miho_PsybaseAbility_Repair_Four.label>Полевой ремонт (Порт 4)</Miho_PsybaseAbility_Repair_Four.label>
+  <Miho_PsybaseAbility_Repair_Four.description>Мгновенно ремонтирует дрона без штрафов.</Miho_PsybaseAbility_Repair_Four.description>
+
+
+</LanguageData>

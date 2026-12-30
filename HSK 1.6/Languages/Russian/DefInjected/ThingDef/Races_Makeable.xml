@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_HeavyMechCore.label>Большое механитское ядро михо</Miho_Mech_HeavyMechCore.label>
+  <Miho_Mech_HeavyMechCore.description>Огромный механитский двигатель, используемый в больших механоидах михо.</Miho_Mech_HeavyMechCore.description>
+  <Miho_Mech_HeavyMechCore.tools.0.label>передняя левая нога</Miho_Mech_HeavyMechCore.tools.0.label>
+  <Miho_Mech_HeavyMechCore.tools.1.label>передняя правая нога</Miho_Mech_HeavyMechCore.tools.1.label>
+  <Miho_Mech_HeavyMechCore.tools.2.label>лезвие</Miho_Mech_HeavyMechCore.tools.2.label>
+
+  <Miho_Mech_HeavyRocketCore.label>Артиллерийский компьютер михо</Miho_Mech_HeavyRocketCore.label>
+  <Miho_Mech_HeavyRocketCore.description>Компьютерный чип, который управляет перезарядкой, охлаждением и стрельбой многозарядного ракетного механоида.</Miho_Mech_HeavyRocketCore.description>
+  <Miho_Mech_HeavyRocketCore.tools.0.label>передняя левая нога</Miho_Mech_HeavyRocketCore.tools.0.label>
+  <Miho_Mech_HeavyRocketCore.tools.1.label>передняя правая нога</Miho_Mech_HeavyRocketCore.tools.1.label>
+  <Miho_Mech_HeavyRocketCore.tools.2.label>лезвие</Miho_Mech_HeavyRocketCore.tools.2.label>
+
+
+</LanguageData>

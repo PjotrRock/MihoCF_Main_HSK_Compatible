@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Sapsal.label>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.label>
+  <Miho_Mech_Sapsal.labelPlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.labelPlural>
+  <Miho_Mech_Sapsal.lifeStages.0.label>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.lifeStages.0.label>
+  <Miho_Mech_Sapsal.lifeStages.0.labelPlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.lifeStages.0.labelPlural>
+  <Miho_Mech_Sapsal.lifeStages.0.labelMale>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.lifeStages.0.labelMale>
+  <Miho_Mech_Sapsal.lifeStages.0.labelMalePlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.lifeStages.0.labelMalePlural>
+  <Miho_Mech_Sapsal.lifeStages.0.labelFemale>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.lifeStages.0.labelFemale>
+  <Miho_Mech_Sapsal.lifeStages.0.labelFemalePlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_Sapsal.lifeStages.1.label>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.lifeStages.1.label>
+  <Miho_Mech_Sapsal.lifeStages.1.labelPlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.lifeStages.1.labelPlural>
+  <Miho_Mech_Sapsal.lifeStages.1.labelMale>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.lifeStages.1.labelMale>
+  <Miho_Mech_Sapsal.lifeStages.1.labelMalePlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.lifeStages.1.labelMalePlural>
+  <Miho_Mech_Sapsal.lifeStages.1.labelFemale>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.lifeStages.1.labelFemale>
+  <Miho_Mech_Sapsal.lifeStages.1.labelFemalePlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_Sapsal.labelMale>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.labelMale>
+  <Miho_Mech_Sapsal.labelMalePlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.labelMalePlural>
+  <Miho_Mech_Sapsal.labelFemale>многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.labelFemale>
+  <Miho_Mech_Sapsal.labelFemalePlural>многоногие лёгкие танки (разведывательные)</Miho_Mech_Sapsal.labelFemalePlural>
+
+  <Miho_Mech_SapsalPsy.label>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.label>
+  <Miho_Mech_SapsalPsy.labelPlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.labelPlural>
+  <Miho_Mech_SapsalPsy.lifeStages.0.label>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.0.label>
+  <Miho_Mech_SapsalPsy.lifeStages.0.labelPlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.0.labelPlural>
+  <Miho_Mech_SapsalPsy.lifeStages.0.labelMale>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.0.labelMale>
+  <Miho_Mech_SapsalPsy.lifeStages.0.labelMalePlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.0.labelMalePlural>
+  <Miho_Mech_SapsalPsy.lifeStages.0.labelFemale>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.0.labelFemale>
+  <Miho_Mech_SapsalPsy.lifeStages.0.labelFemalePlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_SapsalPsy.lifeStages.1.label>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.1.label>
+  <Miho_Mech_SapsalPsy.lifeStages.1.labelPlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.1.labelPlural>
+  <Miho_Mech_SapsalPsy.lifeStages.1.labelMale>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.1.labelMale>
+  <Miho_Mech_SapsalPsy.lifeStages.1.labelMalePlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.1.labelMalePlural>
+  <Miho_Mech_SapsalPsy.lifeStages.1.labelFemale>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.1.labelFemale>
+  <Miho_Mech_SapsalPsy.lifeStages.1.labelFemalePlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_SapsalPsy.labelMale>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.labelMale>
+  <Miho_Mech_SapsalPsy.labelMalePlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.labelMalePlural>
+  <Miho_Mech_SapsalPsy.labelFemale>многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.labelFemale>
+  <Miho_Mech_SapsalPsy.labelFemalePlural>многоногие лёгкие танки (пси-поддержка)</Miho_Mech_SapsalPsy.labelFemalePlural>
+
+
+</LanguageData>

@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <Miho_MakeTattootool.label>создать набор для техно-тату</Miho_MakeTattootool.label>
+  <Miho_MakeTattootool.description>Создание специальных игл и механетовых нитей, используемых для нанесения технотканевых татуировок.</Miho_MakeTattootool.description>
+  <Miho_MakeTattootool.jobString>Создаёт набор для техно-тату.</Miho_MakeTattootool.jobString>
+
+  <Miho_Tattooing.label>нанести техно-татуировку</Miho_Tattooing.label>
+  <Miho_Tattooing.description>Нанести технотканевую татуировку. Какой именно узор получится, зависит от умения мастера.</Miho_Tattooing.description>
+  <Miho_Tattooing.jobString>Наносит техно-татуировку.</Miho_Tattooing.jobString>
+
+</LanguageData>

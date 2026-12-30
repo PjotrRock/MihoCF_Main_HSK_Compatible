@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Butterfly -->
+
+  <Miho_Butterfly.label>Клинкокрыл</Miho_Butterfly.label>
+  <Miho_Butterfly.description>Механитское существо с острыми, как лезвия, крыльями.</Miho_Butterfly.description>
+  <Miho_Butterfly.tools.0.label>лезвия</Miho_Butterfly.tools.0.label>
+
+
+  <!-- Miho_Hawk -->
+
+  <Miho_Hawk.label>Охотничий ястреб</Miho_Hawk.label>
+  <Miho_Hawk.description>Механитское существо с острым клювом.</Miho_Hawk.description>
+  <Miho_Hawk.tools.0.label>клюв</Miho_Hawk.tools.0.label>
+
+
+  <!-- Miho_Fox -->
+
+  <Miho_Fox.label>Лиса-перевозчик михо</Miho_Fox.label>
+  <Miho_Fox.description>Механитское существо, хорошо приспособленное для переноски грузов.</Miho_Fox.description>
+  <Miho_Fox.tools.0.label>левый коготь</Miho_Fox.tools.0.label>
+  <Miho_Fox.tools.1.label>правый коготь</Miho_Fox.tools.1.label>
+  <Miho_Fox.tools.3.label>голова</Miho_Fox.tools.3.label>
+
+
+  <!-- DO NOT CHANGE ITS DEFNAME! -->
+
+  <Miho_Abomi.label>Механитское отродье</Miho_Abomi.label>
+  <Miho_Abomi.description>Отвратительно мутировавшее секретное оружие. Если вы посмотрите на него внимательно...</Miho_Abomi.description>
+  <Miho_Abomi.tools.0.label>щупальца</Miho_Abomi.tools.0.label>
+  <Miho_Abomi.tools.1.label>голова</Miho_Abomi.tools.1.label>
+
+
+</LanguageData>

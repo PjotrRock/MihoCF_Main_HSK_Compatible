@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_MechSmoke.label>Дымовая шашка</Miho_MechSmoke.label>
+  <Miho_MechSmoke.description>Выпускает дымовую шашку.</Miho_MechSmoke.description>
+
+  <Miho_MechSmokeGrenade.label>Дымовая граната</Miho_MechSmokeGrenade.label>
+  <Miho_MechSmokeGrenade.description>Выстреливает дымовую гранату.</Miho_MechSmokeGrenade.description>
+
+  <Miho_MechThermobaricGrenade.label>Миномётный выстрел</Miho_MechThermobaricGrenade.label>
+  <Miho_MechThermobaricGrenade.description>Выстреливает миномётный снаряд по высокой дуге. Дальность стрельбы 75 клеток.</Miho_MechThermobaricGrenade.description>
+
+  <Miho_MechPlasmaSpray.label>Плазменный распылитель</Miho_MechPlasmaSpray.label>
+  <Miho_MechPlasmaSpray.description>Распыляет сверхгорячую плазму на короткое расстояние.</Miho_MechPlasmaSpray.description>
+
+
+</LanguageData>

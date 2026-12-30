@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\CuratorsDefs\Royal.xml -->
+	
+	<!-- EN: Patron -->
+	<Miho_Patron.label>Меценат</Miho_Patron.label>
+	<!-- EN: 후원해주셔서 감사합니다! 캥! -->
+	<Miho_Patron.description>Спасибо за поддержку! Тяв!</Miho_Patron.description>
+	
+	<!-- EN: Senior Patron -->
+	<Miho_Patron_T1.label>Почётный меценат</Miho_Patron_T1.label>
+	<!-- EN: 많이 후원해주셔서 감사합니다! 캥! -->
+	<Miho_Patron_T1.description>Большое спасибо за вашу щедрую поддержку! Тяв!</Miho_Patron_T1.description>
+	
+	<!-- EN: Grand Patron -->
+	<Miho_Patron_T2.label>Великий меценат</Miho_Patron_T2.label>
+	<!-- EN: 진짜 정말 많이 후원해주셔서 감사합니다! 캥! -->
+	<Miho_Patron_T2.description>Искренне и от всего сердца благодарим за вашу огромную поддержку! Тяв!</Miho_Patron_T2.description>
+	
+	<!-- EN: Ultimate Patron -->
+	<Miho_Patron_T3.label>Высший меценат</Miho_Patron_T3.label>
+	<!-- EN: 정말 제정신으로 이렇게 많이 후원을 한거야...? 그래도 너정도면 내 팬티 한장 정도는 가질 자격이 있을지도 ㅋ... 캥. -->
+	<Miho_Patron_T3.description>Ты правда в здравом уме занёс столько денег?.. Что ж, за такую преданность ты, пожалуй, заслуживаешь получить даже мои трусики, хе-хе... Тяв.</Miho_Patron_T3.description>
+	
+	<!-- EN: Fox Noble -->
+	<Miho_Noble.label>Лисий дворянин</Miho_Noble.label>
+	<!-- EN: 권세가들로 이루어진 계층입니다. 이렇게 높은 계급을 지닌 여우는 변방계에서 마주치기 어렵습니다. -->
+	<Miho_Noble.description>Сословие, состоящее из влиятельных особ. Лисиц столь высокого ранга крайне редко можно встретить в мирах на окраине.</Miho_Noble.description>
+	
+	<!-- EN: Fox High Noble -->
+	<Miho_HighNoble.label>Высший лисий дворянин</Miho_HighNoble.label>
+	<!-- EN: 천상의 여우의 피를 이은 고귀한 종족입니다. -->
+	<Miho_HighNoble.description>Представитель благородного рода, в жилах которого течёт кровь Небесной лисы.</Miho_HighNoble.description>
+	
+	<!-- EN: Fox Satrap -->
+	<Miho_Satrap.label>Лисий сатрап</Miho_Satrap.label>
+	<!-- EN: 항성군주급의 권력을 가지고 있는 보기 드문 여우 입니다. -->
+	<Miho_Satrap.description>Редкая лисица, обладающая властью, сопоставимой с могуществом Стелларха.</Miho_Satrap.description>
+</LanguageData>

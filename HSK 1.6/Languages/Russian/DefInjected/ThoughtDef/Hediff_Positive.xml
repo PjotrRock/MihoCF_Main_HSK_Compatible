@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Plus_Thought.stages.0.label>Дефицит энергии Ян</Miho_Plus_Thought.stages.0.label>
+  <Miho_Plus_Thought.stages.0.description>Кья-а!</Miho_Plus_Thought.stages.0.description>
+  <Miho_Plus_Thought.stages.1.label>Недостаток энергии Ян</Miho_Plus_Thought.stages.1.label>
+  <Miho_Plus_Thought.stages.1.description>Не хватает энергии Ян! Меня мучают всевозможные первобытные инстинкты.</Miho_Plus_Thought.stages.1.description>
+  <Miho_Plus_Thought.stages.3.label>Достаточно энергии Ян</Miho_Plus_Thought.stages.3.label>
+  <Miho_Plus_Thought.stages.3.description>Энергии Ян достаточно. Я чувствую себя по-настояшему человеком.</Miho_Plus_Thought.stages.3.description>
+  <Miho_Plus_Thought.stages.4.label>Избыток энергии Ян</Miho_Plus_Thought.stages.4.label>
+  <Miho_Plus_Thought.stages.4.description>Энергия Ян переполняет меня. Это немного чересчур, но я чувствую себя по-настоящему человеком.</Miho_Plus_Thought.stages.4.description>
+
+  <Miho_PositiveFlower_Pipe_High_Thought.stages.0.label>Выкурил(а) сигарету из солнцецвета</Miho_PositiveFlower_Pipe_High_Thought.stages.0.label>
+  <Miho_PositiveFlower_Pipe_High_Thought.stages.0.description>Такое чувство, что разум прояснился.</Miho_PositiveFlower_Pipe_High_Thought.stages.0.description>
+
+  <Miho_PositiveFlower_Tea_High_Thought.stages.0.label>Выпил(а) чай из солнцецвета</Miho_PositiveFlower_Tea_High_Thought.stages.0.label>
+  <Miho_PositiveFlower_Tea_High_Thought.stages.0.description>Какой вкусный чай.</Miho_PositiveFlower_Tea_High_Thought.stages.0.description>
+
+  <Miho_PositiveFlower_Thought.stages.0.label>Съел(а) свежий цветок</Miho_PositiveFlower_Thought.stages.0.label>
+  <Miho_PositiveFlower_Thought.stages.0.description>Сладкий, с цветочным ароматом. Есть его сырым не очень хорошо, но...</Miho_PositiveFlower_Thought.stages.0.description>
+
+  <Miho_Restraint_Thought.stages.0.label>Запечатан(а) (отрицание)</Miho_Restraint_Thought.stages.0.label>
+  <Miho_Restraint_Thought.stages.0.description>Что вы творите! Отпустите меня!</Miho_Restraint_Thought.stages.0.description>
+  <Miho_Restraint_Thought.stages.1.label>Запечатан(а) (частично)</Miho_Restraint_Thought.stages.1.label>
+  <Miho_Restraint_Thought.stages.1.description>Тяф...!</Miho_Restraint_Thought.stages.1.description>
+  <Miho_Restraint_Thought.stages.2.label>Запечатан(а) (покорность)</Miho_Restraint_Thought.stages.2.label>
+  <Miho_Restraint_Thought.stages.2.description>Хозяи-ин.... Тяф...! Мне нра-авится...</Miho_Restraint_Thought.stages.2.description>
+
+
+</LanguageData>

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_HivetoLight.label>Производство лёгкого четвероногого дрона</Miho_HivetoLight.label>
+  <Miho_HivetoLight.description>Произвести лёгкого четвероногого дрона.</Miho_HivetoLight.description>
+  <Miho_HivetoLight.jobString>Производит лёгкого четвероногого дрона.</Miho_HivetoLight.jobString>
+
+  <Miho_HivetoHeavy.label>Производство тяжёлого четвероногого дрона</Miho_HivetoHeavy.label>
+  <Miho_HivetoHeavy.description>Произвести тяжёлого четвероногого дрона.</Miho_HivetoHeavy.description>
+  <Miho_HivetoHeavy.jobString>Производит тяжёлого четвероногого дрона.</Miho_HivetoHeavy.jobString>
+
+  <Miho_HivetoPsybase.label>Производство транспортного дрона</Miho_HivetoPsybase.label>
+  <Miho_HivetoPsybase.description>Произвести транспортного дрона.</Miho_HivetoPsybase.description>
+  <Miho_HivetoPsybase.jobString>Производит транспортного дрона.</Miho_HivetoPsybase.jobString>
+
+  <Miho_HivetoCleaner.label>создать дрона-уборщика</Miho_HivetoCleaner.label>
+  <Miho_HivetoCleaner.description>Создание дрона-уборщика.</Miho_HivetoCleaner.description>
+  <Miho_HivetoCleaner.jobString>Создаёт дрона-уборщика.</Miho_HivetoCleaner.jobString>
+
+  <Miho_HivetoLogi.label>создать логистического дрона</Miho_HivetoLogi.label>
+  <Miho_HivetoLogi.description>Создание логистического дрона.</Miho_HivetoLogi.description>
+  <Miho_HivetoLogi.jobString>Создаёт логистического дрона.</Miho_HivetoLogi.jobString>
+
+  <Miho_HivetoSecurity.label>создать охранного дрона</Miho_HivetoSecurity.label>
+  <Miho_HivetoSecurity.description>Создание охранного дрона.</Miho_HivetoSecurity.description>
+  <Miho_HivetoSecurity.jobString>Создаёт охранного дрона.</Miho_HivetoSecurity.jobString>
+
+</LanguageData>

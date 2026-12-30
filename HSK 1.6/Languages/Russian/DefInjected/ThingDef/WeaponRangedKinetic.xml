@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Weapon_HeavyPlasma.label>Плазменная штурмовая пушка Михо</Miho_Weapon_HeavyPlasma.label>
+  <Miho_Weapon_HeavyPlasma.description>Плазменная гаубица, изначально созданная для разрушения укреплений, установлена на турель.</Miho_Weapon_HeavyPlasma.description>
+
+  <Miho_Weapon_HeavyPlasma_Proj.label>плазма</Miho_Weapon_HeavyPlasma_Proj.label>
+
+  <Miho_Weapon_Bolter.label>Скорострельная пушка Михо</Miho_Weapon_Bolter.label>
+  <Miho_Weapon_Bolter.description>Турель с высокопробивной скорострельной пушкой, использующей 47-мм снаряды. Несмотря на небольшой размер, для миров окраины это избыточная огневая мощь.</Miho_Weapon_Bolter.description>
+  <Miho_Weapon_Bolter.comps.0.transformData.0.label>Спаренный пулемёт</Miho_Weapon_Bolter.comps.0.transformData.0.label>
+  <Miho_Weapon_Bolter.comps.0.transformData.0.description>Уничтожает врагов, приближающихся к дрону, с помощью спаренного пулемёта.</Miho_Weapon_Bolter.comps.0.transformData.0.description>
+
+  <Miho_Weapon_Bolter_CoGun.label>Скорострельная пушка Михо (спаренный пулемёт)</Miho_Weapon_Bolter_CoGun.label>
+  <Miho_Weapon_Bolter_CoGun.description>Спаренный пулемёт калибра 7,7 мм наносит смертельные раны приближающимся врагам.</Miho_Weapon_Bolter_CoGun.description>
+  <Miho_Weapon_Bolter_CoGun.comps.0.transformData.0.label>Зарядить бронебойные снаряды</Miho_Weapon_Bolter_CoGun.comps.0.transformData.0.label>
+  <Miho_Weapon_Bolter_CoGun.comps.0.transformData.0.description>Заряжает бронебойно-зажигательные снаряды, эффективные против тяжёлой брони.</Miho_Weapon_Bolter_CoGun.comps.0.transformData.0.description>
+
+  <Miho_Weapon_Bolter_Proj.label>снаряд</Miho_Weapon_Bolter_Proj.label>
+
+  <Miho_Weapon_RailgunOff.label>Экспериментальная малая пушка «Белый варвар»</Miho_Weapon_RailgunOff.label>
+  <Miho_Weapon_RailgunOff.description>Пушка «Белый варвар» — это вершина реверс-инжиниринга михо, работающая на двух плазменных двигателях. Изначально она была размером с орудие для орбитальных станций или боевых кораблей, но в результате исследований инженеров михо была уменьшена до такой степени, что её можно установить на дрон. Из-за огромной отдачи при выстреле дрон необходимо зафиксировать.</Miho_Weapon_RailgunOff.description>
+  <Miho_Weapon_RailgunOff.comps.0.transformData.0.label>Режим стрельбы</Miho_Weapon_RailgunOff.comps.0.transformData.0.label>
+  <Miho_Weapon_RailgunOff.comps.0.transformData.0.description>Подготовка к стрельбе снарядами из обеднённого урана.</Miho_Weapon_RailgunOff.comps.0.transformData.0.description>
+  <Miho_Weapon_RailgunOff.tools.0.label>рукоять</Miho_Weapon_RailgunOff.tools.0.label>
+
+  <Miho_Weapon_RailgunOn.label>Экспериментальная малая пушка «Белый варвар» (режим стрельбы)</Miho_Weapon_RailgunOn.label>
+  <Miho_Weapon_RailgunOn.description>Пушка «Белый варвар» — это вершина реверс-инжиниринга михо, работающая на двух плазменных двигателях. Изначально она была размером с орудие для орбитальных станций или боевых кораблей, но в результате исследований инженеров михо была уменьшена до такой степени, что её можно установить на дрон. Из-за огромной отдачи при выстреле дрон необходимо зафиксировать.</Miho_Weapon_RailgunOn.description>
+  <Miho_Weapon_RailgunOn.comps.0.transformData.0.label>Походный режим</Miho_Weapon_RailgunOn.comps.0.transformData.0.label>
+  <Miho_Weapon_RailgunOn.comps.0.transformData.0.description>Отключить режим стрельбы.</Miho_Weapon_RailgunOn.comps.0.transformData.0.description>
+
+  <Miho_Weapon_RailgunOn_Proj.label>Зажигательный снаряд из обеднённого урана</Miho_Weapon_RailgunOn_Proj.label>
+
+  <Miho_Weapon_Machinegun.label>Станковый пулемёт Михо</Miho_Weapon_Machinegun.label>
+  <Miho_Weapon_Machinegun.description>Турель для средних дистанций, установленная на среднем дроне и стреляющая 6,5-мм патронами.</Miho_Weapon_Machinegun.description>
+
+  <Miho_Weapon_Machinegun_Proj.label>пуля</Miho_Weapon_Machinegun_Proj.label>
+
+  <Miho_Weapon_MeatChopper.label>Зенитная пушка Михо</Miho_Weapon_MeatChopper.label>
+  <Miho_Weapon_MeatChopper.description>Спаренная зенитная пушка, стреляющая 13,2-мм снарядами. Также отлично подходит для превращения мяса в фарш.</Miho_Weapon_MeatChopper.description>
+
+  <Miho_Weapon_MeatChopper_Proj.label>пуля</Miho_Weapon_MeatChopper_Proj.label>
+
+  <Miho_Weapon_Urban.label>Турель «Городской бой» Михо</Miho_Weapon_Urban.label>
+  <Miho_Weapon_Urban.description>Универсальная турель, оснащённая 6,5-мм автоматической пушкой, подходящая для городских боёв.</Miho_Weapon_Urban.description>
+  <Miho_Weapon_Urban.comps.0.transformData.0.label>Липкая бомба с белым фосфором</Miho_Weapon_Urban.comps.0.transformData.0.label>
+  <Miho_Weapon_Urban.comps.0.transformData.0.description>Выстреливает из миномёта бомбой с белым фосфором, которая легко плавит плоть.</Miho_Weapon_Urban.comps.0.transformData.0.description>
+
+  <Miho_Weapon_Urban_WP.label>Турель «Городской бой» Михо (липкая бомба с белым фосфором)</Miho_Weapon_Urban_WP.label>
+  <Miho_Weapon_Urban_WP.description>Оснащена 50-мм липкой бомбой с белым фосфором. Говорят, есть михо, которым нравится слушать ужасные крики врагов. Дальность стрельбы составляет треть от обычного переносного миномёта.</Miho_Weapon_Urban_WP.description>
+  <Miho_Weapon_Urban_WP.comps.0.transformData.0.label>Сейсмическая бомба</Miho_Weapon_Urban_WP.comps.0.transformData.0.label>
+  <Miho_Weapon_Urban_WP.comps.0.transformData.0.description>Установить осадную сейсмическую бомбу.</Miho_Weapon_Urban_WP.comps.0.transformData.0.description>
+
+  <Miho_Weapon_Urban_Thump.label>Турель «Городской бой» Михо (сейсмическая бомба)</Miho_Weapon_Urban_Thump.label>
+  <Miho_Weapon_Urban_Thump.description>Оснащена 50-мм сейсмической бомбой. Сейсмическая бомба гораздо эффективнее против строений, чем против движущихся целей. Дальность стрельбы составляет треть от обычного переносного миномёта.</Miho_Weapon_Urban_Thump.description>
+  <Miho_Weapon_Urban_Thump.comps.0.transformData.0.label>Автопушка</Miho_Weapon_Urban_Thump.comps.0.transformData.0.label>
+  <Miho_Weapon_Urban_Thump.comps.0.transformData.0.description>Переключиться на автопушку, оптимизированную для городских боёв.</Miho_Weapon_Urban_Thump.comps.0.transformData.0.description>
+
+  <Miho_Weapon_Urban_Proj.label>пуля</Miho_Weapon_Urban_Proj.label>
+  <Miho_Weapon_Urban_WP_Proj.label>липкая фосфорная бомба</Miho_Weapon_Urban_WP_Proj.label>
+  <Miho_Weapon_Urban_Thump_Proj.label>сейсмическая бомба</Miho_Weapon_Urban_Thump_Proj.label>
+
+  <Miho_Weapon_Drill.label>Бур-разрушитель</Miho_Weapon_Drill.label>
+  <Miho_Weapon_Drill.description>Чтобы покорить природу, нужно нечто подобное. Значительно увеличивает скорость бурения.</Miho_Weapon_Drill.description>
+  <Miho_Weapon_Drill.tools.0.label>остриё</Miho_Weapon_Drill.tools.0.label>
+
+  <MihoVEF_Weapon_Bolter.label>Автопушка «Михо»</MihoVEF_Weapon_Bolter.label>
+  <MihoVEF_Weapon_Bolter.description>Высокопробивная 47-мм скорострельная пушка.</MihoVEF_Weapon_Bolter.description>
+
+  <MihoVEF_Weapon_Bolter_Proj.label>снаряд</MihoVEF_Weapon_Bolter_Proj.label>
+
+  <MihoVEF_Weapon_Rocket.label>Плазменная катапульта</MihoVEF_Weapon_Rocket.label>
+  <MihoVEF_Weapon_Rocket.description>Орудие, крайне эффективное против тяжёлой брони.</MihoVEF_Weapon_Rocket.description>
+
+  <MihoVEF_Weapon_Rocket_Proj.label>плазменный заряд</MihoVEF_Weapon_Rocket_Proj.label>
+
+  <MihoVEF_Weapon_Machinegun.label>Станковый пулемёт «Михо»</MihoVEF_Weapon_Machinegun.label>
+  <MihoVEF_Weapon_Machinegun.description>Турель среднего радиуса действия, установленная на средних дронах. Стреляет 6,5-мм патронами.</MihoVEF_Weapon_Machinegun.description>
+
+  <MihoVEF_Weapon_Machinegun_Proj.label>пуля</MihoVEF_Weapon_Machinegun_Proj.label>
+
+  <Miho_Weapon_SapperRobot.label>Подрывной заряд «Разрушитель»</Miho_Weapon_SapperRobot.label>
+  <Miho_Weapon_SapperRobot.description>«Снесите ту гору!» — вот девиз этого мощного заряда, предназначенного для разрушения вражеских укреплений.</Miho_Weapon_SapperRobot.description>
+  <Miho_Weapon_SapperRobot.tools.0.label>корпус</Miho_Weapon_SapperRobot.tools.0.label>
+
+  <MihoVEF_Weapon_Security.label>ПП охранного дрона</MihoVEF_Weapon_Security.label>
+  <MihoVEF_Weapon_Security.description>Универсальный пистолет-пулемёт, использующий зажигательные 8-мм пистолетные патроны.</MihoVEF_Weapon_Security.description>
+  <MihoVEF_Weapon_Security.tools.0.label>приклад</MihoVEF_Weapon_Security.tools.0.label>
+  <MihoVEF_Weapon_Security.tools.1.label>ствол</MihoVEF_Weapon_Security.tools.1.label>
+
+
+</LanguageData>

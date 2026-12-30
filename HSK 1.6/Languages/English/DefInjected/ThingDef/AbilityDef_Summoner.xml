@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_Turret_Flame.label>Foxfire Brazier</Miho_Turret_Flame.label>
+	<Miho_Turret_Flame.description>An automatic turret that looks like a brazier.</Miho_Turret_Flame.description>
+
+	<Miho_TurretGun_Flame.label>Foxfire Brazier</Miho_TurretGun_Flame.label>
+	<Miho_TurretGun_Flame.verbs.Verb_ShootBeam.label>Foxfire Brazier</Miho_TurretGun_Flame.verbs.Verb_ShootBeam.label>
+	<Miho_TurretGun_Flame.description>An automatic turret that looks like a brazier.</Miho_TurretGun_Flame.description>
+
+</LanguageData>
+

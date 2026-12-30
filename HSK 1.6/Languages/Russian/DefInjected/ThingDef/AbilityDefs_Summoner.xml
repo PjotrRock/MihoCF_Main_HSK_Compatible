@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Spawn_Turret -->
+
+  <Miho_Turret_Flame.label>Копьё слабости</Miho_Turret_Flame.label>
+  <Miho_Turret_Flame.description>Автоматическая турель, которая ослабляет врагов.</Miho_Turret_Flame.description>
+
+  <Miho_TurretGun_Flame.label>Копьё</Miho_TurretGun_Flame.label>
+  <Miho_TurretGun_Flame.description>.</Miho_TurretGun_Flame.description>
+
+
+</LanguageData>

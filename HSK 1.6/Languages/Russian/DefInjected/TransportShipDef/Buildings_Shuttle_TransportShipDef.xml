@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- Odyssey\Defs\Buildings_Shuttle.xml -->
+	
+	<!-- EN: Miho cruise ornithopter -->
+	<Miho_Shuttle.label>Крейсерский орнитоптер Михо</Miho_Shuttle.label>
+	
+	<!-- EN: Miho cruise ornithopter (civilian) -->
+	<Miho_Shuttle_Civ.label>Гражданский орнитоптер Михо</Miho_Shuttle_Civ.label>
+</LanguageData>

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Sapsal.jobString>Создаёт механоида.</Miho_Mech_Sapsal.jobString>
+  <Miho_Mech_Sapsal.label>Создать многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.label>
+  <Miho_Mech_Sapsal.description>Создание многоногого лёгкого танка (разведывательного).</Miho_Mech_Sapsal.description>
+
+  <Miho_Mech_SapsalPsy.jobString>Создаёт механоида.</Miho_Mech_SapsalPsy.jobString>
+  <Miho_Mech_SapsalPsy.label>Создать многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.label>
+  <Miho_Mech_SapsalPsy.description>Создание многоногого лёгкого танка (пси-поддержка).</Miho_Mech_SapsalPsy.description>
+
+
+</LanguageData>

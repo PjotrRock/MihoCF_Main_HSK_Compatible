@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\FactionDefs\Factions_Miho_Player.xml -->
+	<!-- EN: 미호 마법사 -->
+	<Miho_PlayerColony.label>Колдуны Михо</Miho_PlayerColony.label>
+	<!-- EN: Your own Miho Settlement. -->
+	<Miho_PlayerColony.description>Ваше собственное поселение Михо.</Miho_PlayerColony.description>
+	<!-- EN: colonist -->
+	<Miho_PlayerColony.pawnSingular>колонист</Miho_PlayerColony.pawnSingular>
+	<!-- EN: colonists -->
+	<Miho_PlayerColony.pawnsPlural>колонисты</Miho_PlayerColony.pawnsPlural>
+	<!-- EN: лидер -->
+	<Miho_PlayerColony.leaderTitle>лидер</Miho_PlayerColony.leaderTitle>
+	
+	<!-- EN: 미호 개척단 -->
+	<Miho_PlayerColonyNonMagic.label>Поселенцы Михо</Miho_PlayerColonyNonMagic.label>
+	<!-- EN: Your own Miho Settlement. -->
+	<Miho_PlayerColonyNonMagic.description>Ваше собственное поселение Михо.</Miho_PlayerColonyNonMagic.description>
+	<!-- EN: colonist -->
+	<Miho_PlayerColonyNonMagic.pawnSingular>колонист</Miho_PlayerColonyNonMagic.pawnSingular>
+	<!-- EN: colonists -->
+	<Miho_PlayerColonyNonMagic.pawnsPlural>колонисты</Miho_PlayerColonyNonMagic.pawnsPlural>
+	<!-- EN: лидер -->
+	<Miho_PlayerColonyNonMagic.leaderTitle>лидер</Miho_PlayerColonyNonMagic.leaderTitle>
+</LanguageData>

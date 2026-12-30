@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_GravshipCrew.messageDefendersAttacking>{0} из фракции {1} атакуют ваш {2}.</Miho_GravshipCrew.messageDefendersAttacking>
+  <Miho_GravshipCrew.label>Исследователь Михо</Miho_GravshipCrew.label>
+  <Miho_GravshipCrew.description>Ваш собственный гравилёт Михо.</Miho_GravshipCrew.description>
+  <Miho_GravshipCrew.pawnSingular>поселенец</Miho_GravshipCrew.pawnSingular>
+  <Miho_GravshipCrew.pawnsPlural>поселенцы</Miho_GravshipCrew.pawnsPlural>
+  <Miho_GravshipCrew.leaderTitle>лидер</Miho_GravshipCrew.leaderTitle>
+
+</LanguageData>

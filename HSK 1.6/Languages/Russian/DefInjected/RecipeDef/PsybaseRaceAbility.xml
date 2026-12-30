@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Install_Miho_Butterfly_Port_One.label>Взлом: Призыв роя бабочек-лезвий (Порт 1)</Install_Miho_Butterfly_Port_One.label>
+  <Install_Miho_Butterfly_Port_One.description>Установить хакерский порт.</Install_Miho_Butterfly_Port_One.description>
+  <Install_Miho_Butterfly_Port_One.jobString>Устанавливает хакерский порт.</Install_Miho_Butterfly_Port_One.jobString>
+
+  <Install_Miho_Butterfly_Port_Two.label>Взлом: Призыв роя бабочек-лезвий (Порт 2)</Install_Miho_Butterfly_Port_Two.label>
+  <Install_Miho_Butterfly_Port_Two.description>Установить хакерский порт.</Install_Miho_Butterfly_Port_Two.description>
+  <Install_Miho_Butterfly_Port_Two.jobString>Устанавливает хакерский порт.</Install_Miho_Butterfly_Port_Two.jobString>
+
+  <Install_Miho_Butterfly_Port_Three.label>Взлом: Призыв роя бабочек-лезвий (Порт 3)</Install_Miho_Butterfly_Port_Three.label>
+  <Install_Miho_Butterfly_Port_Three.description>Установить хакерский порт.</Install_Miho_Butterfly_Port_Three.description>
+  <Install_Miho_Butterfly_Port_Three.jobString>Устанавливает хакерский порт.</Install_Miho_Butterfly_Port_Three.jobString>
+
+  <Install_Miho_Butterfly_Port_Four.label>Взлом: Призыв роя бабочек-лезвий (Порт 4)</Install_Miho_Butterfly_Port_Four.label>
+  <Install_Miho_Butterfly_Port_Four.description>Установить хакерский порт.</Install_Miho_Butterfly_Port_Four.description>
+  <Install_Miho_Butterfly_Port_Four.jobString>Устанавливает хакерский порт.</Install_Miho_Butterfly_Port_Four.jobString>
+
+
+</LanguageData>

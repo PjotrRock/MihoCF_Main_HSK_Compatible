@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\MemeDefs\Memes_Miho.xml -->
+	
+	<!-- Имена божеств -->
+	<NamerDeityMiho.rulePack.rulesStrings>
+		<li>r_deityName(p=3)-&gt;Сияние</li>
+		<li>r_deityName(p=3)-&gt;Звезда</li>
+		<li>r_deityName-&gt;Солнце</li>
+		<li>r_deityName-&gt;Звезда</li>
+		<li>r_deityName-&gt;Светило</li>
+		<li>r_deityName-&gt;Синее Солнце</li>
+		<li>r_deityName-&gt;Красное Солнце</li>
+		<li>r_deityName-&gt;Жёлтое Солнце</li>
+		<li>r_deityName-&gt;Синяя Звезда</li>
+		<li>r_deityName-&gt;Красная Звезда</li>
+		<li>r_deityName-&gt;Жёлтая Звезда</li>
+	</NamerDeityMiho.rulePack.rulesStrings>
+	
+	<!-- Описания божеств -->
+	<DietyTypeMakerMiho.rulePack.rulesStrings>
+		<li>r_deityType-&gt;Создатель [all]</li>
+		<li>r_deityType-&gt;[adj] бог</li>
+		<li>all-&gt;Лис</li>
+		<li>all-&gt;мудрых псовых</li>
+		<li>adj-&gt;Сияющий</li>
+		<li>adj-&gt;Трансцендентный</li>
+		<li>adj-&gt;Лучезарный</li>
+	</DietyTypeMakerMiho.rulePack.rulesStrings>
+</LanguageData>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\Race_Miho.xml -->
+	<!-- EN: Left Punch -->
+	<Alien_Miho.tools.0.label>левый кулак</Alien_Miho.tools.0.label>
+	<!-- EN: Right Punch -->
+	<Alien_Miho.tools.1.label>правый кулак</Alien_Miho.tools.1.label>
+	<!-- EN: teeth -->
+	<Alien_Miho.tools.2.label>зубы</Alien_Miho.tools.2.label>
+	<!-- EN: Left Punch -->
+	<Alien_Miho.tools.3.label>левый кулак</Alien_Miho.tools.3.label>
+	<!-- EN: Right Punch -->
+	<Alien_Miho.tools.4.label>правый кулак</Alien_Miho.tools.4.label>
+	<!-- EN: teeth -->
+	<Alien_Miho.tools.5.label>зубы</Alien_Miho.tools.5.label>
+	<!-- EN: 미호 -->
+	<Alien_Miho.label>Михо</Alien_Miho.label>
+	<!-- EN: 오디너리를 비롯한 많은 미호 종들의 공통조상은 인간이 아니라 붉은 여우로 추정됩니다. 당연히 자연 진화는 아니고 초월적인 무언가에 의해 지성화(Uplift) 당한걸로 추정됩니다. 인간처럼 생겼지만 인간이 아니라는 이야기 입니다. 그들의 몸에는 체내 메카나이트와 연동되는 일조량에 따라 초능력의 강도가 정해지는 안개꽃 기관이 있습니다. 이 기관덕에 여우들은 태양과 에너지를 숭상합니다. -->
+	<Alien_Miho.description>Считается, что общий предок многих видов Михо — не человек, а рыжая лисица. Разумеется, это не результат естественной эволюции; предполагается, что они были возвышены (получили разум) некой трансцендентной силой. Они выглядят как люди, но ими не являются. В их телах есть особый орган, связанный с внутренними механитами, сила которого зависит от количества получаемого солнечного света. Благодаря этому органу Михо поклоняются солнцу и энергии.</Alien_Miho.description>
+	<!-- EN: mask -->
+	<Alien_Miho.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>маска</Alien_Miho.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>
+	<!-- EN: skin -->
+	<Alien_Miho.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>кожа</Alien_Miho.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>
+	<!-- EN: left ear -->
+	<Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.6.conditions.BodyPart.bodyPartLabel>левое ухо</Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.6.conditions.BodyPart.bodyPartLabel>
+	<!-- EN: left ear -->
+	<Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.7.conditions.BodyPart.bodyPartLabel>левое ухо</Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.7.conditions.BodyPart.bodyPartLabel>
+	<!-- EN: right ear -->
+	<Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.8.conditions.BodyPart.bodyPartLabel>правое ухо</Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.8.conditions.BodyPart.bodyPartLabel>
+	<!-- EN: right ear -->
+	<Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.9.conditions.BodyPart.bodyPartLabel>правое ухо</Alien_MiRace.alienRace.generalSettings.alienPartGenerator.bodyAddons.9.conditions.BodyPart.bodyPartLabel>
+</LanguageData>

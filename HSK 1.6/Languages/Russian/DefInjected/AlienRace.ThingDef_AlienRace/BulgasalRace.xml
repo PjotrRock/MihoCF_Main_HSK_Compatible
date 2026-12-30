@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Alien_Miho_Mech_Bulgasal.label>Тяжёлый четвероногий дрон «Булгасал»</Alien_Miho_Mech_Bulgasal.label>
+  <Alien_Miho_Mech_Bulgasal.description>Боевой четвероногий механоид «Булгасал» от Miho Heavy Industries. Он с лёгкостью передвигается по пересечённой местности, за что его везде и любят.</Alien_Miho_Mech_Bulgasal.description>
+  <Alien_Miho_Mech_Bulgasal.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>skin</Alien_Miho_Mech_Bulgasal.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>
+  <Alien_Miho_Mech_Bulgasal.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>hair</Alien_Miho_Mech_Bulgasal.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>
+  <Alien_Miho_Mech_Bulgasal.tools.0.label>голова</Alien_Miho_Mech_Bulgasal.tools.0.label>
+
+
+</LanguageData>

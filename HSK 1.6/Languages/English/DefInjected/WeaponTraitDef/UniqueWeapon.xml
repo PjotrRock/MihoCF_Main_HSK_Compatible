@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_PlasmaRounds.label>Plasma Rounds</Miho_PlasmaRounds.label>
+	<Miho_PlasmaRounds.description>This weapon is fitted with plasma battery to fire high energy plasma rounds causing an explosion on impact.</Miho_PlasmaRounds.description>
+	<Miho_PlasmaRounds.traitAdjectives.0>sun's</Miho_PlasmaRounds.traitAdjectives.0>
+	<Miho_PlasmaRounds.traitAdjectives.1>hot</Miho_PlasmaRounds.traitAdjectives.1>
+	<Miho_PlasmaRounds.traitAdjectives.2>evaporating</Miho_PlasmaRounds.traitAdjectives.2>
+	
+	<Miho_FoxfireRounds.label>Mechanite-Arcane Rounds</Miho_FoxfireRounds.label>
+	<Miho_FoxfireRounds.description>This weapon fires mechanite bullets imbued with fox magic.</Miho_FoxfireRounds.description>
+	<Miho_FoxfireRounds.traitAdjectives.0>fox's</Miho_FoxfireRounds.traitAdjectives.0>
+	<Miho_FoxfireRounds.traitAdjectives.1>fairy's</Miho_FoxfireRounds.traitAdjectives.1>
+	<Miho_FoxfireRounds.traitAdjectives.2>magic</Miho_FoxfireRounds.traitAdjectives.2>
+	<Miho_FoxfireRounds.traitAdjectives.3>psychic</Miho_FoxfireRounds.traitAdjectives.3>
+
+	<Miho_UraniumRounds.label>Depleted Uranium Rounds</Miho_UraniumRounds.label>
+	<Miho_UraniumRounds.description>The ammunition of this weapon has been modified to fire depleted uranium rather than incendiary rounds.</Miho_UraniumRounds.description>
+	<Miho_UraniumRounds.traitAdjectives.0>physical</Miho_UraniumRounds.traitAdjectives.0>
+	<Miho_UraniumRounds.traitAdjectives.1>shock</Miho_UraniumRounds.traitAdjectives.1>
+	<Miho_UraniumRounds.traitAdjectives.2>physics</Miho_UraniumRounds.traitAdjectives.2>
+	
+	<Miho_APFSDSRounds.label>Stabilized Penetrator Rounds</Miho_APFSDSRounds.label>
+	<Miho_APFSDSRounds.description>The ammunition of this weapon has reduced physical impact force but gains overwhelming penetration power, range and long-range accuracy.</Miho_APFSDSRounds.description>
+	<Miho_APFSDSRounds.traitAdjectives.0>winged</Miho_APFSDSRounds.traitAdjectives.0>
+	<Miho_APFSDSRounds.traitAdjectives.1>penetrating</Miho_APFSDSRounds.traitAdjectives.1>
+	<Miho_APFSDSRounds.traitAdjectives.2>stable</Miho_APFSDSRounds.traitAdjectives.2>
+	<Miho_APFSDSRounds.traitAdjectives.3>long-range</Miho_APFSDSRounds.traitAdjectives.3>	
+	
+</LanguageData>

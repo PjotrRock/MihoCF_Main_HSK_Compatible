@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Sapsal.label>Многоногий лёгкий танк (разведывательный)</Miho_Mech_Sapsal.label>
+  <Miho_Mech_Sapsal.description>Многоногий лёгкий танк класса "Сапсаль", предназначенный для разведки, строительства укреплений и устранения опасных сред.</Miho_Mech_Sapsal.description>
+  <Miho_Mech_Sapsal.tools.0.label>передняя левая нога</Miho_Mech_Sapsal.tools.0.label>
+  <Miho_Mech_Sapsal.tools.1.label>передняя правая нога</Miho_Mech_Sapsal.tools.1.label>
+  <Miho_Mech_Sapsal.tools.2.label>лезвие</Miho_Mech_Sapsal.tools.2.label>
+
+  <Miho_Mech_SapsalPsy.label>Многоногий лёгкий танк (пси-поддержка)</Miho_Mech_SapsalPsy.label>
+  <Miho_Mech_SapsalPsy.description>Многоногий лёгкий танк класса "Сапсаль", предназначенный для разведки, строительства укреплений и устранения опасных сред.</Miho_Mech_SapsalPsy.description>
+  <Miho_Mech_SapsalPsy.tools.0.label>передняя левая нога</Miho_Mech_SapsalPsy.tools.0.label>
+  <Miho_Mech_SapsalPsy.tools.1.label>передняя правая нога</Miho_Mech_SapsalPsy.tools.1.label>
+  <Miho_Mech_SapsalPsy.tools.2.label>лезвие</Miho_Mech_SapsalPsy.tools.2.label>
+  
+  <Miho_MechWeapon_Machinegun.tools.0.label>ствол</Miho_MechWeapon_Machinegun.tools.0.label>
+  <Miho_MechWeapon_Machinegun.label>Тяжёлый пулемёт многоногого танка михо</Miho_MechWeapon_Machinegun.label>
+  <Miho_MechWeapon_Machinegun.description>Тяжёлый пулемёт для многоногого танка, использующий патроны калибра 7.7 мм.</Miho_MechWeapon_Machinegun.description>
+  <Miho_MechWeapon_Machinegun.verbs.0.label>ㅤ</Miho_MechWeapon_Machinegun.verbs.0.label>
+
+</LanguageData>

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- <ThingDef>
+    <defName>Miho_DummyWeapon_DO_NOT_SPAWN</defName>
+    <thingClass>ThingWithComps</thingClass>
+    <label>psychic abilities</label>
+    <description>Only here so that the battle log doesn't break when someone is hit by a psychic
+      ability.</description>
+  </ThingDef> -->
+
+  <Miho_Ability_StunTalisman.label>Оглушающий талисман</Miho_Ability_StunTalisman.label>
+  <Miho_Ability_StunTalisman.description>Бросает талисман, который на короткое время оглушает цель.</Miho_Ability_StunTalisman.description>
+
+  <Miho_Ability_Ensnare.label>Охотничья сеть</Miho_Ability_Ensnare.label>
+  <Miho_Ability_Ensnare.description>Устанавливает механитную ловушку. Если скорость передвижения попавшего в неё врага низка, он будет обездвижен.</Miho_Ability_Ensnare.description>
+
+  <Miho_Ability_Fireball_Small.label>Искры лисьего огня</Miho_Ability_Fireball_Small.label>
+  <Miho_Ability_Fireball_Small.description>Создаёт небольшой лисий огонь, обладающий достаточной разрушительной силой, чтобы убить человека. Хотя это скорее собирательство, чем призыв.</Miho_Ability_Fireball_Small.description>
+
+  <Miho_Ability_Fireball.label>Лисий огонь</Miho_Ability_Fireball.label>
+  <Miho_Ability_Fireball.description>Создаёт мощный и разрушительный лисий огонь. Более эффективен против строений, чем искры. Хотя это скорее собирательство, чем призыв.</Miho_Ability_Fireball.description>
+
+  <Miho_Ability_PredatoryGaze.label>Взгляд хищника</Miho_Ability_PredatoryGaze.label>
+  <Miho_Ability_PredatoryGaze.description>Лисы тоже хищники. Не стоит их недооценивать.</Miho_Ability_PredatoryGaze.description>
+
+
+</LanguageData>

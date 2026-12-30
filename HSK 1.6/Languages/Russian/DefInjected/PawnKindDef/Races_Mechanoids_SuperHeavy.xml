@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_CataphractRocket.label>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.label>
+  <Miho_Mech_CataphractRocket.labelPlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.labelPlural>
+  <Miho_Mech_CataphractRocket.lifeStages.0.label>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.lifeStages.0.label>
+  <Miho_Mech_CataphractRocket.lifeStages.0.labelPlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.lifeStages.0.labelPlural>
+  <Miho_Mech_CataphractRocket.lifeStages.0.labelMale>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.lifeStages.0.labelMale>
+  <Miho_Mech_CataphractRocket.lifeStages.0.labelMalePlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.lifeStages.0.labelMalePlural>
+  <Miho_Mech_CataphractRocket.lifeStages.0.labelFemale>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.lifeStages.0.labelFemale>
+  <Miho_Mech_CataphractRocket.lifeStages.0.labelFemalePlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_CataphractRocket.lifeStages.1.label>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.lifeStages.1.label>
+  <Miho_Mech_CataphractRocket.lifeStages.1.labelPlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.lifeStages.1.labelPlural>
+  <Miho_Mech_CataphractRocket.lifeStages.1.labelMale>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.lifeStages.1.labelMale>
+  <Miho_Mech_CataphractRocket.lifeStages.1.labelMalePlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.lifeStages.1.labelMalePlural>
+  <Miho_Mech_CataphractRocket.lifeStages.1.labelFemale>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.lifeStages.1.labelFemale>
+  <Miho_Mech_CataphractRocket.lifeStages.1.labelFemalePlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_CataphractRocket.labelMale>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.labelMale>
+  <Miho_Mech_CataphractRocket.labelMalePlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.labelMalePlural>
+  <Miho_Mech_CataphractRocket.labelFemale>многоногий инженерный танк (термобарический)</Miho_Mech_CataphractRocket.labelFemale>
+  <Miho_Mech_CataphractRocket.labelFemalePlural>многоногие инженерные танки (термобарические)</Miho_Mech_CataphractRocket.labelFemalePlural>
+
+  <Miho_Mech_CataphractCluRocket.label>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.label>
+  <Miho_Mech_CataphractCluRocket.labelPlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.labelPlural>
+  <Miho_Mech_CataphractCluRocket.lifeStages.0.label>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.lifeStages.0.label>
+  <Miho_Mech_CataphractCluRocket.lifeStages.0.labelPlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.lifeStages.0.labelPlural>
+  <Miho_Mech_CataphractCluRocket.lifeStages.0.labelMale>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.lifeStages.0.labelMale>
+  <Miho_Mech_CataphractCluRocket.lifeStages.0.labelMalePlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.lifeStages.0.labelMalePlural>
+  <Miho_Mech_CataphractCluRocket.lifeStages.0.labelFemale>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.lifeStages.0.labelFemale>
+  <Miho_Mech_CataphractCluRocket.lifeStages.0.labelFemalePlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.lifeStages.0.labelFemalePlural>
+  <Miho_Mech_CataphractCluRocket.lifeStages.1.label>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.lifeStages.1.label>
+  <Miho_Mech_CataphractCluRocket.lifeStages.1.labelPlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.lifeStages.1.labelPlural>
+  <Miho_Mech_CataphractCluRocket.lifeStages.1.labelMale>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.lifeStages.1.labelMale>
+  <Miho_Mech_CataphractCluRocket.lifeStages.1.labelMalePlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.lifeStages.1.labelMalePlural>
+  <Miho_Mech_CataphractCluRocket.lifeStages.1.labelFemale>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.lifeStages.1.labelFemale>
+  <Miho_Mech_CataphractCluRocket.lifeStages.1.labelFemalePlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.lifeStages.1.labelFemalePlural>
+  <Miho_Mech_CataphractCluRocket.labelMale>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.labelMale>
+  <Miho_Mech_CataphractCluRocket.labelMalePlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.labelMalePlural>
+  <Miho_Mech_CataphractCluRocket.labelFemale>многоногий инженерный танк (кассетный)</Miho_Mech_CataphractCluRocket.labelFemale>
+  <Miho_Mech_CataphractCluRocket.labelFemalePlural>многоногие инженерные танки (кассетные)</Miho_Mech_CataphractCluRocket.labelFemalePlural>
+
+
+</LanguageData>

@@ -1,0 +1,28 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+	<Miho_PsychicAmplifier_Box.label>Psychic Amplifier Supply Crate</Miho_PsychicAmplifier_Box.label>
+	<Miho_PsychicAmplifier_Box.description>This is a supply crate containing a psychic amplifier.</Miho_PsychicAmplifier_Box.description>
+	
+	<Miho_PositiveFlower_Juice_Box.label>Solar Juice Supply Crate (5)</Miho_PositiveFlower_Juice_Box.label>
+	<Miho_PositiveFlower_Juice_Box.description>This supply crate contains 5 Solar Juice.</Miho_PositiveFlower_Juice_Box.description>
+	
+	<Miho_HeavyMechCore_Box.label>Miho Large Mechanite Core Supply Crate</Miho_HeavyMechCore_Box.label>
+	<Miho_HeavyMechCore_Box.description>This is a supply crate containing a Miho Large Mechanite Core.</Miho_HeavyMechCore_Box.description>
+
+	<Miho_InariZushi_Box.label>Miho Yubu Sushi Supply Crate (20)</Miho_InariZushi_Box.label>
+	<Miho_InariZushi_Box.description>This is a supply crate containing 20 Miho Yubu Sushi.</Miho_InariZushi_Box.description>
+
+	<Miho_PositiveFlower_Pipe_Box.label>Miho Solar Pipe Supply Crate (25)</Miho_PositiveFlower_Pipe_Box.label>
+	<Miho_PositiveFlower_Pipe_Box.description>This is a supply crate containing 25 Miho Solar Pipes.</Miho_PositiveFlower_Pipe_Box.description>
+	
+	<Miho_RawPosFlower_Dust_Box.label>Miho Solar Powder Supply Crate (500)</Miho_RawPosFlower_Dust_Box.label>
+	<Miho_RawPosFlower_Dust_Box.description>This is a supply crate containing 500 Miho Solar Powder.</Miho_RawPosFlower_Dust_Box.description>
+	
+	<Miho_Silver_Box.label>Miho Silver Supply Crate (200)</Miho_Silver_Box.label>
+	<Miho_Silver_Box.description>This is a supply crate containing 200 silver.</Miho_Silver_Box.description>
+	
+	<Miho_ExoticMatter_Box.label>Miho Exotic Matter Supply Crate (10)</Miho_ExoticMatter_Box.label>
+	<Miho_ExoticMatter_Box.description>This is a supply crate containing 10 Exotic Matter.</Miho_ExoticMatter_Box.description>
+
+</LanguageData>

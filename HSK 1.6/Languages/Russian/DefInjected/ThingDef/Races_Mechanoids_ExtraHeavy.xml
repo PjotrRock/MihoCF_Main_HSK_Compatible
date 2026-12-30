@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_Bulgasal.label>Многоногий тяжёлый танк</Miho_Mech_Bulgasal.label>
+  <Miho_Mech_Bulgasal.description>Многоногий тяжёлый танк класса "Пульгасаль", используемый в бою.</Miho_Mech_Bulgasal.description>
+  <Miho_Mech_Bulgasal.tools.0.label>передняя левая нога</Miho_Mech_Bulgasal.tools.0.label>
+  <Miho_Mech_Bulgasal.tools.1.label>передняя правая нога</Miho_Mech_Bulgasal.tools.1.label>
+
+  <Miho_Mech_BulgasalSiege.label>Многоногий тяжёлый танк</Miho_Mech_BulgasalSiege.label>
+  <Miho_Mech_BulgasalSiege.description>Многоногий тяжёлый танк класса "Пульгасаль", используемый в бою.</Miho_Mech_BulgasalSiege.description>
+  <Miho_Mech_BulgasalSiege.tools.0.label>передняя левая нога</Miho_Mech_BulgasalSiege.tools.0.label>
+  <Miho_Mech_BulgasalSiege.tools.1.label>передняя правая нога</Miho_Mech_BulgasalSiege.tools.1.label>
+
+  <Miho_Mech_BulgasalGrenade.label>Многоногий тяжёлый танк (шрапнельный)</Miho_Mech_BulgasalGrenade.label>
+  <Miho_Mech_BulgasalGrenade.description>Многоногий тяжёлый танк класса "Пульгасаль", используемый в бою.</Miho_Mech_BulgasalGrenade.description>
+  <Miho_Mech_BulgasalGrenade.tools.0.label>передняя левая нога</Miho_Mech_BulgasalGrenade.tools.0.label>
+  <Miho_Mech_BulgasalGrenade.tools.1.label>передняя правая нога</Miho_Mech_BulgasalGrenade.tools.1.label>
+  
+  <Miho_MechWeapon_Heavygun.tools.0.label>ствол</Miho_MechWeapon_Heavygun.tools.0.label>
+  <Miho_MechWeapon_Heavygun.label>Противотанковая пушка многоногого танка михо</Miho_MechWeapon_Heavygun.label>
+  <Miho_MechWeapon_Heavygun.description>Турель, оснащённая скорострельной 40-мм пушкой с высокой пробиваемостью. Может показаться маленькой, но для миров Пограничья это избыточная огневая мощь.</Miho_MechWeapon_Heavygun.description>
+  <Miho_MechWeapon_Heavygun.verbs.0.label>ㅤ</Miho_MechWeapon_Heavygun.verbs.0.label>
+
+  <Miho_MechWeapon_Heavygun_Proj.label>снаряд</Miho_MechWeapon_Heavygun_Proj.label>
+
+  <Miho_MechWeapon_PlasmaHowitzer.tools.0.label>ствол</Miho_MechWeapon_PlasmaHowitzer.tools.0.label>  
+  <Miho_MechWeapon_PlasmaHowitzer.label>Плазменная гаубица многоногого танка михо</Miho_MechWeapon_PlasmaHowitzer.label>
+  <Miho_MechWeapon_PlasmaHowitzer.description>Осадная гаубица, стреляющая 80-мм плазменными снарядами. Процесс охлаждения долгий, но огневая мощь соответствует ожиданиям.</Miho_MechWeapon_PlasmaHowitzer.description>
+  <Miho_MechWeapon_PlasmaHowitzer.verbs.0.label>  </Miho_MechWeapon_PlasmaHowitzer.verbs.0.label>
+
+  <Miho_MechWeapon_PlasmaHowitzer_Proj.label>плазма</Miho_MechWeapon_PlasmaHowitzer_Proj.label>
+  <Miho_MechWeapon_PlasmaHowitzer_ProjSub.label>плазма</Miho_MechWeapon_PlasmaHowitzer_ProjSub.label>
+
+  <Miho_MechWeapon_Heavygrenade.tools.0.label>ствол</Miho_MechWeapon_Heavygrenade.tools.0.label>
+  <Miho_MechWeapon_Heavygrenade.comps.CompEquippableAbilityReloadable.chargeNoun>заряды снарядов</Miho_MechWeapon_Heavygrenade.comps.CompEquippableAbilityReloadable.chargeNoun>
+  <Miho_MechWeapon_Heavygrenade.comps.CompEquippableAbilityReloadable.cooldownGerund>на перезарядке</Miho_MechWeapon_Heavygrenade.comps.CompEquippableAbilityReloadable.cooldownGerund>
+  <Miho_MechWeapon_Heavygrenade.label>Гранатомёт многоногого танка михо</Miho_MechWeapon_Heavygrenade.label>
+  <Miho_MechWeapon_Heavygrenade.description>Турель, оснащённая 40-мм гранатомётом. Выстреливая шрапнель, он может нанести смертельный урон неразвитым армиям.</Miho_MechWeapon_Heavygrenade.description>
+  <Miho_MechWeapon_Heavygrenade.verbs.0.label>ㅤ</Miho_MechWeapon_Heavygrenade.verbs.0.label>
+
+  <Miho_MechWeapon_Heavygrenade_Proj.label>шрапнель</Miho_MechWeapon_Heavygrenade_Proj.label>
+  <Miho_MechSmoke_Proj.label>снаряд дымового гранатомёта</Miho_MechSmoke_Proj.label>
+  <Miho_MechSmokeGrenade_Proj.label>снаряд дымового гранатомёта</Miho_MechSmokeGrenade_Proj.label>
+  <Miho_MechThermobaricGrenade_Proj.label>термобарический снаряд</Miho_MechThermobaricGrenade_Proj.label>
+  <Miho_MechPlasmaSpray_Proj.label>плазма</Miho_MechPlasmaSpray_Proj.label>
+
+  <Miho_MechWeapon_MachinegunTurret.label>Спаренный пулемёт многоногого танка михо</Miho_MechWeapon_MachinegunTurret.label>
+  <Miho_MechWeapon_MachinegunTurret.description>Спаренный пулемёт для многоногого танка, использующий патроны калибра 6.5 мм.</Miho_MechWeapon_MachinegunTurret.description>
+  <Miho_MechWeapon_MachinegunTurret.verbs.0.label>ㅤ</Miho_MechWeapon_MachinegunTurret.verbs.0.label>
+
+
+</LanguageData>

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Ability_Repair -->
+
+  <Miho_Ability_Repair.label>Полевой ремонт</Miho_Ability_Repair.label>
+  <Miho_Ability_Repair.description>Мгновенно ремонтирует механоидов без каких-либо штрафов.</Miho_Ability_Repair.description>
+
+
+  <!-- Miho_Ability_Armor -->
+
+  <Miho_Ability_Armor.label>Механитная закалённая броня</Miho_Ability_Armor.label>
+  <Miho_Ability_Armor.description>Закаляет механиты внутри дрона, обеспечивая дополнительную защиту.</Miho_Ability_Armor.description>
+
+
+  <!-- Miho_Ability_Accuracy -->
+
+  <Miho_Ability_Accuracy.label>Голографическая баллистика</Miho_Ability_Accuracy.label>
+  <Miho_Ability_Accuracy.description>Внедряет трёхмерные баллистические инстинкты, что позволяет достичь более высокой точности стрельбы.</Miho_Ability_Accuracy.description>
+
+
+  <!-- Miho_Ability_Overclock -->
+
+  <Miho_Ability_Overclock.label>Разгон</Miho_Ability_Overclock.label>
+  <Miho_Ability_Overclock.description>"Невероятная мощь!" Улучшает сознание механоида.</Miho_Ability_Overclock.description>
+
+
+  <!-- Miho_Ability_BulletHell -->
+
+  <Miho_Ability_BulletHell.label>Адский шквал</Miho_Ability_BulletHell.label>
+  <Miho_Ability_BulletHell.description>Резко увеличивает скорость перезарядки, позволяя создать плотную стену огня.</Miho_Ability_BulletHell.description>
+
+
+  <!-- Miho_Ability_HackingSlow -->
+
+  <Miho_Ability_HackingSlow.label>Нейровзлом (Пожирание сознания)</Miho_Ability_HackingSlow.label>
+  <Miho_Ability_HackingSlow.description>Разъедает сознание искусственного интеллекта, снижая его общий уровень.</Miho_Ability_HackingSlow.description>
+
+
+  <!-- Miho_Ability_HackingKill -->
+
+  <Miho_Ability_HackingKill.label>Нейровзлом (Взрыв от перегрева)</Miho_Ability_HackingKill.label>
+  <Miho_Ability_HackingKill.description>Ускоряет тепловыделение механоида, расплавляя его внутренние схемы.</Miho_Ability_HackingKill.description>
+
+
+  <!-- Miho_Ability_SpawnGenerator -->
+
+  <Miho_Ability_SpawnGenerator.label>Призыв полевого термоядерного реактора</Miho_Ability_SpawnGenerator.label>
+  <Miho_Ability_SpawnGenerator.description>Призывает реактор холодного синтеза, который обеспечивает огромное количество энергии, но работает всего один день.</Miho_Ability_SpawnGenerator.description>
+
+
+</LanguageData>

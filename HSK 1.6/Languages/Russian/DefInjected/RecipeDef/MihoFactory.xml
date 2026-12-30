@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Pipe.label>Производство сигарет из солнечного цветка</Miho_Pipe.label>
+  <Miho_Pipe.description>Произвести сигареты из солнечного цветка.</Miho_Pipe.description>
+  <Miho_Pipe.jobString>Производит сигареты из солнечного цветка.</Miho_Pipe.jobString>
+
+  <Miho_FlowertoHiveFac.label>Производство отражающего механит-роя x4</Miho_FlowertoHiveFac.label>
+  <Miho_FlowertoHiveFac.description>Произвести отражающий механит-рой.</Miho_FlowertoHiveFac.description>
+  <Miho_FlowertoHiveFac.jobString>Производит отражающий механит-рой.</Miho_FlowertoHiveFac.jobString>
+
+  <Miho_FlowertoHiveTwoFac.label>Производство отражающего механит-роя</Miho_FlowertoHiveTwoFac.label>
+  <Miho_FlowertoHiveTwoFac.description>Произвести отражающий механит-рой.</Miho_FlowertoHiveTwoFac.description>
+  <Miho_FlowertoHiveTwoFac.jobString>Производит отражающий механит-рой.</Miho_FlowertoHiveTwoFac.jobString>
+
+  <Miho_DroneLegFac.label>Производство ног для дрона</Miho_DroneLegFac.label>
+  <Miho_DroneLegFac.description>Произвести ноги для дрона.</Miho_DroneLegFac.description>
+  <Miho_DroneLegFac.jobString>Производит ноги для дрона.</Miho_DroneLegFac.jobString>
+
+  <Miho_DroneChassisFac.label>Производство шасси для дрона</Miho_DroneChassisFac.label>
+  <Miho_DroneChassisFac.description>Произвести шасси для дрона.</Miho_DroneChassisFac.description>
+  <Miho_DroneChassisFac.jobString>Производит шасси для дрона.</Miho_DroneChassisFac.jobString>
+
+  <Miho_DroneArmorFac.label>Производство бронепластин для дрона</Miho_DroneArmorFac.label>
+  <Miho_DroneArmorFac.description>Произвести бронепластины для дрона.</Miho_DroneArmorFac.description>
+  <Miho_DroneArmorFac.jobString>Производит бронепластины для дрона.</Miho_DroneArmorFac.jobString>
+
+  <Miho_PsychicAmpFac.label>Производство пси-усилителя</Miho_PsychicAmpFac.label>
+  <Miho_PsychicAmpFac.description>Произвести пси-усилитель.</Miho_PsychicAmpFac.description>
+  <Miho_PsychicAmpFac.jobString>Производит пси-усилитель.</Miho_PsychicAmpFac.jobString>
+
+  <Miho_PsychicButterflyPortFac.label>Производство хакерского порта: Призыв роя бабочек-лезвий</Miho_PsychicButterflyPortFac.label>
+  <Miho_PsychicButterflyPortFac.description>Произвести хакерский порт.</Miho_PsychicButterflyPortFac.description>
+  <Miho_PsychicButterflyPortFac.jobString>Производит хакерский порт.</Miho_PsychicButterflyPortFac.jobString>
+
+  <Miho_PsychicHealPortFac.label>Производство хакерского порта: Исцеляющее касание</Miho_PsychicHealPortFac.label>
+  <Miho_PsychicHealPortFac.description>Произвести хакерский порт.</Miho_PsychicHealPortFac.description>
+  <Miho_PsychicHealPortFac.jobString>Производит хакерский порт.</Miho_PsychicHealPortFac.jobString>
+
+  <Miho_PsychicRepairPortFac.label>Производство хакерского порта: Полевой ремонт</Miho_PsychicRepairPortFac.label>
+  <Miho_PsychicRepairPortFac.description>Произвести хакерский порт.</Miho_PsychicRepairPortFac.description>
+  <Miho_PsychicRepairPortFac.jobString>Производит хакерский порт.</Miho_PsychicRepairPortFac.jobString>
+
+
+</LanguageData>

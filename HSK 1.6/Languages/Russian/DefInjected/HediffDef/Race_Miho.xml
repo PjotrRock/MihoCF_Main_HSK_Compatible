@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Tail_Hediff.label>Хвост</Miho_Tail_Hediff.label>
+  <Miho_Tail_Hediff.description>Хвост</Miho_Tail_Hediff.description>
+  <Miho_Tail_Hediff.stages.0.label>a</Miho_Tail_Hediff.stages.0.label>
+  <Miho_Tail_Hediff.stages.1.label>b</Miho_Tail_Hediff.stages.1.label>
+  <Miho_Tail_Hediff.stages.2.label>c</Miho_Tail_Hediff.stages.2.label>
+
+  <Miho_Hidden_Hediff.label>Скрыто</Miho_Hidden_Hediff.label>
+  <Miho_Hidden_Hediff.description>Скрыто</Miho_Hidden_Hediff.description>
+
+  <Miho_Ear_Hediff.label>Большие уши</Miho_Ear_Hediff.label>
+  <Miho_Ear_Hediff.description>Большие уши</Miho_Ear_Hediff.description>
+
+  <Miho_DontShootMe_Hediff.label>Не стреляй, чёрт побери!</Miho_DontShootMe_Hediff.label>
+  <Miho_DontShootMe_Hediff.description>Не стреляй, чёрт побери!</Miho_DontShootMe_Hediff.description>
+  <Miho_DontShootMe_Hediff.stages.0.label>a</Miho_DontShootMe_Hediff.stages.0.label>
+
+
+</LanguageData>

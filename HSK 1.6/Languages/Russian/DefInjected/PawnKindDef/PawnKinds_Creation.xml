@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Miho_Butterfly -->
+
+  <Miho_Butterfly.label>клинкокрыл</Miho_Butterfly.label>
+  <Miho_Butterfly.labelPlural>клинкокрылы</Miho_Butterfly.labelPlural>
+  <Miho_Butterfly.lifeStages.0.label>клинкокрыл</Miho_Butterfly.lifeStages.0.label>
+  <Miho_Butterfly.lifeStages.0.labelPlural>клинкокрылы</Miho_Butterfly.lifeStages.0.labelPlural>
+  <Miho_Butterfly.lifeStages.0.labelMale>клинкокрыл</Miho_Butterfly.lifeStages.0.labelMale>
+  <Miho_Butterfly.lifeStages.0.labelMalePlural>клинкокрылы</Miho_Butterfly.lifeStages.0.labelMalePlural>
+  <Miho_Butterfly.lifeStages.0.labelFemale>клинкокрыл</Miho_Butterfly.lifeStages.0.labelFemale>
+  <Miho_Butterfly.lifeStages.0.labelFemalePlural>клинкокрылы</Miho_Butterfly.lifeStages.0.labelFemalePlural>
+  <Miho_Butterfly.lifeStages.1.label>клинкокрыл</Miho_Butterfly.lifeStages.1.label>
+  <Miho_Butterfly.lifeStages.1.labelPlural>клинкокрылы</Miho_Butterfly.lifeStages.1.labelPlural>
+  <Miho_Butterfly.lifeStages.1.labelMale>клинкокрыл</Miho_Butterfly.lifeStages.1.labelMale>
+  <Miho_Butterfly.lifeStages.1.labelMalePlural>клинкокрылы</Miho_Butterfly.lifeStages.1.labelMalePlural>
+  <Miho_Butterfly.lifeStages.1.labelFemale>клинкокрыл</Miho_Butterfly.lifeStages.1.labelFemale>
+  <Miho_Butterfly.lifeStages.1.labelFemalePlural>клинкокрылы</Miho_Butterfly.lifeStages.1.labelFemalePlural>
+  <Miho_Butterfly.lifeStages.2.label>клинкокрыл</Miho_Butterfly.lifeStages.2.label>
+  <Miho_Butterfly.lifeStages.2.labelPlural>клинкокрылы</Miho_Butterfly.lifeStages.2.labelPlural>
+  <Miho_Butterfly.lifeStages.2.labelMale>клинкокрыл</Miho_Butterfly.lifeStages.2.labelMale>
+  <Miho_Butterfly.lifeStages.2.labelMalePlural>клинкокрылы</Miho_Butterfly.lifeStages.2.labelMalePlural>
+  <Miho_Butterfly.lifeStages.2.labelFemale>клинкокрыл</Miho_Butterfly.lifeStages.2.labelFemale>
+  <Miho_Butterfly.lifeStages.2.labelFemalePlural>клинкокрылы</Miho_Butterfly.lifeStages.2.labelFemalePlural>
+  <Miho_Butterfly.labelMale>клинкокрыл</Miho_Butterfly.labelMale>
+  <Miho_Butterfly.labelMalePlural>клинкокрылы</Miho_Butterfly.labelMalePlural>
+  <Miho_Butterfly.labelFemale>клинкокрыл</Miho_Butterfly.labelFemale>
+  <Miho_Butterfly.labelFemalePlural>клинкокрылы</Miho_Butterfly.labelFemalePlural>
+
+
+  <!-- Miho_Hawk -->
+
+  <Miho_Hawk.label>охотничий ястреб</Miho_Hawk.label>
+  <Miho_Hawk.labelPlural>охотничьи ястребы</Miho_Hawk.labelPlural>
+  <Miho_Hawk.lifeStages.0.label>охотничий ястреб</Miho_Hawk.lifeStages.0.label>
+  <Miho_Hawk.lifeStages.0.labelPlural>охотничьи ястребы</Miho_Hawk.lifeStages.0.labelPlural>
+  <Miho_Hawk.lifeStages.0.labelMale>охотничий ястреб</Miho_Hawk.lifeStages.0.labelMale>
+  <Miho_Hawk.lifeStages.0.labelMalePlural>охотничьи ястребы</Miho_Hawk.lifeStages.0.labelMalePlural>
+  <Miho_Hawk.lifeStages.0.labelFemale>охотничий ястреб</Miho_Hawk.lifeStages.0.labelFemale>
+  <Miho_Hawk.lifeStages.0.labelFemalePlural>охотничьи ястребы</Miho_Hawk.lifeStages.0.labelFemalePlural>
+  <Miho_Hawk.lifeStages.1.label>охотничий ястреб</Miho_Hawk.lifeStages.1.label>
+  <Miho_Hawk.lifeStages.1.labelPlural>охотничьи ястребы</Miho_Hawk.lifeStages.1.labelPlural>
+  <Miho_Hawk.lifeStages.1.labelMale>охотничий ястреб</Miho_Hawk.lifeStages.1.labelMale>
+  <Miho_Hawk.lifeStages.1.labelMalePlural>охотничьи ястребы</Miho_Hawk.lifeStages.1.labelMalePlural>
+  <Miho_Hawk.lifeStages.1.labelFemale>охотничий ястреб</Miho_Hawk.lifeStages.1.labelFemale>
+  <Miho_Hawk.lifeStages.1.labelFemalePlural>охотничьи ястребы</Miho_Hawk.lifeStages.1.labelFemalePlural>
+  <Miho_Hawk.lifeStages.2.label>охотничий ястреб</Miho_Hawk.lifeStages.2.label>
+  <Miho_Hawk.lifeStages.2.labelPlural>охотничьи ястребы</Miho_Hawk.lifeStages.2.labelPlural>
+  <Miho_Hawk.lifeStages.2.labelMale>охотничий ястреб</Miho_Hawk.lifeStages.2.labelMale>
+  <Miho_Hawk.lifeStages.2.labelMalePlural>охотничьи ястребы</Miho_Hawk.lifeStages.2.labelMalePlural>
+  <Miho_Hawk.lifeStages.2.labelFemale>охотничий ястреб</Miho_Hawk.lifeStages.2.labelFemale>
+  <Miho_Hawk.lifeStages.2.labelFemalePlural>охотничьи ястребы</Miho_Hawk.lifeStages.2.labelFemalePlural>
+  <Miho_Hawk.labelMale>охотничий ястреб</Miho_Hawk.labelMale>
+  <Miho_Hawk.labelMalePlural>охотничьи ястребы</Miho_Hawk.labelMalePlural>
+  <Miho_Hawk.labelFemale>охотничий ястреб</Miho_Hawk.labelFemale>
+  <Miho_Hawk.labelFemalePlural>охотничьи ястребы</Miho_Hawk.labelFemalePlural>
+
+
+  <!-- Miho_Fox -->
+
+  <Miho_Fox.label>лиса-перевозчик михо</Miho_Fox.label>
+  <Miho_Fox.labelPlural>лисы-перевозчики михо</Miho_Fox.labelPlural>
+  <Miho_Fox.lifeStages.0.label>лисёнок-перевозчик</Miho_Fox.lifeStages.0.label>
+  <Miho_Fox.lifeStages.0.labelPlural>лисята-перевозчики</Miho_Fox.lifeStages.0.labelPlural>
+  <Miho_Fox.lifeStages.0.labelMale>лисёнок-перевозчик</Miho_Fox.lifeStages.0.labelMale>
+  <Miho_Fox.lifeStages.0.labelMalePlural>лисята-перевозчики</Miho_Fox.lifeStages.0.labelMalePlural>
+  <Miho_Fox.lifeStages.0.labelFemale>лисёнок-перевозчик</Miho_Fox.lifeStages.0.labelFemale>
+  <Miho_Fox.lifeStages.0.labelFemalePlural>лисята-перевозчики</Miho_Fox.lifeStages.0.labelFemalePlural>
+  <Miho_Fox.lifeStages.1.label>лиса-перевозчик михо</Miho_Fox.lifeStages.1.label>
+  <Miho_Fox.lifeStages.1.labelPlural>лисы-перевозчики михо</Miho_Fox.lifeStages.1.labelPlural>
+  <Miho_Fox.lifeStages.1.labelMale>лис-перевозчик михо</Miho_Fox.lifeStages.1.labelMale>
+  <Miho_Fox.lifeStages.1.labelMalePlural>лисы-перевозчики михо</Miho_Fox.lifeStages.1.labelMalePlural>
+  <Miho_Fox.lifeStages.1.labelFemale>лиса-перевозчик михо</Miho_Fox.lifeStages.1.labelFemale>
+  <Miho_Fox.lifeStages.1.labelFemalePlural>лисы-перевозчики михо</Miho_Fox.lifeStages.1.labelFemalePlural>
+  <Miho_Fox.lifeStages.2.label>лиса-перевозчик михо</Miho_Fox.lifeStages.2.label>
+  <Miho_Fox.lifeStages.2.labelPlural>лисы-перевозчики михо</Miho_Fox.lifeStages.2.labelPlural>
+  <Miho_Fox.lifeStages.2.labelMale>лис-перевозчик михо</Miho_Fox.lifeStages.2.labelMale>
+  <Miho_Fox.lifeStages.2.labelMalePlural>лисы-перевозчики михо</Miho_Fox.lifeStages.2.labelMalePlural>
+  <Miho_Fox.lifeStages.2.labelFemale>лиса-перевозчик михо</Miho_Fox.lifeStages.2.labelFemale>
+  <Miho_Fox.lifeStages.2.labelFemalePlural>лисы-перевозчики михо</Miho_Fox.lifeStages.2.labelFemalePlural>
+  <Miho_Fox.labelMale>лис-перевозчик михо</Miho_Fox.labelMale>
+  <Miho_Fox.labelMalePlural>лисы-перевозчики михо</Miho_Fox.labelMalePlural>
+  <Miho_Fox.labelFemale>лиса-перевозчик михо</Miho_Fox.labelFemale>
+  <Miho_Fox.labelFemalePlural>лисы-перевозчики михо</Miho_Fox.labelFemalePlural>
+
+
+  <!-- DO NOT CHANGE ITS DEFNAME! -->
+
+  <Miho_Abomi.label>механитское отродье</Miho_Abomi.label>
+  <Miho_Abomi.labelPlural>механитские отродья</Miho_Abomi.labelPlural>
+  <Miho_Abomi.lifeStages.0.label>механитское отродье</Miho_Abomi.lifeStages.0.label>
+  <Miho_Abomi.lifeStages.0.labelPlural>механитские отродья</Miho_Abomi.lifeStages.0.labelPlural>
+  <Miho_Abomi.lifeStages.0.labelMale>механитское отродье</Miho_Abomi.lifeStages.0.labelMale>
+  <Miho_Abomi.lifeStages.0.labelMalePlural>механитские отродья</Miho_Abomi.lifeStages.0.labelMalePlural>
+  <Miho_Abomi.lifeStages.0.labelFemale>механитское отродье</Miho_Abomi.lifeStages.0.labelFemale>
+  <Miho_Abomi.lifeStages.0.labelFemalePlural>механитские отродья</Miho_Abomi.lifeStages.0.labelFemalePlural>
+  <Miho_Abomi.lifeStages.1.label>механитское отродье</Miho_Abomi.lifeStages.1.label>
+  <Miho_Abomi.lifeStages.1.labelPlural>механитские отродья</Miho_Abomi.lifeStages.1.labelPlural>
+  <Miho_Abomi.lifeStages.1.labelMale>механитское отродье</Miho_Abomi.lifeStages.1.labelMale>
+  <Miho_Abomi.lifeStages.1.labelMalePlural>механитские отродья</Miho_Abomi.lifeStages.1.labelMalePlural>
+  <Miho_Abomi.lifeStages.1.labelFemale>механитское отродье</Miho_Abomi.lifeStages.1.labelFemale>
+  <Miho_Abomi.lifeStages.1.labelFemalePlural>механитские отродья</Miho_Abomi.lifeStages.1.labelFemalePlural>
+  <Miho_Abomi.lifeStages.2.label>механитское отродье</Miho_Abomi.lifeStages.2.label>
+  <Miho_Abomi.lifeStages.2.labelPlural>механитские отродья</Miho_Abomi.lifeStages.2.labelPlural>
+  <Miho_Abomi.lifeStages.2.labelMale>механитское отродье</Miho_Abomi.lifeStages.2.labelMale>
+  <Miho_Abomi.lifeStages.2.labelMalePlural>механитские отродья</Miho_Abomi.lifeStages.2.labelMalePlural>
+  <Miho_Abomi.lifeStages.2.labelFemale>механитское отродье</Miho_Abomi.lifeStages.2.labelFemale>
+  <Miho_Abomi.lifeStages.2.labelFemalePlural>механитские отродья</Miho_Abomi.lifeStages.2.labelFemalePlural>
+  <Miho_Abomi.labelMale>механитское отродье</Miho_Abomi.labelMale>
+  <Miho_Abomi.labelMalePlural>механитские отродья</Miho_Abomi.labelMalePlural>
+  <Miho_Abomi.labelFemale>механитское отродье</Miho_Abomi.labelFemale>
+  <Miho_Abomi.labelFemalePlural>механитские отродья</Miho_Abomi.labelFemalePlural>
+
+
+</LanguageData>

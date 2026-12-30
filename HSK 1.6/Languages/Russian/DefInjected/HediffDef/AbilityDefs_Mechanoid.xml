@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Defence_Hediff.label>Белая воительница</Miho_Defence_Hediff.label>
+  <Miho_Defence_Hediff.description>Воительница в белой броне защищает вас. Круто~~</Miho_Defence_Hediff.description>
+
+  <Miho_Powerstrike_Hediff.label>Рассекающий удар</Miho_Powerstrike_Hediff.label>
+  <Miho_Powerstrike_Hediff.description>Рассечёт что угодно.</Miho_Powerstrike_Hediff.description>
+
+  <Miho_Spiritualize_Hediff.label>Одухотворение</Miho_Spiritualize_Hediff.label>
+  <Miho_Spiritualize_Hediff.description>Пользователь становится проводником механит-пси-энергии, снимая нейронный стресс у окружающих заклинателей.</Miho_Spiritualize_Hediff.description>
+
+  <Miho_SpiritualizeCommand_Hediff.label>Одухотворение</Miho_SpiritualizeCommand_Hediff.label>
+  <Miho_SpiritualizeCommand_Hediff.description>Пользователь становится проводником механит-пси-энергии, снимая нейронный стресс у окружающих заклинателей.</Miho_SpiritualizeCommand_Hediff.description>
+
+  <Miho_Sandevistan_Hediff.label>Усиление сознания</Miho_Sandevistan_Hediff.label>
+  <Miho_Sandevistan_Hediff.description>Мир вокруг кажется невероятно медленным. А вот вы — нет.</Miho_Sandevistan_Hediff.description>
+
+
+</LanguageData>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Tunneler -->
+
+  <Miho_Mech_CataphractRocket.label>Многоногий инженерный танк (термобарическая ракетная установка)</Miho_Mech_CataphractRocket.label>
+  <Miho_Mech_CataphractRocket.description>Модель многоногого инженерного танка класса "Кэма", оснащённая реактивной системой залпового огня.</Miho_Mech_CataphractRocket.description>
+  <Miho_Mech_CataphractRocket.tools.0.label>передняя левая нога</Miho_Mech_CataphractRocket.tools.0.label>
+  <Miho_Mech_CataphractRocket.tools.1.label>передняя правая нога</Miho_Mech_CataphractRocket.tools.1.label>
+
+  <Miho_Mech_CataphractCluRocket.label>Многоногий инженерный танк (кассетная ракетная установка)</Miho_Mech_CataphractCluRocket.label>
+  <Miho_Mech_CataphractCluRocket.description>Модель многоногого инженерного танка класса "Кэма", оснащённая реактивной системой залпового огня.</Miho_Mech_CataphractCluRocket.description>
+  <Miho_Mech_CataphractCluRocket.tools.0.label>передняя левая нога</Miho_Mech_CataphractCluRocket.tools.0.label>
+  <Miho_Mech_CataphractCluRocket.tools.1.label>передняя правая нога</Miho_Mech_CataphractCluRocket.tools.1.label>
+  
+  <Miho_MechWeapon_Rocket.tools.0.label>ствол</Miho_MechWeapon_Rocket.tools.0.label>
+  <Miho_MechWeapon_Rocket.label>РСЗО многоногого танка михо (термобарические ракеты)</Miho_MechWeapon_Rocket.label>
+  <Miho_MechWeapon_Rocket.description>Реактивная система залпового огня, использующая 130-мм ракеты. Способна вести огонь по навесной траектории и превращать обширные территории в море огня. Дальность стрельбы - 55 клеток.</Miho_MechWeapon_Rocket.description>
+  <Miho_MechWeapon_Rocket.verbs.0.label>ㅤ</Miho_MechWeapon_Rocket.verbs.0.label>
+
+  <Miho_MechWeapon_Rocket_Proj.label>термобарическая ракета</Miho_MechWeapon_Rocket_Proj.label>
+  
+  <Miho_MechWeapon_CluRocket.tools.0.label>ствол</Miho_MechWeapon_CluRocket.tools.0.label>
+  <Miho_MechWeapon_CluRocket.label>РСЗО многоногого танка михо (кассетные ракеты)</Miho_MechWeapon_CluRocket.label>
+  <Miho_MechWeapon_CluRocket.description>Реактивная система залпового огня, использующая 57-мм ракеты. Разбрасывает кассетные боеприпасы, способные пробивать лёгкую броню. Дальность стрельбы - 100 клеток.</Miho_MechWeapon_CluRocket.description>
+  <Miho_MechWeapon_CluRocket.verbs.0.label>ㅤ</Miho_MechWeapon_CluRocket.verbs.0.label>
+
+  <Miho_MechWeapon_CluRocket_Proj.label>кассетная ракета</Miho_MechWeapon_CluRocket_Proj.label>
+  <Miho_MechWeapon_CluRocket_ProjSub.label>осколок</Miho_MechWeapon_CluRocket_ProjSub.label>
+
+
+</LanguageData>

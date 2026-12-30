@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_MechItemLight.label>Лёгкий четвероногий дрон (включение...)</Miho_MechItemLight.label>
+  <Miho_MechItemLight.description>Готовый к использованию четвероногий дрон.</Miho_MechItemLight.description>
+
+  <Miho_MechItemHeavy.label>Тяжёлый четвероногий дрон (включение...)</Miho_MechItemHeavy.label>
+  <Miho_MechItemHeavy.description>Готовый к использованию четвероногий дрон.</Miho_MechItemHeavy.description>
+
+  <Miho_MechItemMyeongil.label>Транспортный дрон (включение...)</Miho_MechItemMyeongil.label>
+  <Miho_MechItemMyeongil.description>Готовый к использованию транспортный дрон.</Miho_MechItemMyeongil.description>
+
+  <Miho_MechItemCleaner.label>дрон-уборщик (в упаковке)</Miho_MechItemCleaner.label>
+  <Miho_MechItemCleaner.description>Готовый к развёртыванию дрон-уборщик.</Miho_MechItemCleaner.description>
+
+  <Miho_MechItemLogi.label>логистический дрон (в упаковке)</Miho_MechItemLogi.label>
+  <Miho_MechItemLogi.description>Готовый к развёртыванию логистический дрон.</Miho_MechItemLogi.description>
+
+  <Miho_MechItemSecurity.label>охранный дрон (в упаковке)</Miho_MechItemSecurity.label>
+  <Miho_MechItemSecurity.description>Готовый к развёртыванию охранный дрон.</Miho_MechItemSecurity.description>
+
+</LanguageData>

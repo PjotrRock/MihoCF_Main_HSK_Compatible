@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MihoVFE_MantleDrill.label>Мантийный бур Михо</MihoVFE_MantleDrill.label>
+  <MihoVFE_MantleDrill.description>Буровая установка, размещаемая на гейзере для добычи магмы. Вырабатывает энергию для своей работы за счёт силы пара.</MihoVFE_MantleDrill.description>
+
+</LanguageData>

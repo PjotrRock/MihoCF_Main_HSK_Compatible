@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\Apparels\MihoSpecial.xml -->
+	
+	<!-- EN: Magnifier equipped -->
+	<Miho_Magnifier_Hediff.label>Экипирован увеличитель</Miho_Magnifier_Hediff.label>
+	<!-- EN: Magnifier equipped -->
+	<Miho_Magnifier_Hediff.labelNoun>Увеличитель</Miho_Magnifier_Hediff.labelNoun>
+	<!-- EN: Magnifier equipped. -->
+	<Miho_Magnifier_Hediff.description>Экипирован оптический увеличитель.</Miho_Magnifier_Hediff.description>
+	
+	<!-- EN: Tactical assist computer equipped -->
+	<Miho_TacticalAssist_Hediff.label>Экипирован ассистент стрельбы</Miho_TacticalAssist_Hediff.label>
+	<!-- EN: Tactical assist computer equipped -->
+	<Miho_TacticalAssist_Hediff.labelNoun>Ассистент стрельбы</Miho_TacticalAssist_Hediff.labelNoun>
+	<!-- EN: Tactical assist computer equipped. -->
+	<Miho_TacticalAssist_Hediff.description>Экипирован тактический компьютер помощи в стрельбе.</Miho_TacticalAssist_Hediff.description>
+	
+	<!-- EN: Glasses equipped -->
+	<Miho_Glasses_Hediff.label>Экипированы очки</Miho_Glasses_Hediff.label>
+	<!-- EN: Glasses equipped -->
+	<Miho_Glasses_Hediff.labelNoun>Очки</Miho_Glasses_Hediff.labelNoun>
+	<!-- EN: Glasses equipped. -->
+	<Miho_Glasses_Hediff.description>Экипированы обычные очки.</Miho_Glasses_Hediff.description>
+	
+	<!-- EN: Round glasses equipped -->
+	<Miho_RoundGlasses_Hediff.label>Экипированы круглые очки</Miho_RoundGlasses_Hediff.label>
+	<!-- EN: Round glasses equipped -->
+	<Miho_RoundGlasses_Hediff.labelNoun>Круглые очки</Miho_RoundGlasses_Hediff.labelNoun>
+	<!-- EN: Round glasses equipped. -->
+	<Miho_RoundGlasses_Hediff.description>Экипированы круглые очки.</Miho_RoundGlasses_Hediff.description>
+	
+	<!-- EN: Sunglasses equipped -->
+	<Miho_SunGlasses_Hediff.label>Экипированы солнцезащитные очки</Miho_SunGlasses_Hediff.label>
+	<!-- EN: Sunglasses equipped -->
+	<Miho_SunGlasses_Hediff.labelNoun>Солнцезащитные очки</Miho_SunGlasses_Hediff.labelNoun>
+	<!-- EN: Sunglasses equipped. -->
+	<Miho_SunGlasses_Hediff.description>Экипированы солнцезащитные очки.</Miho_SunGlasses_Hediff.description>
+	
+	<!-- EN: Visor equipped -->
+	<Miho_Visor_Hediff.label>Экипирован визор</Miho_Visor_Hediff.label>
+	<!-- EN: Visor equipped -->
+	<Miho_Visor_Hediff.labelNoun>Визор</Miho_Visor_Hediff.labelNoun>
+	<!-- EN: Visor equipped. -->
+	<Miho_Visor_Hediff.description>Экипирован тактический визор.</Miho_Visor_Hediff.description>
+	
+	<!-- EN: Toxmask equipped -->
+	<Miho_Toxmask_Hediff.label>Экипирован противогаз</Miho_Toxmask_Hediff.label>
+	<!-- EN: Toxmask equipped -->
+	<Miho_Toxmask_Hediff.labelNoun>Противогаз</Miho_Toxmask_Hediff.labelNoun>
+	<!-- EN: Toxmask equipped. -->
+	<Miho_Toxmask_Hediff.description>Экипирован противогаз или дыхательная маска.</Miho_Toxmask_Hediff.description>
+</LanguageData>

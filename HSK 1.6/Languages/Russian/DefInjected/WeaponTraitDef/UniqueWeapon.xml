@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_MeltyPlasma.label>Вязкая плазма</Miho_MeltyPlasma.label>
+  <Miho_MeltyPlasma.description>Клейкая плазма, способная крайне эффективно расплавлять броню противника.</Miho_MeltyPlasma.description>
+  
+  <Miho_FieryPlasma.label>Пламенеющая плазма</Miho_FieryPlasma.label>
+  <Miho_FieryPlasma.description>Данная плазменная смесь отличается свойством легко воспламенять всё вокруг при попадании.</Miho_FieryPlasma.description>
+  
+  <Miho_HeavyPlasma.label>Высокоэнергетическая плазма</Miho_HeavyPlasma.label>
+  <Miho_HeavyPlasma.description>Высокая концентрация энергии в этой смеси делает её ещё более смертоносной.</Miho_HeavyPlasma.description>
+  
+  <Miho_PlasmaRounds.label>Плазменный заряд</Miho_PlasmaRounds.label>
+  <Miho_PlasmaRounds.description>Выстреливает энергоячейкой с высоким запасом энергии, вызывая плазменный взрыв.</Miho_PlasmaRounds.description>
+
+  <Miho_FoxfireRounds.label>Механит-арканитовый заряд</Miho_FoxfireRounds.label>
+  <Miho_FoxfireRounds.description>Выстреливает механитовым снарядом, наполненным магией лис.</Miho_FoxfireRounds.description>
+
+  <Miho_UraniumRounds.label>Снаряд с обеднённым ураном</Miho_UraniumRounds.label>
+  <Miho_UraniumRounds.description>Модифицирован для стрельбы обеднённым ураном вместо зажигательных снарядов лис.</Miho_UraniumRounds.description>
+
+  <Miho_APFSDSRounds.label>Подкалиберный зажигательный снаряд с оперением</Miho_APFSDSRounds.label>
+  <Miho_APFSDSRounds.description>Снаряд, обладающий непревзойдённой пробиваемостью, дальностью и точностью на больших дистанциях в обмен на сниженный физический урон.</Miho_APFSDSRounds.description>
+
+
+</LanguageData>

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <InstallDroneLeg.label>установить ногу дрона</InstallDroneLeg.label>
+  <InstallDroneLeg.description>Установить ногу дрона.</InstallDroneLeg.description>
+  <InstallDroneLeg.jobString>Устанавливает протез ноги.</InstallDroneLeg.jobString>
+
+
+</LanguageData>

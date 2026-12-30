@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<!-- 1.6\Defs\FactionDefs\Faction_MihoPirate.xml -->
+	<!-- EN: {0} from {1} are attacking your {2}. -->
+	<Miho_Faction_Supremacist.messageDefendersAttacking>{0} из фракции {1} атакуют ваш {2}.</Miho_Faction_Supremacist.messageDefendersAttacking>
+	<!-- EN: 미호 패권주의자 -->
+	<Miho_Faction_Supremacist.label>Супремасисты Михо</Miho_Faction_Supremacist.label>
+	<!-- EN: 나르시즘적 성향을 지닌 여우 군사 단체입니다. 인류는 미개하니 자기들의 애완동물이 되야한다 주장합니다. -->
+	<Miho_Faction_Supremacist.description>Военизированная группировка лис с нарциссическими наклонностями. Они считают человечество нецивилизованным и утверждают, что люди должны стать их питомцами.</Miho_Faction_Supremacist.description>
+	<!-- EN: 미호 -->
+	<Miho_Faction_Supremacist.pawnSingular>Михо</Miho_Faction_Supremacist.pawnSingular>
+	<!-- EN: 미호들 -->
+	<Miho_Faction_Supremacist.pawnsPlural>Михо</Miho_Faction_Supremacist.pawnsPlural>
+	<!-- EN: 대장 -->
+	<Miho_Faction_Supremacist.leaderTitle>предводитель</Miho_Faction_Supremacist.leaderTitle>
+</LanguageData>

@@ -1,0 +1,32 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Miho_Ceramics.label>Керамика михо</Miho_Ceramics.label>
+  <Miho_Ceramics.description>Прочная керамика.</Miho_Ceramics.description>
+  <Miho_Ceramics.stuffProps.stuffAdjective>из керамики Михо</Miho_Ceramics.stuffProps.stuffAdjective>
+
+  <Miho_MilitaryGradeBalisticCeramics.label>Военная баллистическая керамика михо</Miho_MilitaryGradeBalisticCeramics.label>
+  <Miho_MilitaryGradeBalisticCeramics.description>Упрочнённый материал, сочетающий в себе сталь и керамику.</Miho_MilitaryGradeBalisticCeramics.description>
+  <Miho_MilitaryGradeBalisticCeramics.stuffProps.stuffAdjective>из баллистической керамики Михо</Miho_MilitaryGradeBalisticCeramics.stuffProps.stuffAdjective>
+
+  <Miho_CelestialScale.label>Небесная чешуя</Miho_CelestialScale.label>
+  <Miho_CelestialScale.description>Самый прочный сплав за всю историю человечества, состоящий из экстремально сжатого пластали, сравнимого с ядром нейтронной звезды, и экзотической материи с отрицательной массой... так, по крайней мере, объясняют михо.</Miho_CelestialScale.description>
+  <Miho_CelestialScale.stuffProps.stuffAdjective>из небесной чешуи</Miho_CelestialScale.stuffProps.stuffAdjective>
+
+  <Miho_ExoticMatter.label>Экзотическая материя</Miho_ExoticMatter.label>
+  <Miho_ExoticMatter.description>Редкое вещество с отрицательной массой, которое почти невозможно найти в мирах Пограничья.</Miho_ExoticMatter.description>
+
+  <Miho_HeavyMechCore.label>Большое механитское ядро михо</Miho_HeavyMechCore.label>
+  <Miho_HeavyMechCore.description>Огромный механитский двигатель, используемый в больших механоидах михо.</Miho_HeavyMechCore.description>
+
+  <Miho_HeavyRocketCore.label>Артиллерийский компьютер михо</Miho_HeavyRocketCore.label>
+  <Miho_HeavyRocketCore.description>Компьютерный чип, который управляет перезарядкой, охлаждением и стрельбой многозарядного ракетного механоида.</Miho_HeavyRocketCore.description>
+
+  <Miho_InariZushi.label>Инаридзуси михо</Miho_InariZushi.label>
+  <Miho_InariZushi.description>Бенто с суши, от которых лисы без ума. Изготовлено с использованием заменителя жареного тофу.</Miho_InariZushi.description>
+
+  <Miho_Schematic.label>Техническая документация михо</Miho_Schematic.label>
+  <Miho_Schematic.description>Документ, содержащий технологии михо.</Miho_Schematic.description>
+
+
+</LanguageData>

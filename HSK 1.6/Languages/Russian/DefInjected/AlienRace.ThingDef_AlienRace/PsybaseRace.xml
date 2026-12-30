@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <Alien_Miho_Mech_Myeongil.label>Дрон-псибаза «Мёнгиль»</Alien_Miho_Mech_Myeongil.label>
+  <Alien_Miho_Mech_Myeongil.description>Большой транспортный дрон от Miho Heavy Industries. Благодаря своей огромной грузоподъёмности, он оснащён сверхбольшим генератором псевдо-туманного цветка, способным имитировать пси-способности михо.</Alien_Miho_Mech_Myeongil.description>
+  <Alien_Miho_Mech_Myeongil.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>skin</Alien_Miho_Mech_Myeongil.alienRace.generalSettings.alienPartGenerator.colorChannels.0.name>
+  <Alien_Miho_Mech_Myeongil.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>hair</Alien_Miho_Mech_Myeongil.alienRace.generalSettings.alienPartGenerator.colorChannels.1.name>
+  <Alien_Miho_Mech_Myeongil.tools.0.label>голова</Alien_Miho_Mech_Myeongil.tools.0.label>
+
+
+</LanguageData>
