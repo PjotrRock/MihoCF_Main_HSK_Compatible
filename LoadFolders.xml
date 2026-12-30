@@ -4,8 +4,7 @@
 	<v1.5>
         <li>1.5</li>
         <li>Cont</li>
-        <li IfModActive="Owlchemist.SeedsPleaseLite">Seedsplease</li>
-		<li IfModActive="Owlchemist.SeedsPleaseLite">SeedspleaseTranslation</li>
+		<li IfModActive="notfood.seedsplease">Seedsplease</li>
         <li IfModActive="mihotattoo.outremer">Tattoo</li>
 		
 		<li>HSK 1.5</li>
@@ -13,8 +12,7 @@
 	<v1.6>
 		<li>1.6</li>
 		<li>Cont</li>
-		<li IfModActive="Owlchemist.SeedsPleaseLite">Seedsplease</li>
-		<li IfModActive="Owlchemist.SeedsPleaseLite">SeedspleaseTranslation</li>
+		<li IfModActive="notfood.seedsplease">Seedsplease</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Odyssey</li>
 		<li IfModActive="DimonSever000.FactionLanguages">RimLanguages</li>
 		<li>HSK 1.6</li>
@@ -22,8 +20,7 @@
 	<v1.7>
 		<li>1.6</li>
 		<li>Cont</li>
-		<li IfModActive="Owlchemist.SeedsPleaseLite">Seedsplease</li>
-		<li IfModActive="Owlchemist.SeedsPleaseLite">SeedspleaseTranslation</li>
+		<li IfModActive="notfood.seedsplease">Seedsplease</li>
 		<li IfModActive="Ludeon.RimWorld.Odyssey">Odyssey</li>
 		<li IfModActive="DimonSever000.FactionLanguages">RimLanguages</li>
 		<li>HSK 1.6</li>

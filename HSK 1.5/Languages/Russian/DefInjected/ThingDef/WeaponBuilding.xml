@@ -8,7 +8,7 @@
 	<Miho_BuildingWeapon_Machinegun.description>Тяжелый пулемет калибра 7.62 мм.</Miho_BuildingWeapon_Machinegun.description>
 
 	<Miho_Turret_Missile.label>Средний ПТРК Михо</Miho_Turret_Missile.label>
-	<Miho_Turret_Missile.description>Пусковая установка для управляемых ракет SACLOS.</Miho_Turret_Missile.description>
+	<Miho_Turret_Missile.description>Пусковая установка для управляемых ракет.</Miho_Turret_Missile.description>
 
 	<Miho_BuildingWeapon_Missile.label>Средний ПТРК</Miho_BuildingWeapon_Missile.label>
 	<Miho_BuildingWeapon_Missile.description>Средний ПТРК</Miho_BuildingWeapon_Missile.description>
